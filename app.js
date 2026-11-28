@@ -68,7 +68,7 @@ const $all = (sel, root = document) => Array.from(root.querySelectorAll(sel));
 function showScreen(name) {
   $all(".screen").forEach((el) => el.classList.remove("active"));
   $(`#screen-${name}`).classList.add("active");
-  if (name === "landing") { renderLandingStreaks(); _refreshPokedexCount(); }
+  if (name === "landing") { renderLandingStreaks(); _refreshPokedexCount(); _maybeShowSavePrompt(); }
   _applySeasonalEffect();
 }
 
@@ -342,6 +342,9 @@ function initLandingScreen() {
   // Daily is the homepage; "play with friends" (create/join a room) is a subpage.
   const goFriends = $("#go-friends-btn");
   if (goFriends) goFriends.addEventListener("click", () => showScreen("friends"));
+  $("#hdr-pokedex").addEventListener("click", () => openPokedex());
+  $("#hdr-account").addEventListener("click", () => openAccount());
+  initAccountScreen();
   const goPokedex = $("#go-pokedex-btn");
   if (goPokedex) goPokedex.addEventListener("click", () => openPokedex());
   const pokedexBack = $("#pokedex-back-btn");
@@ -3604,6 +3607,9 @@ function openDailyShareModal() {
     if (daily.outcome === "win" && nc.length) {
       catchEl.textContent = `📕 +${nc.length} new Pokémon caught: ${nc.slice(0, 4).map((p) => p.name).join(", ")}${nc.length > 4 ? "…" : ""}`;
       catchEl.hidden = false;
+    } else if (daily.outcome === "win" && Array.isArray(daily.newCatches)) {
+      catchEl.textContent = "📕 You'd already caught all of today's Pokémon – nice!";
+      catchEl.hidden = false;
     } else if (daily.outcome !== "win") {
       catchEl.textContent = "📕 Today's Pokémon got away – win tomorrow to catch them!";
       catchEl.hidden = false;
@@ -3708,6 +3714,7 @@ async function openPokedex(view) {
   $("#pokedex-grid").innerHTML = "";
   $("#pokedex-summary").innerHTML = `<div class="qa-stats-loading">Loading your Pokédex…</div>`;
   renderGemPanel();
+  _renderDeviceNote();
   try { renderPokedex(await _loadPokedex()); }
   catch (err) { console.error(err); $("#pokedex-summary").innerHTML = `<div class="qa-stats-loading">Couldn't load your Pokédex – check your connection.</div>`; }
 }
@@ -3926,9 +3933,10 @@ async function renderGemPanel() {
       <button class="btn btn-ghost btn-mini" data-roll="gen1" ${can ? "" : "disabled"}>🎲 Roll a Gen I Pokémon – ${ROLL_COST} 💎</button>
       <button class="btn btn-ghost btn-mini" data-roll="all" ${can ? "" : "disabled"}>🎲 Roll any Pokémon – ${ROLL_COST} 💎</button>
     </div>
-    <div class="gem-sub">Friends who've finished from your links: <strong>${st.friends}</strong></div>
+    <div class="gem-sub">👥 Different friends who've played from your links: <strong>${st.friends}</strong></div>
     <div class="pdx-badges">${_ballBadges(st.friends, "different friends")}</div>
-    <div class="gem-sub">Puzzles finished from your links: <strong>${st.friend_finishes}</strong></div>
+    <div class="gem-sub">🧩 Total puzzles friends have finished from your links: <strong>${st.friend_finishes}</strong>
+      <span class="qa-stats-note">(one friend playing on 3 different days counts 3 here, but 1 above)</span></div>
     <div class="pdx-badges">${_ballBadges(st.friend_finishes, "friend finishes")}</div>`;
   $all("[data-roll]", el).forEach((b) => b.addEventListener("click", async () => {
     const scope = b.dataset.roll;
@@ -3943,6 +3951,195 @@ async function renderGemPanel() {
       else toast("Not enough gems.");
     } catch (_) { toast("Couldn't roll – check your connection."); }
   }));
+}
+
+// ---- Saving progress (accounts) ------------------------------------------
+// Every browser already has an anonymous Supabase user; "saving" keeps that same
+// user id. Email: attach an address (6-digit code). Save code: a phrase whose
+// hash is stored. Signing in / restoring on another device COMBINES that
+// device's progress with the saved one (server-side _merge_user).
+let _account = null;
+
+async function _loadAccount(force) {
+  if (_account && !force) return _account;
+  try { const { data } = await sb.rpc("my_account"); _account = data || null; } catch (_) {}
+  return _account;
+}
+function _isSaved(a) { return !!(a && (a.email || a.has_code)); }
+
+async function _renderDeviceNote() {
+  const el = $("#pdx-device-note");
+  if (!el) return;
+  const a = await _loadAccount();
+  el.innerHTML = _isSaved(a)
+    ? `💾 Your Pokédex is saved${a.email ? ` to ${escapeHtml(a.email)}` : " with your save code"} – it's safe on any device.`
+    : `📱 Your Pokédex is kept on this device. <a id="pdx-save-link">Save your progress</a> so you don't lose it if you clear your browser or switch phone.`;
+  const l = $("#pdx-save-link"); if (l) l.addEventListener("click", openAccount);
+}
+
+// Show the save prompt once there's something worth losing.
+async function _maybeShowSavePrompt() {
+  const box = $("#save-prompt"), dot = $("#hdr-account-dot");
+  if (!box) return;
+  const a = await _loadAccount(true);
+  const worth = a && !_isSaved(a) && (a.wins >= 3 || a.dex >= 30 || a.gems >= 25 ||
+    Math.max(_getStreak("gen1").current || 0, _getStreak("mixed").current || 0) >= 3);
+  if (dot) dot.classList.toggle("hidden", !worth);
+  const snoozed = a && a.save_prompt_off && a.save_prompt_off > _todayStr();
+  box.classList.toggle("hidden", !worth || !!snoozed);
+  if (worth) $("#save-prompt-text").textContent =
+    `You've caught ${a.dex} Pokémon${a.gems ? ` and have ${a.gems} 💎` : ""} on this device. Save your progress so you never lose it – and play on any device.`;
+}
+
+async function openAccount() {
+  showScreen("account");
+  window.scrollTo(0, 0);
+  await renderAccount(true);
+}
+async function renderAccount(force) {
+  const a = await _loadAccount(force) || {};
+  const saved = _isSaved(a);
+  $("#acct-status").textContent = a.email ? `Saved to ${a.email} ✅`
+    : a.has_code ? "Saved with a save code ✅" : "Not saved yet – your progress is only on this device.";
+  $("#acct-email-card").classList.toggle("hidden", !!a.email);
+  $("#acct-signout").classList.toggle("hidden", !a.email);
+  $("#acct-name").value = a.display_name || "";
+  $("#acct-remind").checked = !!a.remind_streak;
+  $("#acct-code-make").textContent = a.has_code ? "Make a new save code" : "Make my save code";
+  void saved;
+}
+function _acctMsg(id, text, ok) {
+  const el = $(id); el.textContent = text || ""; el.className = "acct-msg" + (text ? (ok ? " ok" : " err") : "");
+}
+async function _afterAccountChange() {
+  _account = null; _pokedexCache = null; _gemStatus = null;
+  try { localStorage.removeItem("pc_refcode"); localStorage.removeItem("pc_streak_sync:gen1"); localStorage.removeItem("pc_streak_sync:mixed"); } catch (_) {}
+  _myRefCode = null; _loadMyRefCode();
+  await syncRealtimeAuth();
+  _seedStreaksFromServer();
+  await renderAccount(true);
+  _maybeShowSavePrompt();
+}
+
+// Short words for save codes (Gen I names everyone can spell-ish).
+const _SAVE_WORDS = ("pikachu bulbasaur ivysaur venusaur charmander charmeleon charizard squirtle wartortle blastoise caterpie metapod butterfree weedle kakuna beedrill pidgey pidgeotto pidgeot rattata raticate spearow fearow ekans arbok raichu sandshrew sandslash clefairy clefable vulpix ninetales jigglypuff wigglytuff zubat golbat oddish gloom vileplume paras parasect venonat venomoth diglett dugtrio meowth persian psyduck golduck mankey primeape growlithe arcanine poliwag poliwhirl poliwrath abra kadabra alakazam machop machoke machamp bellsprout weepinbell victreebel tentacool tentacruel geodude graveler golem ponyta rapidash slowpoke slowbro magnemite magneton doduo dodrio seel dewgong grimer muk shellder cloyster gastly haunter gengar onix drowzee hypno krabby kingler voltorb electrode exeggcute exeggutor cubone marowak hitmonlee hitmonchan lickitung koffing weezing rhyhorn rhydon chansey tangela kangaskhan horsea seadra goldeen seaking staryu starmie scyther jynx electabuzz magmar pinsir tauros magikarp gyarados lapras ditto eevee vaporeon jolteon flareon porygon omanyte omastar kabuto kabutops aerodactyl snorlax articuno zapdos moltres dratini dragonair dragonite mewtwo mew").split(" ");
+function _makeSaveCode() {
+  const r = new Uint32Array(5); crypto.getRandomValues(r);
+  const w = [0, 1, 2, 3].map((i) => _SAVE_WORDS[r[i] % _SAVE_WORDS.length]);
+  return `${w.join("-")}-${100 + (r[4] % 900)}`;
+}
+
+function initAccountScreen() {
+  $("#acct-back-btn").addEventListener("click", () => showScreen("landing"));
+  $("#save-prompt-go").addEventListener("click", openAccount);
+  $("#save-prompt-later").addEventListener("click", async () => {
+    $("#save-prompt").classList.add("hidden");
+    try { await sb.rpc("snooze_save_prompt"); _account = null; } catch (_) {}
+  });
+
+  // Save with email: attach it to this anonymous user (keeps the same id).
+  let pendingEmail = null;
+  $("#acct-email-send").addEventListener("click", async () => {
+    const email = $("#acct-email").value.trim();
+    if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) return _acctMsg("#acct-email-msg", "Please enter a valid email.");
+    _acctMsg("#acct-email-msg", "Sending…", true);
+    const { error } = await sb.auth.updateUser({ email });
+    if (error) {
+      const taken = /already|registered|exists/i.test(error.message || "");
+      return _acctMsg("#acct-email-msg", taken
+        ? "That email already has saved progress – use “Already saved on another device?” below to bring it here."
+        : `Couldn't send the code: ${error.message}`);
+    }
+    pendingEmail = email;
+    $("#acct-code-row").classList.remove("hidden");
+    _acctMsg("#acct-email-msg", `Code sent to ${email} – check your inbox (and spam).`, true);
+  });
+  $("#acct-otp-go").addEventListener("click", async () => {
+    const token = $("#acct-otp").value.replace(/\s/g, "");
+    if (!pendingEmail || !token) return;
+    const { error } = await sb.auth.verifyOtp({ email: pendingEmail, token, type: "email_change" });
+    if (error) return _acctMsg("#acct-email-msg", "That code didn't work – check it and try again.");
+    try { await sb.rpc("update_profile", { p_name: $("#acct-name").value, p_remind: $("#acct-remind").checked }); } catch (_) {}
+    _acctMsg("#acct-email-msg", "Saved! 🎉 Your progress is now safe.", true);
+    $("#acct-code-row").classList.add("hidden");
+    await _afterAccountChange();
+  });
+
+  // Save code (no personal data).
+  $("#acct-code-make").addEventListener("click", async () => {
+    const code = _makeSaveCode();
+    const { data, error } = await sb.rpc("set_save_code", { p_code: code });
+    const box = $("#acct-codebox");
+    box.classList.remove("hidden");
+    if (error || !data) { box.textContent = "Couldn't make a code – check your connection."; return; }
+    box.innerHTML = `${escapeHtml(code)}<small>📸 Screenshot or write this down now – it won't be shown again. Any older code stops working.</small>`;
+    await _afterAccountChange();
+  });
+
+  // Sign in on this device (combines this device's progress into the account).
+  let signinEmail = null, ticket = null;
+  $("#acct-signin-send").addEventListener("click", async () => {
+    const email = $("#acct-signin-email").value.trim();
+    if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) return _acctMsg("#acct-signin-msg", "Please enter a valid email.");
+    _acctMsg("#acct-signin-msg", "Sending…", true);
+    try { const { data } = await sb.rpc("create_merge_ticket"); ticket = data || null; } catch (_) { ticket = null; }
+    const { error } = await sb.auth.signInWithOtp({ email, options: { shouldCreateUser: false } });
+    if (error) return _acctMsg("#acct-signin-msg", /not found|signups not allowed|invalid/i.test(error.message || "")
+      ? "We couldn't find saved progress for that email." : `Couldn't send the code: ${error.message}`);
+    signinEmail = email;
+    $("#acct-signin-code-row").classList.remove("hidden");
+    _acctMsg("#acct-signin-msg", `Code sent to ${email}.`, true);
+  });
+  $("#acct-signin-go").addEventListener("click", async () => {
+    const token = $("#acct-signin-otp").value.replace(/\s/g, "");
+    if (!signinEmail || !token) return;
+    const { error } = await sb.auth.verifyOtp({ email: signinEmail, token, type: "email" });
+    if (error) return _acctMsg("#acct-signin-msg", "That code didn't work – check it and try again.");
+    const { data } = await sb.auth.getSession(); state.user = data.session && data.session.user;
+    if (ticket) { try { await sb.rpc("claim_merge_ticket", { p_token: ticket }); } catch (_) {} }
+    _acctMsg("#acct-signin-msg", "Signed in – this device's progress has been combined with your account. 🎉", true);
+    $("#acct-signin-code-row").classList.add("hidden");
+    await _afterAccountChange();
+  });
+
+  // Restore with a save code (moves that progress onto this device).
+  $("#acct-restore-go").addEventListener("click", async () => {
+    const code = $("#acct-restore-code").value.trim();
+    if (code.length < 10) return _acctMsg("#acct-signin-msg", "Please enter your whole save code.");
+    const { data, error } = await sb.rpc("restore_save_code", { p_code: code });
+    if (error || !data) return _acctMsg("#acct-signin-msg", "Couldn't check that code – try again.");
+    if (!data.ok) return _acctMsg("#acct-signin-msg", data.error || "That code didn't work.");
+    _acctMsg("#acct-signin-msg", "Progress restored and combined with this device. 🎉", true);
+    $("#acct-restore-code").value = "";
+    await _afterAccountChange();
+  });
+
+  $("#acct-name-save").addEventListener("click", async () => {
+    const { data, error } = await sb.rpc("update_profile", { p_name: $("#acct-name").value, p_remind: $("#acct-remind").checked });
+    if (error || !data) return _acctMsg("#acct-name-msg", "Couldn't save – try again.");
+    _acctMsg("#acct-name-msg", data.ok ? "Saved." : data.error, data.ok);
+  });
+  $("#acct-remind").addEventListener("change", async () => {
+    try { await sb.rpc("update_profile", { p_name: $("#acct-name").value, p_remind: $("#acct-remind").checked }); } catch (_) {}
+  });
+
+  $("#acct-signout").addEventListener("click", async () => {
+    if (!confirm("Sign out of this device? Your progress stays saved to your email – sign back in any time.")) return;
+    await sb.auth.signOut();
+    await ensureAuth();
+    await _afterAccountChange();
+  });
+  $("#acct-delete").addEventListener("click", async () => {
+    if (!confirm("Delete all your data – solves, streaks, Pokédex, gems and any saved email? This can't be undone.")) return;
+    const { data } = await sb.rpc("delete_my_account");
+    if (!data) return toast("Couldn't delete – try again.");
+    try { Object.keys(localStorage).filter((k) => k.startsWith("pc_")).forEach((k) => localStorage.removeItem(k)); } catch (_) {}
+    await sb.auth.signOut();
+    await ensureAuth();
+    toast("All your data has been deleted.");
+    await _afterAccountChange();
+    showScreen("landing");
+  });
 }
 
 function closeDailyShareModal() {
@@ -3985,7 +4182,7 @@ async function dailyCopyText() {
 }
 
 // Kept as the entry point used by the inline result button.
-function dailyShare() { openDailyShareModal(); }
+function dailyShare() { dailyShareText(); }
 
 // ============================================================================
 // Boot

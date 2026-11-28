@@ -1210,3 +1210,31 @@ a { color: var(--accent); }
 .dshare-save { margin-top: 10px; }
 .dshare-save-note { font-size: 13px; opacity: .8; }
 .gem-confirm { z-index: 1000; }
+
+/* ---- Header buttons, save prompt, account ---- */
+#hdr-account { position: relative; }
+.hdr-dot { position: absolute; top: 3px; right: 3px; width: 8px; height: 8px; border-radius: 50%; background: #ff5b52; }
+.save-prompt { display: flex; gap: 12px; align-items: center; justify-content: space-between; flex-wrap: wrap;
+  background: rgba(127, 211, 255, .08); border: 1px solid rgba(127, 211, 255, .35); border-radius: 12px; padding: 12px 14px; margin: 0 0 14px; }
+.save-prompt .sub { font-size: 13px; opacity: .8; margin-top: 2px; }
+.save-prompt-btns { display: flex; gap: 8px; }
+.acct-card { background: rgba(255,255,255,.04); border-radius: 12px; padding: 14px; margin: 12px 0; }
+.acct-card p { margin: 6px 0 10px; font-size: 14px; line-height: 1.45; }
+.acct-card .sub { opacity: .75; }
+.acct-explain p { opacity: .85; }
+.acct-row { display: flex; gap: 8px; margin: 8px 0; flex-wrap: wrap; }
+.acct-row input { flex: 1; min-width: 160px; padding: 9px 10px; border-radius: 8px; border: 1px solid rgba(255,255,255,.15);
+  background: rgba(0,0,0,.25); color: inherit; font: inherit; }
+.acct-check { display: flex; gap: 8px; align-items: center; font-size: 14px; margin-top: 8px; }
+.acct-msg { font-size: 13px; margin-top: 6px; min-height: 1em; }
+.acct-msg.err { color: #ff8a80; } .acct-msg.ok { color: #8ee59b; }
+.acct-codebox { margin-top: 10px; padding: 12px; border-radius: 10px; background: rgba(255, 211, 77, .1);
+  border: 1px dashed #ffd34d; font-family: "IBM Plex Mono", monospace; font-size: 17px; word-break: break-word; }
+.acct-codebox small { display: block; font-family: inherit; font-size: 12px; opacity: .75; margin-top: 6px; }
+.acct-danger { display: flex; gap: 8px; flex-wrap: wrap; }
+.pdx-device-note { font-size: 13px; opacity: .8; margin: 10px 0 0; }
+.pdx-device-note a { color: #7fd3ff; cursor: pointer; }
+@media (max-width: 430px) {
+  .app-header .brand { font-size: 15px; }
+  .header-right { gap: 6px; }
+}

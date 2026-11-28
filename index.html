@@ -80,6 +80,8 @@
       <span class="brand-name">Pokémon Codenames</span>
     </div>
     <div class="header-right">
+      <button class="btn btn-ghost btn-mini" id="hdr-pokedex" title="Your Pokédex" aria-label="Your Pokédex">📕</button>
+      <button class="btn btn-ghost btn-mini" id="hdr-account" title="Save your progress" aria-label="Your progress and account">👤<span class="hdr-dot hidden" id="hdr-account-dot"></span></button>
       <button class="btn btn-ghost btn-mini" id="sound-toggle" title="Sound effects" aria-label="Toggle sound effects">🔊</button>
       <button class="btn btn-ghost btn-mini hidden" id="refresh-btn">↻ Refresh</button>
       <div class="room-pill hidden" id="room-pill">
@@ -98,6 +100,15 @@
     </div>
 
     <div class="theme-banner hidden" id="landing-theme-banner"></div>
+
+    <div class="save-prompt hidden" id="save-prompt">
+      <div><strong>💾 Save your progress</strong>
+        <div class="sub" id="save-prompt-text">Your Pokédex, gems and streaks live on this device. Save them so you never lose them – and play on any device.</div></div>
+      <div class="save-prompt-btns">
+        <button class="btn btn-primary btn-mini" id="save-prompt-go">Save it</button>
+        <button class="btn btn-ghost btn-mini" id="save-prompt-later">Not now</button>
+      </div>
+    </div>
 
     <div class="daily-cta">
       <div class="daily-cta-text">
@@ -130,6 +141,81 @@
   </section>
 
   <!-- ==================================================================
+       ACCOUNT / SAVE PROGRESS SCREEN
+       ================================================================== -->
+  <section class="screen" id="screen-account">
+    <div class="pokedex-wrap account-wrap">
+      <div class="daily-play-header">
+        <div>
+          <div class="daily-play-title">👤 Your progress</div>
+          <div class="daily-play-sub" id="acct-status">Loading…</div>
+        </div>
+        <div class="daily-header-btns"><button class="btn btn-ghost btn-mini" id="acct-back-btn">← Back</button></div>
+      </div>
+
+      <div class="acct-card acct-explain">
+        <strong>How your progress is kept</strong>
+        <p>You don't need an account to play. This browser keeps a private, anonymous ID, and your solves, streaks, Pokédex and gems are saved against it. If you clear your browser data or switch phone, that ID is gone – so save your progress to keep it safe and use it on any device.</p>
+      </div>
+
+      <div class="acct-card" id="acct-email-card">
+        <strong>📧 Save with your email</strong>
+        <p class="sub">We'll email you a 6-digit code. Your email is only used to sign you in – nothing else.</p>
+        <div class="acct-row" id="acct-email-row">
+          <input type="email" id="acct-email" placeholder="you@example.com" autocomplete="email">
+          <button class="btn btn-primary btn-mini" id="acct-email-send">Send code</button>
+        </div>
+        <div class="acct-row hidden" id="acct-code-row">
+          <input type="text" id="acct-otp" inputmode="numeric" maxlength="8" placeholder="6-digit code" autocomplete="one-time-code">
+          <button class="btn btn-primary btn-mini" id="acct-otp-go">Confirm</button>
+        </div>
+        <label class="acct-check"><input type="checkbox" id="acct-remind"> Email me if I'm about to lose a streak (optional)</label>
+        <div class="acct-msg" id="acct-email-msg"></div>
+      </div>
+
+      <div class="acct-card" id="acct-code-card">
+        <strong>🔑 Save with a code instead (no email)</strong>
+        <p class="sub">A secret phrase that unlocks your progress on another device. No personal details – but if you lose it, we can't get it back.</p>
+        <button class="btn btn-ghost btn-mini" id="acct-code-make">Make my save code</button>
+        <div class="acct-codebox hidden" id="acct-codebox"></div>
+      </div>
+
+      <div class="acct-card">
+        <strong>📲 Already saved on another device?</strong>
+        <p class="sub">Bring it here – anything you've done on this device is combined with it, so nothing is lost.</p>
+        <div class="acct-row">
+          <input type="email" id="acct-signin-email" placeholder="Your email" autocomplete="email">
+          <button class="btn btn-ghost btn-mini" id="acct-signin-send">Email me a code</button>
+        </div>
+        <div class="acct-row hidden" id="acct-signin-code-row">
+          <input type="text" id="acct-signin-otp" inputmode="numeric" maxlength="8" placeholder="6-digit code" autocomplete="one-time-code">
+          <button class="btn btn-primary btn-mini" id="acct-signin-go">Sign in</button>
+        </div>
+        <div class="acct-row">
+          <input type="text" id="acct-restore-code" placeholder="or enter a save code" autocomplete="off" autocapitalize="off">
+          <button class="btn btn-ghost btn-mini" id="acct-restore-go">Use code</button>
+        </div>
+        <div class="acct-msg" id="acct-signin-msg"></div>
+      </div>
+
+      <div class="acct-card">
+        <strong>🏷️ Public name (optional)</strong>
+        <p class="sub">Only shown if we add things like friend comparisons. Leave blank to stay anonymous.</p>
+        <div class="acct-row">
+          <input type="text" id="acct-name" maxlength="20" placeholder="Trainer name">
+          <button class="btn btn-ghost btn-mini" id="acct-name-save">Save</button>
+        </div>
+        <div class="acct-msg" id="acct-name-msg"></div>
+      </div>
+
+      <div class="acct-card acct-danger">
+        <button class="btn btn-ghost btn-mini hidden" id="acct-signout">Sign out of this device</button>
+        <button class="btn btn-ghost btn-mini" id="acct-delete">Delete my data</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================================================================
        POKÉDEX SCREEN
        ================================================================== -->
   <section class="screen" id="screen-pokedex">
@@ -141,6 +227,7 @@
         </div>
         <div class="daily-header-btns"><button class="btn btn-ghost btn-mini" id="pokedex-back-btn">← Back</button></div>
       </div>
+      <div class="pdx-device-note" id="pdx-device-note"></div>
       <div class="gem-panel" id="pokedex-gems"></div>
       <div class="pokedex-tabs" id="pokedex-tabs"></div>
       <div class="pokedex-summary" id="pokedex-summary"></div>
