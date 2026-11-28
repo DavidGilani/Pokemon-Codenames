@@ -4072,7 +4072,15 @@ function initAccountScreen() {
     const box = $("#acct-codebox");
     box.classList.remove("hidden");
     if (error || !data) { box.textContent = "Couldn't make a code – check your connection."; return; }
-    box.innerHTML = `${escapeHtml(code)}<small>📸 Screenshot or write this down now – it won't be shown again. Any older code stops working.</small>`;
+    let copied = false;
+    try { await navigator.clipboard.writeText(code); copied = true; } catch (_) {}
+    box.innerHTML = `${escapeHtml(code)}
+      <div class="acct-row"><button class="btn btn-ghost btn-mini" id="acct-code-copy">📋 Copy code</button></div>
+      <small>${copied ? "✅ Copied to your clipboard. " : ""}Keep it somewhere safe (a note or screenshot) – it won't be shown again. Any older code stops working.</small>`;
+    $("#acct-code-copy").addEventListener("click", async () => {
+      try { await navigator.clipboard.writeText(code); toast("Save code copied"); }
+      catch (_) { toast("Couldn't copy – please write it down."); }
+    });
     await _afterAccountChange();
   });
 
