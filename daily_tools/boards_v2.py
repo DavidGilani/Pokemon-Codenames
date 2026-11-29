@@ -1349,3 +1349,66 @@ board("2026-12-15","mixed","Medium",[
          "Seedot":("BRANCH",2,"Seedot hangs from a tree branch by the stalk on its head."),
          "Dhelmise":("KELP",2,"Dhelmise is a clump of green kelp-like seaweed attached to an anchor."),
          "Mareanie":("SPIKES",2,"Mareanie has poisonous spikes on its head that it stabs into prey.")})
+
+# ===== 12-16 Wed : CHALLENGING (mixed; gen1 already live) =====
+board("2026-12-16","mixed","Challenging",[
+  ("DRAGON",1,"type:dragon",["Goomy","Jangmo-o","Noibat","Applin"],"Goomy, Jangmo-o, Noibat and Applin are the board's Dragon-types -- yes, even little Applin, a dragon hiding inside an apple."),
+  ("FRUIT",3,"food:fruit",["Tropius","Bounsweet","Applin"],"Three fruity Pokémon: Tropius grows bunches of delicious bananas around its neck, Bounsweet is a sweet-smelling round berry, and Applin lives inside an apple."),
+  ("RIBBONS",2,"sprite:ribbons",["Sylveon"],"Look at the sprite: Sylveon trails long pink-and-blue ribbon-like feelers, which it wraps around its trainer's arm to sense their feelings."),
+  ("BOSS",4,"genus:big-boss",["Honchkrow"],"A Pokédex category: Honchkrow is officially the 'Big Boss Pokémon' -- a mob-boss crow in a fedora-like crest that commands flocks of Murkrow."),
+  ("SNOOZE",3,"lore:asleep",["Komala"],"Komala never wakes up: the Pokédex says it is born asleep and dies asleep, spending its whole life dozing while hugging its log -- it even battles in its sleep."),
+], exclude=sorted(set(["Tsareena","Steenee","Exeggcute","Exeggutor","Cherubi","Cherrim","Flapple","Appletun","Dipplin","Hydrapple","Lotad","Lombre","Ludicolo","Pumpkaboo","Gourgeist","Seedot","Shuckle","Smoliv","Dolliv","Arboliva","Comfey",
+    "Eevee","Vaporeon","Jolteon","Flareon","Espeon","Umbreon","Leafeon","Glaceon","Kirlia","Gardevoir","Lopunny","Furfrou",
+    "Murkrow","Kingambit","Bisharp","Persian","Krookodile","Slaking","Mismagius","Hatterene",
+    "Pecharunt","Greedent","Skwovet","Uxie","Mesprit","Azelf","Snorlax","Munchlax","Slakoth","Slaking","Teddiursa","Bewear","Stufful","Spinda","Drowzee","Hypno","Cubchoo"])),
+  hints={"Goomy":("SLIMY",2,"Goomy is a tiny, slimy dragon coated in a slippery membrane."),
+         "Jangmo-o":("SCALES",2,"Jangmo-o's scales clang together like a warning before it fights."),
+         "Noibat":("EARS",2,"Noibat's huge ears fire out sound waves strong enough to stun a grown man."),
+         "Applin":("CORE",3,"Applin is a tiny dragon that hides deep in the core of an apple."),
+         "Tropius":("BANANAS",2,"Tropius grows bunches of tasty bananas around its neck."),
+         "Bounsweet":("BERRY",3,"Bounsweet is a round, sweet-smelling berry that lures in hungry Pokémon."),
+         "Sylveon":("FEELERS",2,"Sylveon's ribbon-like feelers can sense what others are feeling."),
+         "Honchkrow":("FEDORA",2,"Honchkrow's head crest looks just like a gangster's fedora hat."),
+         "Komala":("LOG",2,"Komala sleeps all day hugging a log it never lets go of.")})
+
+# ===== 12-17 Thu : HARD =====
+board("2026-12-17","gen1","Hard",[
+  ("POWER-PLANT",4,"place:power-plant",["Zapdos","Electrode"],"Both lurk in Kanto's abandoned Power Plant in Red & Blue: Zapdos roosts at the very end, and Electrode disguise themselves as item Poké Balls to ambush trainers."),
+  ("ASH",3,"trainer:ash",["Butterfree","Charizard","Pidgeot"],"All three belonged to Ash in the anime: his very first catch (Caterpie, which became Butterfree), the disobedient Charizard, and Pidgeot -- all three were released or left behind at some point."),
+  ("LEECH-SEED",4,"move:leech-seed",["Ivysaur","Exeggcute"],"In Red & Blue only Bulbasaur's family and Exeggcute learn Leech Seed by levelling up -- the move plants a seed that drains the foe's HP every turn."),
+  ("SERPENT",3,"arch:serpent",["Gyarados","Dragonair"],"Two great sea serpents: Gyarados is a furious water serpent that evolved from Magikarp, and Dragonair is a graceful serpent said to control the weather."),
+  ("FEATHERS",2,"sprite:feathers",["Pidgeot","Zapdos"],"Look at the sprites: Pidgeot's long plume of head feathers and Zapdos's spiky, jagged plumage are the board's only feathers."),
+], exclude=sorted(set(["Pikachu","Raichu","Magnemite","Magneton","Voltorb","Electabuzz","Grimer","Muk","Jolteon",
+    "Caterpie","Metapod","Pidgey","Pidgeotto","Bulbasaur","Venusaur","Charmander","Charmeleon","Squirtle","Krabby","Kingler","Primeape","Tauros","Lapras","Snorlax","Haunter","Exeggutor",
+    "Ekans","Arbok","Dratini","Dragonite","Onix","Seadra","Magikarp",
+    "Spearow","Fearow","Doduo","Dodrio","Farfetch'd","Articuno","Moltres","Aerodactyl"])),
+  hints={"Zapdos":("THUNDER",3,"Zapdos is the legendary bird of lightning -- it appears from thunderclouds."),
+         "Electrode":("BALL",2,"Electrode looks just like a giant Poké Ball turned upside down."),
+         "Butterfree":("SCALES",2,"Butterfree's wings are coated in toxic powdery scales."),
+         "Charizard":("WINGS",2,"Charizard flies on big orange-and-teal wings and breathes fire."),
+         "Pidgeot":("CREST",2,"Pidgeot has a long, colourful crest of feathers on its head."),
+         "Ivysaur":("BUD",2,"Ivysaur has a big pink bud on its back that's about to bloom."),
+         "Exeggcute":("SEEDS",3,"Exeggcute looks like eggs, but they are really seeds."),
+         "Gyarados":("FURY",3,"Gyarados is famous for its furious temper -- it destroys everything around it."),
+         "Dragonair":("ORBS",2,"Dragonair has crystal orbs on its neck and tail.")})
+board("2026-12-17","mixed","Hard",[
+  ("GUITAR",3,"music:guitar",["Toxtricity"],"Toxtricity is a punk rocker: it plays the rows of spikes on its chest like an electric guitar, strumming out loud electric riffs."),
+  ("SPORE",4,"move:spore",["Breloom"],"Breloom's signature trick is Spore, a move that never misses at putting the target to sleep -- it then pummels them with its stretchy arms."),
+  ("NIGHT",5,"evo:night",["Weavile","Gliscor","Amaura"],"They all evolve at night: Sneasel becomes Weavile while holding a Razor Claw, Gligar becomes Gliscor while holding a Razor Fang, and Amaura grows into Aurorus only if it levels up at night."),
+  ("DESERT",3,"habitat:desert",["Cacturne","Hippowdon","Trapinch"],"All three are desert dwellers: Cacturne roams arid deserts, Hippowdon blasts sand from its body, and Trapinch digs pit traps in the dunes waiting for prey to fall in."),
+  ("SOLDIER",3,"job:soldier",["Falinks"],"Falinks is a squad of six soldiers -- five troopers and a brass leader -- that march in formation and obey their leader's commands."),
+], exclude=sorted(set(ex("trainer:Kabu",extra=[
+    "Toxel","Kricketot","Kricketune","Rillaboom","Noivern","Noibat","Exploud","Chatot","Primarina","Meloetta","Jigglypuff",
+    "Cacnea","Bramblin","Brambleghast","Maractus","Sandaconda","Silicobra","Krookodile","Krokorok","Sandile","Flygon","Vibrava","Helioptile","Heliolisk","Sigilyph","Hippopotas","Dwebble","Crustle","Larvitar","Sandshrew","Sandslash",
+    "Numel","Camerupt","Gible","Gabite","Garchomp","Dugtrio","Diglett","Baltoy","Claydol","Yamask","Cofagrigus","Darumaka","Darmanitan","Larvesta","Volcarona","Scraggy","Scrafty",
+    "Hoothoot","Noctowl","Murkrow","Honchkrow","Misdreavus","Mismagius","Lampent","Chandelure","Doublade","Aegislash","Lunatone","Cresselia","Darkrai","Chingling","Chimecho","Lycanroc","Rockruff","Aurorus","Sneasel","Gligar","Eevee",
+    "Umbreon","Sneasler","Cosmog","Cosmoem","Lunala","Solgaleo","Thievul","Nickit","Fomantis","Lurantis","Kommo-o","Hakamo-o","Paras","Parasect","Shroomish","Foongus","Amoonguss","Brute Bonnet","Toedscool","Toedscruel","Morelull","Shiinotic","Durant","Vespiquen","Combee","Pawniard","Bisharp","Kingambit","Sirfetch'd","Escavalier"]))),
+  hints={"Toxtricity":("PUNK",3,"Toxtricity is a punk-rock Pokémon with a spiky mohawk."),
+         "Cacturne":("NEEDLES",2,"Cacturne is a walking cactus covered in sharp needles."),
+         "Weavile":("CLAWS",2,"Weavile carves secret signs into trees with its sharp claws."),
+         "Gliscor":("FANGS",2,"Gliscor hangs upside down from branches and swoops down with its fangs bared."),
+         "Amaura":("FROZEN",3,"Amaura was revived from a fossil -- it lived in an ancient, frozen land."),
+         "Breloom":("JABS",3,"Breloom throws lightning-fast punches with its stretchy arms."),
+         "Hippowdon":("SAND",2,"Hippowdon blasts huge clouds of sand from the vents on its body."),
+         "Trapinch":("JAWS",2,"Trapinch has an enormous head and powerful jaws that never let go."),
+         "Falinks":("FORMATION",3,"Falinks march in formation behind their leader.")})

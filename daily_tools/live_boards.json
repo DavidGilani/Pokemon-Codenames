@@ -5045,6 +5045,159 @@
   ]
  },
  {
+  "date": "2026-12-16",
+  "pool": "mixed",
+  "clues": [
+   {
+    "word": "DRAGON",
+    "n": 4,
+    "cat": 1,
+    "m": [
+     "Applin",
+     "Goomy",
+     "Noibat",
+     "Jangmo-o"
+    ]
+   },
+   {
+    "word": "RIBBONS",
+    "n": 1,
+    "cat": 2,
+    "m": [
+     "Sylveon"
+    ]
+   },
+   {
+    "word": "BOSS",
+    "n": 1,
+    "cat": 4,
+    "m": [
+     "Honchkrow"
+    ]
+   },
+   {
+    "word": "FRUIT",
+    "n": 3,
+    "cat": 3,
+    "m": [
+     "Applin",
+     "Bounsweet",
+     "Tropius"
+    ]
+   },
+   {
+    "word": "SNOOZE",
+    "n": 1,
+    "cat": 3,
+    "m": [
+     "Komala"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-17",
+  "pool": "gen1",
+  "clues": [
+   {
+    "word": "LEECH-SEED",
+    "n": 2,
+    "cat": 4,
+    "m": [
+     "Exeggcute",
+     "Ivysaur"
+    ]
+   },
+   {
+    "word": "FEATHERS",
+    "n": 2,
+    "cat": 2,
+    "m": [
+     "Zapdos",
+     "Pidgeot"
+    ]
+   },
+   {
+    "word": "SERPENT",
+    "n": 2,
+    "cat": 3,
+    "m": [
+     "Dragonair",
+     "Gyarados"
+    ]
+   },
+   {
+    "word": "ASH",
+    "n": 3,
+    "cat": 3,
+    "m": [
+     "Charizard",
+     "Butterfree",
+     "Pidgeot"
+    ]
+   },
+   {
+    "word": "POWER-PLANT",
+    "n": 2,
+    "cat": 4,
+    "m": [
+     "Zapdos",
+     "Electrode"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-17",
+  "pool": "mixed",
+  "clues": [
+   {
+    "word": "NIGHT",
+    "n": 3,
+    "cat": 5,
+    "m": [
+     "Amaura",
+     "Weavile",
+     "Gliscor"
+    ]
+   },
+   {
+    "word": "DESERT",
+    "n": 3,
+    "cat": 3,
+    "m": [
+     "Trapinch",
+     "Hippowdon",
+     "Cacturne"
+    ]
+   },
+   {
+    "word": "GUITAR",
+    "n": 1,
+    "cat": 3,
+    "m": [
+     "Toxtricity"
+    ]
+   },
+   {
+    "word": "SPORE",
+    "n": 1,
+    "cat": 4,
+    "m": [
+     "Breloom"
+    ]
+   },
+   {
+    "word": "SOLDIER",
+    "n": 1,
+    "cat": 3,
+    "m": [
+     "Falinks"
+    ]
+   }
+  ]
+ },
+ {
   "date": "2026-12-19",
   "pool": "mixed",
   "clues": [
