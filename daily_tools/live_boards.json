@@ -5198,6 +5198,164 @@
   ]
  },
  {
+  "date": "2026-12-18",
+  "pool": "gen1",
+  "clues": [
+   {
+    "word": "SNAKE",
+    "n": 3,
+    "cat": 3,
+    "m": [
+     "Arbok",
+     "Ekans",
+     "Dratini"
+    ]
+   },
+   {
+    "word": "PRIZE",
+    "n": 2,
+    "cat": 4,
+    "m": [
+     "Porygon",
+     "Dratini"
+    ]
+   },
+   {
+    "word": "MUSHROOM",
+    "n": 1,
+    "cat": 2,
+    "m": [
+     "Parasect"
+    ]
+   },
+   {
+    "word": "BURROW",
+    "n": 2,
+    "cat": 3,
+    "m": [
+     "Sandslash",
+     "Dugtrio"
+    ]
+   },
+   {
+    "word": "SPEED",
+    "n": 3,
+    "cat": 5,
+    "m": [
+     "Jolteon",
+     "Dugtrio",
+     "Aerodactyl"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-18",
+  "pool": "mixed",
+  "clues": [
+   {
+    "word": "ARCHER",
+    "n": 1,
+    "cat": 3,
+    "m": [
+     "Decidueye"
+    ]
+   },
+   {
+    "word": "FLEECE",
+    "n": 2,
+    "cat": 2,
+    "m": [
+     "Mareep",
+     "Wooloo"
+    ]
+   },
+   {
+    "word": "PIG",
+    "n": 2,
+    "cat": 3,
+    "m": [
+     "Lechonk",
+     "Spoink"
+    ]
+   },
+   {
+    "word": "MALE",
+    "n": 3,
+    "cat": 5,
+    "m": [
+     "Braviary",
+     "Mothim",
+     "Throh"
+    ]
+   },
+   {
+    "word": "KAHILI",
+    "n": 2,
+    "cat": 4,
+    "m": [
+     "Toucannon",
+     "Braviary"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-19",
+  "pool": "gen1",
+  "clues": [
+   {
+    "word": "THUNDER-STONE",
+    "n": 2,
+    "cat": 5,
+    "m": [
+     "Pikachu",
+     "Eevee"
+    ]
+   },
+   {
+    "word": "NORMAL",
+    "n": 4,
+    "cat": 1,
+    "m": [
+     "Rattata",
+     "Lickitung",
+     "Pidgey",
+     "Eevee"
+    ]
+   },
+   {
+    "word": "FIRE-STONE",
+    "n": 3,
+    "cat": 5,
+    "m": [
+     "Vulpix",
+     "Growlithe",
+     "Eevee"
+    ]
+   },
+   {
+    "word": "MOUSE",
+    "n": 2,
+    "cat": 4,
+    "m": [
+     "Pikachu",
+     "Rattata"
+    ]
+   },
+   {
+    "word": "PURPLE",
+    "n": 3,
+    "cat": 1,
+    "m": [
+     "Nidoran♂",
+     "Rattata",
+     "Zubat"
+    ]
+   }
+  ]
+ },
+ {
   "date": "2026-12-19",
   "pool": "mixed",
   "clues": [

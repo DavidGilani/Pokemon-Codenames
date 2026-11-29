@@ -1412,3 +1412,59 @@ board("2026-12-17","mixed","Hard",[
          "Hippowdon":("SAND",2,"Hippowdon blasts huge clouds of sand from the vents on its body."),
          "Trapinch":("JAWS",2,"Trapinch has an enormous head and powerful jaws that never let go."),
          "Falinks":("FORMATION",3,"Falinks march in formation behind their leader.")})
+
+# ===== 12-18 Fri : HARD =====
+board("2026-12-18","gen1","Hard",[
+  ("PRIZE",4,"place:game-corner",["Porygon","Dratini"],"Both are Celadon Game Corner prizes in Red & Blue -- you had to win thousands of coins on the slot machines to swap for a Porygon or a Dratini."),
+  ("SPEED",5,"stat:speed",["Jolteon","Aerodactyl","Dugtrio"],"The board's three fastest Pokémon: Jolteon and Aerodactyl both have a base Speed of 130, and Dugtrio 120 -- it can tunnel at 60 mph."),
+  ("SNAKE",3,"arch:snake",["Ekans","Arbok","Dratini"],"Three snakes: Ekans and Arbok are cobras (their names are 'snake' and 'kobra' backwards), and Dratini is a long, serpentine baby dragon that sheds its skin as it grows."),
+  ("BURROW",3,"lore:burrow",["Dugtrio","Sandslash"],"Both live underground: Dugtrio are mole-like triplets that tunnel up to 60 miles below the surface, and Sandslash burrows into dry sand and curls up to protect itself."),
+  ("MUSHROOM",2,"sprite:mushroom",["Parasect"],"Look at the sprite: Parasect is almost entirely a giant red mushroom -- the fungus has taken over the bug underneath and controls it."),
+], exclude=sorted(set([n for n in GEN1 if FACTS[n]["base"]["speed"]>=110]+["Abra","Clefairy","Nidorina","Nidorino","Scyther","Pinsir","Dragonair","Dragonite",
+    "Onix","Gyarados","Seadra","Diglett","Sandshrew","Rhyhorn","Rhydon","Paras","Vileplume","Gloom","Oddish"])-{"Jolteon","Aerodactyl","Dugtrio"}),
+  hints={"Porygon":("DIGITAL",3,"Porygon is a man-made Pokémon built from computer code."),
+         "Dratini":("SHEDS",3,"Dratini keeps shedding its skin as it grows longer."),
+         "Jolteon":("SPIKY",2,"Jolteon's fur stands up in sharp, electrified spikes."),
+         "Aerodactyl":("AMBER",3,"Aerodactyl was revived from DNA found in a piece of old amber."),
+         "Dugtrio":("MOLES",2,"Dugtrio is three little moles poking out of the ground."),
+         "Ekans":("COILS",2,"Ekans coils up to rest and strikes quickly."),
+         "Arbok":("HOOD",2,"Arbok's hood has a scary face pattern to frighten enemies."),
+         "Sandslash":("SPINES",2,"Sandslash's back is covered in sharp spines."),
+         "Parasect":("FUNGUS",3,"Parasect is a bug that has been taken over by the fungus on its back.")})
+board("2026-12-18","mixed","Hard",[
+  ("MALE",5,"gender:male",["Throh","Mothim","Braviary"],"A Pokédex secret: Throh, Mothim and Braviary are always male -- you will never find a female of any of them."),
+  ("KAHILI",4,"trainer:Kahili",["Braviary","Toucannon"],"Both fly for Kahili, the golf-loving Flying-type Elite Four member in Pokémon Sun & Moon -- Toucannon is her ace and Braviary joins her in Ultra Sun & Moon."),
+  ("ARCHER",3,"job:archer",["Decidueye"],"Decidueye is a hooded archer owl: it plucks arrow-quills from its wings and fires them with pinpoint accuracy."),
+  ("FLEECE",2,"sprite:wool",["Mareep","Wooloo"],"Look at the sprites: Mareep and Wooloo are both covered in a big, fluffy white fleece -- Mareep's even stores static electricity."),
+  ("PIG",3,"arch:pig",["Spoink","Lechonk"],"Two little pigs: Spoink is a bouncing pig balancing a pearl on its head, and Lechonk is a grey piglet that sniffs out food."),
+], exclude=sorted(set([n for n,r in FACTS.items() if r["gender"]=="male-only"]+["Skarmory","Crobat","Oricorio","Pikipek","Trumbeak","Rufflet",
+    "Rowlet","Dartrix","Flaaffy","Ampharos","Dubwool","Swablu","Altaria","Cottonee","Whimsicott","Bouffalant","Eldegoss","Gossifleur","Furfrou",
+    "Grumpig","Oinkologne","Tepig","Pignite","Emboar","Swinub","Piloswine","Mamoswine","Mankey","Primeape","Annihilape","Sawk"])-{"Throh","Mothim","Braviary"}),
+  hints={"Throh":("JUDO",3,"Throh is a judo master that throws foes much bigger than itself."),
+         "Mothim":("NECTAR",3,"Mothim flutters at night stealing nectar from Combee's hives."),
+         "Braviary":("EAGLE",3,"Braviary is a brave, battle-scarred eagle."),
+         "Toucannon":("BEAK",2,"Toucannon's huge beak heats up and fires seeds like bullets."),
+         "Decidueye":("HOOD",2,"Decidueye wears a leafy hood over its head."),
+         "Mareep":("STATIC",3,"Mareep's fluffy coat builds up static electricity."),
+         "Wooloo":("FLUFFY",2,"Wooloo is so fluffy it can roll down hills without getting hurt."),
+         "Spoink":("BOUNCE",3,"Spoink bounces on its springy tail -- if it stops, its heart stops."),
+         "Lechonk":("SNOUT",2,"Lechonk uses its sensitive snout to sniff out food.")})
+
+# ===== 12-19 Sat : BRUTAL (gen1; mixed already live) =====
+board("2026-12-19","gen1","Brutal",[
+  ("FIRE-STONE",5,"evo:fire-stone",["Vulpix","Growlithe","Eevee"],"A Fire Stone evolves all three: Vulpix becomes Ninetales, Growlithe becomes Arcanine, and Eevee becomes Flareon."),
+  ("THUNDER-STONE",5,"evo:thunder-stone",["Pikachu","Eevee"],"A Thunder Stone evolves both: Pikachu into Raichu and Eevee into Jolteon. Eevee is the double -- it reacts to both stones!"),
+  ("MOUSE",4,"genus:mouse",["Pikachu","Rattata"],"A Pokédex category: Pikachu and Rattata are both officially the 'Mouse Pokémon'."),
+  ("NORMAL",1,"type:normal",["Eevee","Rattata","Lickitung","Pidgey"],"Eevee, Rattata, Lickitung and Pidgey are the board's Normal-types -- one of two easy anchors on a Brutal board."),
+  ("PURPLE",1,"colour:purple",["Rattata","Nidoran♂","Zubat"],"Rattata, Nidoran♂ and Zubat are the board's purple Pokémon -- a gnawing rat, a spiky little poison rabbit and a blue-and-purple cave bat."),
+], exclude=sorted(set(["Ninetales","Arcanine","Flareon","Raichu","Jolteon","Vaporeon","Gloom","Weepinbell","Exeggcute","Poliwhirl","Shellder","Staryu","Nidorina","Nidorino","Clefairy","Jigglypuff",
+    "Raticate","Sandshrew","Sandslash","Nidorino","Nidoking","Golbat"]+colour2("purple"))-{"Rattata","Nidoran♂","Zubat"}),
+  hints={"Vulpix":("SIX",3,"Vulpix is born with one white tail that splits into six as it grows."),
+         "Growlithe":("LOYAL",3,"Growlithe is fiercely loyal and will bark to protect its trainer."),
+         "Eevee":("EVOLVES",3,"Eevee's unstable genes let it evolve in more ways than any other Pokémon."),
+         "Pikachu":("CHEEKS",2,"Pikachu stores electricity in its red cheek pouches."),
+         "Rattata":("TEETH",2,"Rattata's front teeth never stop growing, so it gnaws on everything."),
+         "Nidoran♂":("EARS",2,"Nidoran♂ has huge ears that it twitches to listen for danger."),
+         "Lickitung":("TONGUE",2,"Lickitung's tongue is twice as long as its body."),
+         "Pidgey":("BIRD",3,"Pidgey is a gentle little bird that kicks up sand to blind enemies."),
+         "Zubat":("EYELESS",3,"Zubat has no eyes -- it flies through dark caves using ultrasonic waves.")})
