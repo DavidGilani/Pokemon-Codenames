@@ -6196,5 +6196,192 @@
     ]
    }
   ]
+ },
+ {
+  "date": "2026-12-31",
+  "pool": "gen1",
+  "clues": [
+   {
+    "word": "PENDULUM",
+    "n": 1,
+    "cat": 2,
+    "m": [
+     "Hypno"
+    ]
+   },
+   {
+    "word": "MINERAL",
+    "n": 2,
+    "cat": 5,
+    "m": [
+     "Voltorb",
+     "Golem"
+    ]
+   },
+   {
+    "word": "BUBBLE",
+    "n": 3,
+    "cat": 4,
+    "m": [
+     "Horsea",
+     "Kingler",
+     "Wartortle"
+    ]
+   },
+   {
+    "word": "NOCTURNAL",
+    "n": 3,
+    "cat": 3,
+    "m": [
+     "Oddish",
+     "Venonat",
+     "Meowth"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-31",
+  "pool": "mixed",
+  "clues": [
+   {
+    "word": "BUBBLY",
+    "n": 3,
+    "cat": 3,
+    "m": [
+     "Popplio",
+     "Dewpider",
+     "Froakie"
+    ]
+   },
+   {
+    "word": "BELLS",
+    "n": 2,
+    "cat": 2,
+    "m": [
+     "Chimecho",
+     "Bronzong"
+    ]
+   },
+   {
+    "word": "CLOCK",
+    "n": 1,
+    "cat": 3,
+    "m": [
+     "Hoothoot"
+    ]
+   },
+   {
+    "word": "EXPLOSION",
+    "n": 2,
+    "cat": 4,
+    "m": [
+     "Forretress",
+     "Minior"
+    ]
+   },
+   {
+    "word": "MIDNIGHT",
+    "n": 1,
+    "cat": 4,
+    "m": [
+     "Lycanroc"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2027-01-01",
+  "pool": "gen1",
+  "clues": [
+   {
+    "word": "EARLY-BIRD",
+    "n": 3,
+    "cat": 5,
+    "m": [
+     "Doduo",
+     "Kangaskhan",
+     "Dodrio"
+    ]
+   },
+   {
+    "word": "FIRST",
+    "n": 2,
+    "cat": 4,
+    "m": [
+     "Bulbasaur",
+     "Rhydon"
+    ]
+   },
+   {
+    "word": "DIET",
+    "n": 1,
+    "cat": 3,
+    "m": [
+     "Snorlax"
+    ]
+   },
+   {
+    "word": "GENIUS",
+    "n": 1,
+    "cat": 3,
+    "m": [
+     "Alakazam"
+    ]
+   },
+   {
+    "word": "WORKOUT",
+    "n": 2,
+    "cat": 3,
+    "m": [
+     "Machop",
+     "Poliwrath"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2027-01-01",
+  "pool": "mixed",
+  "clues": [
+   {
+    "word": "DAWN",
+    "n": 2,
+    "cat": 4,
+    "m": [
+     "Buneary",
+     "Pachirisu"
+    ]
+   },
+   {
+    "word": "BABY",
+    "n": 4,
+    "cat": 3,
+    "m": [
+     "Munchlax",
+     "Mantyke",
+     "Bonsly",
+     "Elekid"
+    ]
+   },
+   {
+    "word": "GLUTTONY",
+    "n": 2,
+    "cat": 5,
+    "m": [
+     "Munchlax",
+     "Swalot"
+    ]
+   },
+   {
+    "word": "MUSCLES",
+    "n": 2,
+    "cat": 2,
+    "m": [
+     "Buzzwole",
+     "Conkeldurr"
+    ]
+   }
+  ]
  }
 ]

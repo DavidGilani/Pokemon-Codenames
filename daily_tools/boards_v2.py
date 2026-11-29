@@ -1732,3 +1732,72 @@ board("2026-12-27","mixed","Evil",[
          "Togekiss":("BLESSINGS",3,"Togekiss shares blessings with people who respect one another."),
          "Altaria":("CLOUDS",2,"Altaria's cottony wings look like fluffy clouds."),
          "Audino":("EARS",2,"Audino listens to heartbeats with the feelers on its ears.")})
+
+# ===== 12-31 Thu : HARD (New Year's Eve holiday board, holiday_boards.md) =====
+board("2026-12-31","gen1","Hard",[
+  ("MINERAL",5,"egg:mineral",["Voltorb","Golem"],"Happy New Year's Eve! Two living fireworks -- Voltorb and Golem are both famous for exploding -- and a breeding secret links them: both belong to the Mineral Egg Group."),
+  ("BUBBLE",4,"move:bubble",["Wartortle","Kingler","Horsea"],"Break out the bubbly: in Red & Blue Wartortle, Kingler and Horsea all learn the move Bubble by levelling up."),
+  ("NOCTURNAL",3,"lore:nocturnal",["Oddish","Meowth","Venonat"],"Three night owls ready for midnight: the Pokédex says Oddish wanders at night scattering seeds, Meowth prowls the streets after dark, and Venonat is drawn to bright lights at night."),
+  ("PENDULUM",2,"sprite:pendulum",["Hypno"],"Look at the sprite: Hypno swings a pendulum on a string -- tick-tock, counting down to midnight."),
+], exclude=sorted(set(egg("mineral")+["Squirtle","Blastoise","Krabby","Seadra","Zubat","Golbat","Gastly","Haunter","Gengar","Venomoth","Clefairy","Clefable","Drowzee","Persian","Gloom","Vileplume","Koffing","Weezing"])-{"Voltorb","Golem"}),
+  hints={"Voltorb":("BALL",2,"Voltorb looks just like a Poké Ball -- and explodes if touched."),
+         "Golem":("BOULDER",2,"Golem is a huge living boulder that rolls down mountains."),
+         "Wartortle":("EARS",2,"Wartortle has big furry ears and a fluffy white tail."),
+         "Kingler":("CLAW",2,"Kingler has one enormous claw."),
+         "Horsea":("INK",3,"Horsea squirts ink to escape from bigger foes."),
+         "Oddish":("WEED",3,"Oddish looks like a walking weed with leaves on its head."),
+         "Meowth":("COIN",2,"Meowth has a gold coin on its forehead."),
+         "Venonat":("EYES",2,"Venonat has big red compound eyes."),
+         "Hypno":("YELLOW",2,"Hypno is a tall yellow Pokémon with a white ruff.")})
+board("2026-12-31","mixed","Hard",[
+  ("MIDNIGHT",4,"form:midnight",["Lycanroc"],"Happy New Year's Eve! Lycanroc has a Midnight Form -- a red, bipedal wolf that evolves from Rockruff only at night."),
+  ("EXPLOSION",4,"move:explosion",["Forretress","Minior"],"Fireworks at midnight: Forretress and Minior both learn Explosion by levelling up -- Forretress hurls shell fragments, and Minior is a meteor that bursts in the sky."),
+  ("CLOCK",3,"lore:timekeeper",["Hoothoot"],"Hoothoot is a living clock: the Pokédex says it has an internal organ that senses the Earth's rotation, letting it hoot at exactly the same time every day -- perfect for the countdown."),
+  ("BELLS",2,"sprite:bell",["Chimecho","Bronzong"],"Ring in the New Year: Chimecho is a wind chime and Bronzong is a great bronze temple bell."),
+  ("BUBBLY",3,"lore:bubbles",["Popplio","Dewpider","Froakie"],"Pop the bubbly: Popplio blows balloons of water from its nose, Dewpider lives inside a water bubble on its head, and Froakie wraps itself in a collar of foamy bubbles."),
+], exclude=sorted(set(["Rockruff","Lunala","Darkrai","Umbreon","Lunatone","Cresselia","Noctowl","Misdreavus","Mismagius","Murkrow","Honchkrow","Sableye",
+    "Pineco","Claydol","Baltoy","Gigalith","Boldore","Roggenrola","Garbodor","Trubbish","Solrock","Electrode","Voltorb","Geodude","Graveler","Golem","Koffing","Weezing","Glalie","Magcargo","Drifblim",
+    "Dialga","Celebi","Nickit","Thievul","Klink","Klang","Klinklang","Cosmog","Cosmoem","Magnemite","Magneton","Magnezone","Vaporeon","Chingling","Bronzor","Brionne","Primarina","Araquanid","Frogadier","Greninja","Kingler","Krabby","Corphish","Crawdaunt"])),
+  hints={"Lycanroc":("WOLF",3,"Lycanroc is a rocky wolf with a sharp mane of stone."),
+         "Forretress":("SHELL",2,"Forretress hides inside a hard steel shell."),
+         "Minior":("METEOR",3,"Minior is a little meteor that falls from the upper atmosphere."),
+         "Hoothoot":("OWL",3,"Hoothoot is a little owl that always stands on one foot."),
+         "Chimecho":("WIND",3,"Chimecho rides the wind and rings like a wind chime."),
+         "Bronzong":("TEMPLE",3,"Bronzong is a huge bell that was dug up from ancient temple ruins."),
+         "Popplio":("NOSE",2,"Popplio blows a water balloon from its nose."),
+         "Dewpider":("DOME",2,"Dewpider carries a dome of water on its head like a diving helmet."),
+         "Froakie":("FOAM",2,"Froakie's chest and back give off a foamy collar.")})
+
+# ===== 01-01 Fri : HARD (New Year's Day holiday board, holiday_boards.md) =====
+board("2027-01-01","gen1","Hard",[
+  ("FIRST",4,"trivia:first",["Bulbasaur","Rhydon"],"Happy New Year -- a day of firsts! Bulbasaur is #001 in the National Pokédex, and Rhydon was the very first Pokémon ever designed."),
+  ("EARLY-BIRD",5,"ability:Early Bird",["Doduo","Dodrio","Kangaskhan"],"New Year's resolution: get up early! Doduo, Dodrio and Kangaskhan share the Ability Early Bird, which lets them wake up from sleep twice as fast."),
+  ("DIET",3,"food:diet",["Snorlax"],"The classic resolution: Snorlax needs to go on a diet -- the Pokédex says it eats nearly 900 pounds of food every day before falling asleep."),
+  ("GENIUS",3,"lore:genius",["Alakazam"],"Resolve to learn something new: Alakazam has an IQ of around 5,000 and remembers everything that has ever happened to it."),
+  ("WORKOUT",3,"lore:fitness",["Machop","Poliwrath"],"Time to hit the gym: Machop trains its muscles in every style of martial arts, and Poliwrath is a champion swimmer that easily overtakes the best human swimmers."),
+], exclude=sorted(set(abil("Early Bird")+["Ivysaur","Venusaur","Rhyhorn","Mew","Munchlax","Lickitung","Grimer","Muk","Kadabra","Abra","Mewtwo","Machoke","Machamp","Poliwhirl","Poliwag","Hitmonlee","Hitmonchan","Primeape","Mankey"])-{"Doduo","Dodrio","Kangaskhan"}),
+  hints={"Bulbasaur":("SEED",2,"Bulbasaur was born with a plant seed on its back."),
+         "Rhydon":("HORN",2,"Rhydon's horn spins like a drill and can shatter boulders."),
+         "Doduo":("TWIN",2,"Doduo has two heads that think as one."),
+         "Dodrio":("TRIPLE",2,"Dodrio has three heads -- one each for joy, sorrow and anger."),
+         "Kangaskhan":("JOEY",3,"Kangaskhan raises its baby in its belly pouch."),
+         "Snorlax":("NAPS",3,"Snorlax naps all day and only wakes up to eat."),
+         "Alakazam":("SPOONS",2,"Alakazam holds a silver spoon in each hand."),
+         "Machop":("MUSCLES",2,"Machop's whole body is made of muscle."),
+         "Poliwrath":("SWIMMER",3,"Poliwrath is a powerful swimmer.")})
+board("2027-01-01","mixed","Hard",[
+  ("BABY",3,"role:baby",["Elekid","Bonsly","Mantyke","Munchlax"],"Happy New Year -- a fresh start! Elekid, Bonsly, Mantyke and Munchlax are all baby Pokémon, hatched from Eggs before evolving into Electabuzz, Sudowoodo, Mantine and Snorlax."),
+  ("GLUTTONY",5,"ability:Gluttony",["Munchlax","Swalot"],"After the festive feasting: Munchlax and Swalot share the Ability Gluttony, which makes them eat their held Berry early, as soon as their HP drops to half."),
+  ("DAWN",4,"trainer:Dawn",["Buneary","Pachirisu"],"A new dawn for a new year: Buneary and Pachirisu both belonged to Dawn, Ash's travelling companion in the Diamond & Pearl anime."),
+  ("MUSCLES",2,"sprite:muscles",["Buzzwole","Conkeldurr"],"Look at the sprites: Buzzwole and Conkeldurr are both bulging with muscles -- the New Year's gym resolution, achieved."),
+], exclude=sorted(set([n for n,r in FACTS.items() if r["baby"] or "baby" in r["role"]]+abil("Gluttony")+["Piplup","Prinplup","Empoleon","Lopunny","Mamoswine","Swinub","Piloswine","Togekiss","Togepi","Quilava","Cyndaquil","Ambipom","Aipom",
+    "Machop","Machoke","Machamp","Hariyama","Makuhita","Timburr","Gurdurr","Bewear","Throh","Sawk","Hawlucha","Hitmonchan","Primeape","Pheromosa","Electabuzz","Sudowoodo","Mantine","Snorlax","Morpeko","Crabominable","Crabrawler","Garbodor","Trubbish"])-{"Elekid","Bonsly","Mantyke","Munchlax","Swalot"}),
+  hints={"Elekid":("PLUG",2,"Elekid has two plug-like horns on its head."),
+         "Bonsly":("WEEPS",3,"Bonsly weeps to keep its body moist in dry places."),
+         "Mantyke":("KITE",3,"Mantyke glides through the sea like a kite."),
+         "Munchlax":("APPETITE",3,"Munchlax has a huge appetite and hides food in its fur."),
+         "Swalot":("GULPS",3,"Swalot gulps things down whole with its huge mouth."),
+         "Buneary":("FLUFF",2,"Buneary rolls up its fluffy ears when danger is near."),
+         "Pachirisu":("SQUIRREL",3,"Pachirisu is an electric squirrel that stores static in its cheeks."),
+         "Buzzwole":("MOSQUITO",3,"Buzzwole is like a giant, muscle-bound mosquito."),
+         "Conkeldurr":("PILLARS",2,"Conkeldurr swings two concrete pillars like walking sticks.")})
