@@ -5783,5 +5783,207 @@
     ]
    }
   ]
+ },
+ {
+  "date": "2026-12-24",
+  "pool": "gen1",
+  "clues": [
+   {
+    "word": "CAROL",
+    "n": 2,
+    "cat": 3,
+    "m": [
+     "Jigglypuff",
+     "Lapras"
+    ]
+   },
+   {
+    "word": "HORN",
+    "n": 3,
+    "cat": 2,
+    "m": [
+     "Seel",
+     "Dewgong",
+     "Nidoking"
+    ]
+   },
+   {
+    "word": "ASLEEP",
+    "n": 2,
+    "cat": 3,
+    "m": [
+     "Snorlax",
+     "Abra"
+    ]
+   },
+   {
+    "word": "GIFT",
+    "n": 2,
+    "cat": 4,
+    "m": [
+     "Squirtle",
+     "Lapras"
+    ]
+   },
+   {
+    "word": "SANTA",
+    "n": 1,
+    "cat": 4,
+    "m": [
+     "Jynx"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-24",
+  "pool": "mixed",
+  "clues": [
+   {
+    "word": "SNOW-WARNING",
+    "n": 2,
+    "cat": 5,
+    "m": [
+     "Aurorus",
+     "Vanilluxe"
+    ]
+   },
+   {
+    "word": "ANTLERS",
+    "n": 2,
+    "cat": 2,
+    "m": [
+     "Sawsbuck",
+     "Wyrdeer"
+    ]
+   },
+   {
+    "word": "SNOWFLAKE",
+    "n": 1,
+    "cat": 3,
+    "m": [
+     "Cryogonal"
+    ]
+   },
+   {
+    "word": "CLAUS",
+    "n": 1,
+    "cat": 4,
+    "m": [
+     "Delibird"
+    ]
+   },
+   {
+    "word": "LIGHTS",
+    "n": 3,
+    "cat": 3,
+    "m": [
+     "Chinchou",
+     "Volbeat",
+     "Illumise"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-25",
+  "pool": "gen1",
+  "clues": [
+   {
+    "word": "DINNER",
+    "n": 2,
+    "cat": 3,
+    "m": [
+     "Slowpoke",
+     "Farfetch'd"
+    ]
+   },
+   {
+    "word": "DECORATION",
+    "n": 3,
+    "cat": 3,
+    "m": [
+     "Staryu",
+     "Electrode",
+     "Exeggutor"
+    ]
+   },
+   {
+    "word": "BLIZZARD",
+    "n": 1,
+    "cat": 4,
+    "m": [
+     "Articuno"
+    ]
+   },
+   {
+    "word": "WATER-STONE",
+    "n": 3,
+    "cat": 5,
+    "m": [
+     "Staryu",
+     "Poliwhirl",
+     "Shellder"
+    ]
+   },
+   {
+    "word": "GENEROUS",
+    "n": 1,
+    "cat": 3,
+    "m": [
+     "Chansey"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-25",
+  "pool": "mixed",
+  "clues": [
+   {
+    "word": "FRISK",
+    "n": 3,
+    "cat": 5,
+    "m": [
+     "Banette",
+     "Trevenant",
+     "Gothita"
+    ]
+   },
+   {
+    "word": "DESSERT",
+    "n": 3,
+    "cat": 3,
+    "m": [
+     "Swirlix",
+     "Alcremie",
+     "Appletun"
+    ]
+   },
+   {
+    "word": "BEAR",
+    "n": 1,
+    "cat": 3,
+    "m": [
+     "Teddiursa"
+    ]
+   },
+   {
+    "word": "WREATH",
+    "n": 1,
+    "cat": 2,
+    "m": [
+     "Comfey"
+    ]
+   },
+   {
+    "word": "ROBIN",
+    "n": 1,
+    "cat": 4,
+    "m": [
+     "Fletchling"
+    ]
+   }
+  ]
  }
 ]
