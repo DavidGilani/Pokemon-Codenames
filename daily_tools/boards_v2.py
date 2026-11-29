@@ -1039,18 +1039,20 @@ board("2026-12-09","mixed","Challenging",[
   ("FLYING",1,"type:flying",["Wattrel","Starly","Rookidee"],"Wattrel (Electric/Flying), Starly (Normal/Flying) and Rookidee are the board's only Flying-types."),
   ("SHOVEL",2,"object:shovel",["Sandygast","Palossand"],"Look at the sprites: both have a toy shovel stuck in them -- Sandygast and Palossand are haunted sandcastles that drain the life from anyone who touches them."),
   ("SWEETS",3,"food:candy",["Swirlix"],"Swirlix is a ball of cotton candy -- it eats nothing but sweets, so its fur is sugary and sticky."),
-  # QA 2026-11-14 (owner unsure about BUTLER): renamed to SERVANT -- broader and true of both forms.
-  ("SERVANT",3,"job:servant",["Indeedee"],"Indeedee, the Emotion Pokémon, is a born servant: it reads feelings through the horns on its head and waits on people hand and foot -- the female is even famed as a caretaker, minding children and Pokémon Eggs."),
+  # QA 2026-11-14 (owner unsure about BUTLER) -> SERVANT; QA 2026-11-16 (still not obvious enough for Indeedee):
+  # nightly 2026-11-29 swapped Indeedee out for Timburr under the plainer job clue BUILDER.
+  ("BUILDER",3,"job:builder",["Timburr"],"Timburr is the Muscular Pokémon and a born construction worker: the Pokédex says it always carries squared logs to help out with construction, and its evolutions graduate to steel girders and concrete pillars."),
   ("RIVALS",4,"lore:rivals",["Zangoose","Seviper"],"Zangoose and Seviper are famous rivals -- the Pokédex says they have been bitter enemies since ancient times and fight on sight."),
 ], exclude=["Slurpuff","Alcremie","Milcery","Vanillite","Vanillish","Vanilluxe","Mr. Mime","Mime Jr.","Mr. Rime",
-            "Heatmor","Durant","Electabuzz","Magmar","Electivire","Magmortar","Throh","Sawk","Tornadus","Thundurus","Groudon","Kyogre","Dialga","Palkia","Xerneas","Yveltal","Scyther","Pinsir"],
+            "Heatmor","Durant","Electabuzz","Magmar","Electivire","Magmortar","Throh","Sawk","Tornadus","Thundurus",
+            "Gurdurr","Conkeldurr","Bidoof","Bibarel","Tinkatink","Tinkatuff","Tinkaton","Drilbur","Excadrill","Machop","Machoke","Machamp","Golett","Golurk","Indeedee","Groudon","Kyogre","Dialga","Palkia","Xerneas","Yveltal","Scyther","Pinsir"],
   hints={"Wattrel":("SEABIRD",3,"Wattrel is a seabird that stores electricity in its wings and rides storm winds."),
          "Starly":("FLOCK",3,"Starly gather in huge flocks -- alone they're weak, but together their wingbeats are fierce."),
          "Rookidee":("BOLD",3,"Rookidee is a tiny bird that bravely picks fights with much bigger foes."),
          "Sandygast":("MOUND",2,"Sandygast is a little mound of haunted sand that grows by draining the life of anyone who touches it."),
          "Palossand":("TOWER",2,"Palossand is a towering sand castle that pulls in people who play nearby."),
          "Swirlix":("SUGAR",3,"Swirlix eats so many sweets that its fur is like sticky spun sugar."),
-         "Indeedee":("HORNS",2,"Indeedee senses people's emotions through the horns on its head."),
+         "Timburr":("PLANK",2,"Timburr swings the square wooden beam it always carries as easily as a club."),
          "Zangoose":("CLAWS",2,"Zangoose's razor-sharp claws are its main weapon against Seviper."),
          "Seviper":("BLADE",2,"Seviper's tail ends in a poisonous blade, which it sharpens on rocks.")})
 
