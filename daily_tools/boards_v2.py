@@ -1468,3 +1468,73 @@ board("2026-12-19","gen1","Brutal",[
          "Lickitung":("TONGUE",2,"Lickitung's tongue is twice as long as its body."),
          "Pidgey":("BIRD",3,"Pidgey is a gentle little bird that kicks up sand to blind enemies."),
          "Zubat":("EYELESS",3,"Zubat has no eyes -- it flies through dark caves using ultrasonic waves.")})
+
+# ===== 12-20 Sun : EVIL =====
+board("2026-12-20","gen1","Evil",[
+  ("TRADE",5,"evo:trade",["Kadabra","Haunter","Graveler"],"All three only evolve when you trade them to another player: Kadabra into Alakazam, Haunter into Gengar and Graveler into Golem."),
+  ("CURSE",4,"lore:curse",["Haunter","Ninetales"],"Both lay curses in the Pokédex: grab one of Ninetales' tails and it will curse you for a thousand years, while Haunter's ghostly lick leaves its victim shivering under a curse until the end."),
+  ("HUMAN-LIKE",5,"egg:humanshape",["Kadabra","Hypno","Electabuzz","Mr. Mime"],"A breeding secret: Kadabra, Hypno, Electabuzz and Mr. Mime all belong to the Human-Like Egg Group -- the games' family for Pokémon built on a human-shaped body."),
+  ("SURGE",3,"trainer:surge",["Raichu","Electabuzz"],"Both fight for Lt. Surge, Vermilion City's 'Lightning American' Gym Leader: Raichu is his ace in Red & Blue, and Electabuzz joins his team when you rematch him in Gold & Silver."),
+  ("ALOLA",4,"region:alola-form",["Raichu","Graveler","Persian","Ninetales"],"All four got a new regional form in Pokémon Sun & Moon: Alolan Raichu surfs on its tail, Alolan Graveler is studded with magnetic crystals, Alolan Persian is a haughty round-faced cat, and Alolan Ninetales is an icy Ice/Fairy fox."),
+], exclude=sorted(set(["Machoke","Gastly","Gengar","Cubone","Marowak","Vulpix","Mewtwo","Mew","Drowzee","Poliwag","Poliwhirl","Poliwrath","Exeggcute","Exeggutor",
+    "Abra","Alakazam","Machop","Machamp","Hitmonlee","Hitmonchan","Jynx","Magmar","Voltorb","Electrode","Magnemite","Magneton",
+    "Rattata","Raticate","Sandshrew","Sandslash","Vulpix","Diglett","Dugtrio","Meowth","Geodude","Golem","Grimer","Muk","Marowak","Pikachu"])),
+  hints={"Kadabra":("SPOON",2,"Kadabra holds a silver spoon that amplifies its psychic waves."),
+         "Haunter":("TONGUE",2,"Haunter licks its victims with a gaseous tongue that makes them shiver."),
+         "Graveler":("BOULDER",2,"Graveler rolls down mountain paths like a boulder."),
+         "Hypno":("PENDULUM",2,"Hypno carries a pendulum on a string to hypnotise people."),
+         "Electabuzz":("STRIPES",2,"Electabuzz has yellow fur with black, lightning-like stripes."),
+         "Raichu":("TAIL",2,"Raichu's long, thin tail acts as an earth wire for its electricity."),
+         "Persian":("JEWEL",2,"Persian has a shining red jewel in the middle of its forehead."),
+         "Ninetales":("GOLDEN",2,"Ninetales has a gorgeous golden coat and many flowing tails."),
+         "Mr. Mime":("BARRIER",3,"Mr. Mime builds invisible barriers in the air with its fingertips.")})
+board("2026-12-20","mixed","Evil",[
+  ("GUARDIAN",4,"lore:guardian",["Tapu Koko","Tapu Lele","Tapu Bulu"],"All three are guardian deities of the Alola islands -- Tapu Koko protects Melemele, Tapu Lele guards Akala and Tapu Bulu watches over Ula'ula."),
+  ("PSYCHIC-SURGE",5,"ability:Psychic Surge",["Tapu Lele","Indeedee"],"Both can have the Ability Psychic Surge, which turns the battlefield into Psychic Terrain the moment they enter -- boosting Psychic moves and blocking priority attacks."),
+  ("GRASSY-SURGE",5,"ability:Grassy Surge",["Tapu Bulu","Rillaboom"],"Both can have the Ability Grassy Surge, which covers the battlefield in Grassy Terrain when they enter, healing grounded Pokémon a little each turn."),
+  ("GALAR",3,"region:galar",["Indeedee","Arrokuda","Eiscue","Rillaboom","Clobbopus"],"All five debuted in the Galar region, in Pokémon Sword & Shield -- a butler-like psychic, a spear-nosed barracuda, an ice-cube-headed penguin, the drumming Grass starter and a punchy little octopus."),
+  ("CEPHALOPOD",4,"arch:cephalopod",["Clobbopus","Inkay"],"Both are cephalopods: Clobbopus is an octopus that punches with its tentacles, and Inkay is a squid that flashes hypnotic lights."),
+], exclude=sorted(set([n for n,r in FACTS.items() if r["region"]=="Galar"]+[n for n,r in FACTS.items() if r["genus"]=="Land Spirit Pokémon"]+[
+    "Weezing","Octillery","Remoraid","Malamar","Grapploct","Omanyte","Omastar","Uxie","Mesprit","Azelf","Kubfu","Urshifu","Cosmog","Cosmoem","Solgaleo","Lunala","Necrozma","Magearna","Marshadow","Zeraora"])
+  -{"Indeedee","Arrokuda","Eiscue","Rillaboom","Clobbopus","Tapu Koko","Tapu Lele","Tapu Bulu"}),
+  hints={"Tapu Koko":("ROOSTER",3,"Tapu Koko's shell-like armour is crested like a rooster, and it loves to fight."),
+         "Tapu Lele":("BUTTERFLY",3,"Tapu Lele flutters about like a butterfly, scattering healing scales."),
+         "Tapu Bulu":("HORNS",2,"Tapu Bulu has huge bull-like horns on its shell."),
+         "Indeedee":("ANTENNAE",2,"Indeedee senses feelings through the antenna-like horns on its head."),
+         "Rillaboom":("DRUM",2,"Rillaboom beats a drum made from a tree stump."),
+         "Arrokuda":("SPEAR",2,"Arrokuda's jaw is shaped like a spear, which it uses to strike prey."),
+         "Eiscue":("ICECUBE",2,"Eiscue keeps its head inside a block of ice like an ice cube."),
+         "Clobbopus":("TENTACLES",2,"Clobbopus throws punches with its tentacles."),
+         "Inkay":("SQUID",3,"Inkay is a little squid that flips upside down to attack.")})
+
+# ===== 12-21 Mon : EASY =====
+board("2026-12-21","gen1","Easy",[
+  ("GRASS",1,"type:grass",["Oddish","Bellsprout","Tangela","Bulbasaur"],"Oddish, Bellsprout, Tangela and Bulbasaur are the board's Grass-types -- a walking weed, a bell-shaped flower, a tangle of vines and the very first Pokémon in the Pokédex."),
+  ("ROCK",1,"type:rock",["Omanyte","Rhyhorn"],"Omanyte and Rhyhorn are the board's Rock-types -- an ancient spiral-shelled fossil and a charging rocky rhino."),
+  ("FLYING",1,"type:flying",["Spearow","Doduo"],"Spearow and Doduo are the board's Flying-types -- a scrappy little sparrow and a two-headed running bird."),
+  ("LIZARD",3,"arch:lizard",["Charmander"],"Charmander is the Lizard Pokémon -- a little fire lizard whose tail flame shows how healthy it is."),
+], exclude=["Charmeleon","Charizard","Krabby","Kingler","Kabuto","Kabutops","Paras","Parasect","Pinsir","Shellder","Cloyster","Omastar","Rhydon","Fearow","Dodrio","Pidgey","Pidgeotto","Pidgeot","Gloom","Vileplume","Weepinbell","Victreebel","Ivysaur","Venusaur","Exeggcute","Exeggutor"],
+  hints={"Oddish":("WEED",3,"Oddish looks like a walking weed with leaves sprouting from its head."),
+         "Bellsprout":("STALK",2,"Bellsprout has a thin stalk-like body topped with a bell-shaped head."),
+         "Tangela":("VINES",2,"Tangela is completely hidden under a mass of blue vines."),
+         "Bulbasaur":("SEED",2,"Bulbasaur was born with a plant seed on its back."),
+         "Omanyte":("SPIRAL",2,"Omanyte has a spiral shell, like an ancient ammonite."),
+         "Rhyhorn":("RHINO",3,"Rhyhorn charges like a rocky rhino and forgets why it started running."),
+         "Spearow":("PECK",3,"Spearow is a short-tempered little bird that pecks at anything."),
+         "Doduo":("HEADS",2,"Doduo has two heads that think as a pair."),
+         "Charmander":("TAILFLAME",2,"Charmander has a flame burning on the tip of its tail.")})
+board("2026-12-21","mixed","Easy",[
+  ("DARK",1,"type:dark",["Purrloin","Nickit","Deino"],"Purrloin, Nickit and Deino are the board's Dark-types -- a sly kitten, a sneaky fox and a blind little dragon."),
+  ("FAIRY",1,"type:fairy",["Snubbull","Togepi"],"Snubbull and Togepi are the board's Fairy-types -- a grumpy-looking bulldog and a baby still in its eggshell."),
+  ("GREEN",1,"colour:green",["Snivy","Larvitar","Budew"],"Snivy, Larvitar and Budew are the board's green Pokémon -- a proud little grass snake, a rock-eating baby kaiju and a little flower bud."),
+  ("FROG",3,"arch:frog",["Croagunk"],"Croagunk is based on a poison dart frog -- it puffs up the poison sacs in its cheeks and croaks to scare enemies."),
+], exclude=sorted(set(colour2("green")+["Froakie","Toxicroak","Frogadier","Greninja","Politoed","Poliwag","Poliwhirl","Poliwrath","Seismitoad","Palpitoad","Tympole","Bulbasaur","Ivysaur","Venusaur","Quaxly","Ferrothorn","Ferroseed","Skiddo","Gogoat"])-{"Snivy","Larvitar","Budew"}),
+  hints={"Purrloin":("CUTE",3,"Purrloin acts cute to trick people, then steals their things."),
+         "Nickit":("THIEF",3,"Nickit is a sneaky little fox that steals food."),
+         "Deino":("BLIND",3,"Deino can't see, so it bites anything that moves."),
+         "Snubbull":("UNDERBITE",2,"Snubbull has a big underbite with fangs poking up."),
+         "Togepi":("EGGSHELL",2,"Togepi still wears the bottom half of its eggshell."),
+         "Snivy":("REGAL",3,"Snivy is a proud, regal little grass snake."),
+         "Larvitar":("SOIL",3,"Larvitar is born deep underground and eats soil to grow."),
+         "Budew":("SPRING",3,"Budew's closed flower bud only opens when spring arrives."),
+         "Croagunk":("CHEEKS",2,"Croagunk inflates the poison sacs in its cheeks and croaks.")})
