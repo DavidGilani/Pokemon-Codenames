@@ -2097,6 +2097,14 @@ const TUTORIAL_STEPS = [
   { title: "Handy tools",
     body: "Tap a <strong>clue</strong> to grey it out once you've found its Pokémon, or <strong>press &amp; hold a clue</strong> to adjust how many of its Pokémon you've still to find. <strong>Press &amp; hold a tile</strong> to jot a colour note – handy on harder days when clues overlap.",
     spot: "#daily-clues" },
+  { title: "Catch them all 📕",
+    body: "Win a daily and its Pokémon are <strong>caught</strong> for your Pokédex (the 📕 button, top right). Any Pokémon an extra clue pointed to <strong>gets away</strong> – and catch the same one 10 times to make it <strong>✨ shiny</strong>.",
+    spot: "#hdr-pokedex" },
+  { title: "Streaks & gems 💎",
+    body: "Win day after day to build a <strong>🔥 streak</strong>. Share your result: when a friend finishes that day's puzzle from your link, you earn <strong>gems</strong> – spend 25 to <strong>save a broken streak</strong> or 75 to <strong>roll a random Pokémon</strong>." },
+  { title: "Keep it safe 👤",
+    body: "No sign-up needed – your progress is kept on this device. Tap <strong>👤</strong> to save it with your email or a save code, so you never lose it and can play on any device.",
+    spot: "#hdr-account" },
   { title: "You're ready! 🎉",
     body: "Two puzzles drop daily (Gen I and all-gens), getting tougher Mon → Sun. Finish this practice board whenever – or jump straight into today's puzzle.",
     final: true },
@@ -2496,7 +2504,7 @@ function _qaTutorialFunnel(evU) {
   return `<div class="qa-stats-sec">Tutorial steps</div>
     <table class="qa-stats-tbl"><thead><tr><th>Step reached</th><th>Users</th><th>%</th></tr></thead><tbody>${rows}</tbody></table>
     <table class="qa-stats-tbl"><thead><tr><th>How they left</th><th>Users</th><th>%</th></tr></thead><tbody>${how}</tbody></table>
-    <div class="qa-stats-note">Tracked since 9 Oct 2026. Anyone not in “How they left” closed the page.</div>`;
+    <div class="qa-stats-note">Tracked since 9 Oct 2026; 3 steps (Pokédex, gems, saving) were added before the last step on 29 Nov 2026. Anyone not in “How they left” closed the page.</div>`;
 }
 
 function _qaDateLabel(d) {
@@ -3604,11 +3612,17 @@ function openDailyShareModal() {
   const catchEl = $("#dshare-catch");
   if (catchEl) {
     const nc = daily.newCatches || [];
+    const fresh = nc.filter((p) => p.new !== false);
+    const shinyNow = nc.filter((p) => p.count === SHINY_AT);
     if (daily.outcome === "win" && nc.length) {
-      catchEl.textContent = `📕 +${nc.length} new Pokémon caught: ${nc.slice(0, 4).map((p) => p.name).join(", ")}${nc.length > 4 ? "…" : ""}`;
+      const parts = [];
+      if (fresh.length) parts.push(`📕 ${fresh.length} new: ${fresh.slice(0, 4).map((p) => p.name).join(", ")}${fresh.length > 4 ? "…" : ""}`);
+      else parts.push(`📕 ${nc.length} Pokémon caught again`);
+      if (shinyNow.length) parts.push(`✨ ${shinyNow.map((p) => p.name).join(", ")} turned shiny!`);
+      catchEl.textContent = parts.join(" · ");
       catchEl.hidden = false;
     } else if (daily.outcome === "win" && Array.isArray(daily.newCatches)) {
-      catchEl.textContent = "📕 You'd already caught all of today's Pokémon – nice!";
+      catchEl.textContent = "📕 Today's Pokémon all got away – extra clues pointed to each of them.";
       catchEl.hidden = false;
     } else if (daily.outcome !== "win") {
       catchEl.textContent = "📕 Today's Pokémon got away – win tomorrow to catch them!";
@@ -3661,6 +3675,7 @@ async function _fillDailyRank() {
 // Catches are stored server-side per (anonymous) user. A win catches the day's
 // answers except any an extra clue pointed to (those "get away").
 let _pokedexCache = null;
+const SHINY_AT = 10; // catch a Pokémon this many times and it turns shiny
 let _pokedexView = "gen1";
 
 // Names of the Pokémon the player's revealed extra clues pointed to.
@@ -3735,7 +3750,9 @@ function renderPokedex(d) {
   if (_pokedexView === "gen1") {
     [lo, hi] = [1, 151];
     const n = count(1, 151);
-    summary = `<div class="pdx-total">${n} / 151 caught${n === 151 ? " – Gen I complete! 🏆" : ""}</div>
+    const sh = Object.values(mine).filter((p) => p.id <= 151 && (p.count || 0) >= SHINY_AT).length;
+    summary = `<div class="pdx-total">${n} / 151 caught${n === 151 ? " – Gen I complete! 🏆" : ""}${sh ? ` · ✨ ${sh} shiny` : ""}</div>
+      <div class="qa-stats-note">Catch the same Pokémon ${SHINY_AT} times and it turns ✨ shiny. Tap or hover a Pokémon to see its count.</div>
       <div class="pdx-bar"><i style="width:${pct(n, 151)}%"></i></div>`;
   } else {
     const g = Number(_pokedexView.replace("gen", "")) || 0;
@@ -3764,12 +3781,13 @@ function renderPokedex(d) {
   const cells = [];
   for (let i = lo; i <= hi; i++) {
     const p = mine[i];
-    const mark = p ? (p.caught_on && p.rolled_on ? "✓💎" : p.rolled_on ? "💎" : "✓") : "";
-    const title = p ? `${p.name}${p.caught_on ? " – caught " + p.caught_on : ""}${p.rolled_on ? " – rolled " + p.rolled_on : ""}` : `#${i} – not caught yet`;
-    cells.push(`<div class="pdx-cell ${p ? "" : "missing"}" title="${escapeHtml(title)}">
+    const n = p ? (p.count || 0) : 0, shiny = n >= SHINY_AT;
+    const mark = p ? (shiny ? "✨" : "") + (p.caught_on && p.rolled_on ? "✓💎" : p.rolled_on ? "💎" : "✓") : "";
+    const title = p ? `${p.name}${n ? ` – caught ${n}×${shiny ? " (shiny!)" : ` (${SHINY_AT - n} more for shiny)`}` : ""}${p.rolled_on ? " – rolled " + p.rolled_on : ""}` : `#${i} – not caught yet`;
+    cells.push(`<div class="pdx-cell ${p ? "" : "missing"} ${shiny ? "shiny" : ""}" title="${escapeHtml(title)}">
       <span class="pdx-mark">${mark}</span>
-      <img src="${SPRITE_BASE}/${i}.png" alt="${p ? escapeHtml(p.name) : "?"}" loading="lazy" decoding="async">
-      <div class="pdx-num">#${i}</div></div>`);
+      <img src="${SPRITE_BASE}/${shiny ? "shiny/" : ""}${i}.png" alt="${p ? escapeHtml(p.name) : "?"}" loading="lazy" decoding="async">
+      <div class="pdx-num">#${i}${n > 1 ? ` · ×${n}` : ""}</div></div>`);
   }
   grid.innerHTML = cells.join("");
 }
@@ -3890,7 +3908,7 @@ async function _renderShareSaveBtn() {
   const bal = st ? st.balance : 0;
   el.innerHTML = bal >= STREAK_SAVE_COST
     ? `<button class="btn btn-ghost" id="dshare-save-btn">🛡️ Save your ${offer.n}-day streak – ${STREAK_SAVE_COST} 💎</button>`
-    : `<div class="dshare-save-note">🛡️ ${STREAK_SAVE_COST} 💎 would save your ${offer.n}-day streak – you have ${bal}. Share to earn gems!</div>`;
+    : `<div class="dshare-save-note">🛡️ ${STREAK_SAVE_COST} 💎 would save your ${offer.n}-day streak – you have ${bal}. Earn gems when friends finish a puzzle from your share link.</div>`;
   el.hidden = false;
   const b = $("#dshare-save-btn");
   if (b) b.addEventListener("click", async () => {
@@ -3915,9 +3933,11 @@ function _gemConfirm(title, body, yesLabel, noLabel) {
 }
 
 // Friend badges: Poké → Great → Ultra → Master Ball at 1 / 5 / 10 / 25.
-const _BALLS = [[1, "Poké Ball"], [5, "Great Ball"], [10, "Ultra Ball"], [25, "Master Ball"]];
-function _ballBadges(n, what) {
-  return _BALLS.map(([m, name]) =>
+// Different friends: 1/5/10/25. Total friend finishes: 5/25/50/100.
+const _BALL_NAMES = ["Poké Ball", "Great Ball", "Ultra Ball", "Master Ball"];
+const _BALLS_FRIENDS = [1, 5, 10, 25], _BALLS_FINISHES = [5, 25, 50, 100];
+function _ballBadges(n, what, tiers) {
+  return tiers.map((m, i) => [m, _BALL_NAMES[i]]).map(([m, name]) =>
     `<span class="pdx-badge ${n >= m ? "won" : ""}" title="${m} ${what}">◓ ${name} <em>${m}</em></span>`).join("");
 }
 async function renderGemPanel() {
@@ -3928,16 +3948,18 @@ async function renderGemPanel() {
   const can = st.balance >= ROLL_COST;
   el.innerHTML = `
     <div class="gem-bal">💎 <strong>${st.balance}</strong> gems</div>
-    <div class="qa-stats-note">Earn gems: +5 each time you share a finished puzzle (3 a day), +10 when a friend finishes today's puzzle from your link, +20 if they're new to the site.</div>
+    <div class="qa-stats-note">Earn gems by sharing your result: when a friend opens your link and finishes that day's puzzle, you get <strong>+10 💎</strong> (or <strong>+20 💎</strong> if they're new to the site) – up to 3 friends a day. Spend them on 🛡️ streak saves (25) or 🎲 random Pokémon (75).</div>
     <div class="gem-actions">
       <button class="btn btn-ghost btn-mini" data-roll="gen1" ${can ? "" : "disabled"}>🎲 Roll a Gen I Pokémon – ${ROLL_COST} 💎</button>
       <button class="btn btn-ghost btn-mini" data-roll="all" ${can ? "" : "disabled"}>🎲 Roll any Pokémon – ${ROLL_COST} 💎</button>
     </div>
+    <details class="gem-badges"><summary>🏅 Friend badges – ${st.friends} friend${st.friends === 1 ? "" : "s"}, ${st.friend_finishes} puzzle${st.friend_finishes === 1 ? "" : "s"}</summary>
     <div class="gem-sub">👥 Different friends who've played from your links: <strong>${st.friends}</strong></div>
-    <div class="pdx-badges">${_ballBadges(st.friends, "different friends")}</div>
+    <div class="pdx-badges">${_ballBadges(st.friends, "different friends", _BALLS_FRIENDS)}</div>
     <div class="gem-sub">🧩 Total puzzles friends have finished from your links: <strong>${st.friend_finishes}</strong>
       <span class="qa-stats-note">(one friend playing on 3 different days counts 3 here, but 1 above)</span></div>
-    <div class="pdx-badges">${_ballBadges(st.friend_finishes, "friend finishes")}</div>`;
+    <div class="pdx-badges">${_ballBadges(st.friend_finishes, "friend finishes", _BALLS_FINISHES)}</div>
+    </details>`;
   $all("[data-roll]", el).forEach((b) => b.addEventListener("click", async () => {
     const scope = b.dataset.roll;
     const ok = await _gemConfirm("🎲 Roll a random Pokémon?",
@@ -4167,13 +4189,11 @@ function logDailyEvent(event) {
 
 function dailyShareText() {
   logDailyEvent("share");
-  _claimShareGems();
   nativeShare({ title: "Pokémon Codenames – Daily", text: _dailyShareText(true) });
 }
 
 async function dailyCopyText() {
   logDailyEvent("copy");
-  _claimShareGems();
   const text = _dailyShareText(true);
   try {
     await navigator.clipboard.writeText(text);

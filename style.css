@@ -1238,3 +1238,11 @@ a { color: var(--accent); }
   .app-header .brand { font-size: 15px; }
   .header-right { gap: 6px; }
 }
+
+/* Both daily buttons equal (neither looks secondary) */
+.daily-cta-btns .daily-pool-btn { flex: 1 1 0; min-width: 120px; white-space: nowrap; }
+.save-prompt { margin-top: 14px; }
+.pdx-cell.shiny { background: linear-gradient(135deg, rgba(255,211,77,.18), rgba(127,211,255,.12)); box-shadow: 0 0 0 1px rgba(255,211,77,.5) inset; }
+
+.gem-badges { margin-top: 10px; }
+.gem-badges summary { cursor: pointer; font-size: 14px; opacity: .9; }

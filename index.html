@@ -101,15 +101,6 @@
 
     <div class="theme-banner hidden" id="landing-theme-banner"></div>
 
-    <div class="save-prompt hidden" id="save-prompt">
-      <div><strong>💾 Save your progress</strong>
-        <div class="sub" id="save-prompt-text">Your Pokédex, gems and streaks live on this device. Save them so you never lose them – and play on any device.</div></div>
-      <div class="save-prompt-btns">
-        <button class="btn btn-primary btn-mini" id="save-prompt-go">Save it</button>
-        <button class="btn btn-ghost btn-mini" id="save-prompt-later">Not now</button>
-      </div>
-    </div>
-
     <div class="daily-cta">
       <div class="daily-cta-text">
         <h2>🧩 Daily puzzle <span class="daily-badge">1 player</span></h2>
@@ -117,8 +108,8 @@
         <div class="daily-streak-line hidden" id="daily-streak-line"></div>
       </div>
       <div class="daily-cta-btns">
-        <button class="btn btn-primary" id="daily-gen1-btn">Gen I</button>
-        <button class="btn btn-ghost" id="daily-mixed-btn">All gens</button>
+        <button class="btn btn-primary daily-pool-btn" id="daily-gen1-btn">Gen I</button>
+        <button class="btn btn-primary daily-pool-btn" id="daily-mixed-btn">All gens</button>
       </div>
     </div>
 
@@ -137,6 +128,15 @@
         <div class="pokedex-cta-count" id="pokedex-cta-count"></div>
       </div>
       <button class="btn btn-ghost" id="go-pokedex-btn">Open Pokédex →</button>
+    </div>
+
+    <div class="save-prompt hidden" id="save-prompt">
+      <div><strong>💾 Save your progress</strong>
+        <div class="sub" id="save-prompt-text">Your Pokédex, gems and streaks live on this device. Save them so you never lose them – and play on any device.</div></div>
+      <div class="save-prompt-btns">
+        <button class="btn btn-primary btn-mini" id="save-prompt-go">Save it</button>
+        <button class="btn btn-ghost btn-mini" id="save-prompt-later">Not now</button>
+      </div>
     </div>
   </section>
 
@@ -223,7 +223,7 @@
       <div class="daily-play-header">
         <div>
           <div class="daily-play-title">📕 Your Pokédex</div>
-          <div class="daily-play-sub">Win a daily to catch its Pokémon – any an extra clue points to gets away.</div>
+          <div class="daily-play-sub">Complete a daily puzzle (find all 9 before 5 strikes) to catch its Pokémon – any an extra clue points to gets away.</div>
         </div>
         <div class="daily-header-btns"><button class="btn btn-ghost btn-mini" id="pokedex-back-btn">← Back</button></div>
       </div>
