@@ -4398,6 +4398,56 @@
  },
  {
   "date": "2026-12-10",
+  "pool": "gen1",
+  "clues": [
+   {
+    "word": "TELEPORT",
+    "n": 1,
+    "cat": 4,
+    "m": [
+     "Abra"
+    ]
+   },
+   {
+    "word": "TEMPER",
+    "n": 2,
+    "cat": 3,
+    "m": [
+     "Tauros",
+     "Primeape"
+    ]
+   },
+   {
+    "word": "SHELLFISH",
+    "n": 2,
+    "cat": 4,
+    "m": [
+     "Blastoise",
+     "Kabuto"
+    ]
+   },
+   {
+    "word": "ROCKET",
+    "n": 2,
+    "cat": 3,
+    "m": [
+     "Meowth",
+     "Victreebel"
+    ]
+   },
+   {
+    "word": "FLOWER",
+    "n": 2,
+    "cat": 2,
+    "m": [
+     "Gloom",
+     "Venusaur"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-10",
   "pool": "mixed",
   "clues": [
    {
@@ -4650,6 +4700,113 @@
     "m": [
      "Fennekin",
      "Thievul"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-13",
+  "pool": "gen1",
+  "clues": [
+   {
+    "word": "PHOENIX",
+    "n": 1,
+    "cat": 5,
+    "m": [
+     "Moltres"
+    ]
+   },
+   {
+    "word": "DRILL",
+    "n": 3,
+    "cat": 4,
+    "m": [
+     "Rhydon",
+     "Nidoking",
+     "Nidoqueen"
+    ]
+   },
+   {
+    "word": "MONSTER",
+    "n": 4,
+    "cat": 5,
+    "m": [
+     "Rhydon",
+     "Wartortle",
+     "Nidoking",
+     "Kangaskhan"
+    ]
+   },
+   {
+    "word": "LONGEVITY",
+    "n": 2,
+    "cat": 3,
+    "m": [
+     "Wartortle",
+     "Ninetales"
+    ]
+   },
+   {
+    "word": "HARDEN",
+    "n": 2,
+    "cat": 4,
+    "m": [
+     "Metapod",
+     "Kakuna"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-13",
+  "pool": "mixed",
+  "clues": [
+   {
+    "word": "HEAVY-METAL",
+    "n": 3,
+    "cat": 5,
+    "m": [
+     "Aron",
+     "Copperajah",
+     "Bronzor"
+    ]
+   },
+   {
+    "word": "MARNIE",
+    "n": 3,
+    "cat": 4,
+    "m": [
+     "Grimmsnarl",
+     "Scrafty",
+     "Morpeko"
+    ]
+   },
+   {
+    "word": "PACHYDERM",
+    "n": 2,
+    "cat": 4,
+    "m": [
+     "Copperajah",
+     "Great Tusk"
+    ]
+   },
+   {
+    "word": "FAIRY",
+    "n": 2,
+    "cat": 1,
+    "m": [
+     "Grimmsnarl",
+     "Scream Tail"
+    ]
+   },
+   {
+    "word": "PARADOX",
+    "n": 3,
+    "cat": 4,
+    "m": [
+     "Iron Moth",
+     "Scream Tail",
+     "Great Tusk"
     ]
    }
   ]

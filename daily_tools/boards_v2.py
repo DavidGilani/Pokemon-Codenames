@@ -1213,3 +1213,71 @@ board("2026-12-06","gen1","Evil",[
          "Ditto":("COPY",3,"Ditto rearranges its cells to copy anything it sees."),
          "Onix":("TUNNEL",3,"Onix burrows through the earth at 50 mph, leaving tunnels behind it."),
          "Porygon":("DIGITAL",3,"Porygon is made of computer code -- the first artificial Pokémon, able to live in cyberspace.")})
+
+# ===== 4-week gap fill (nightly 2026-11-29) =====
+PARADOX = [n for n,r in FACTS.items() if r["genus"]=="Paradox Pokémon"]
+def egg(*eggs): return [n for n,r in FACTS.items() if set(eggs)&set(r["egg"])]
+def genus(*gs): return [n for n,r in FACTS.items() if r["genus"] in gs]
+
+# ===== 12-10 Thu : HARD (gen1; mixed already live) =====
+board("2026-12-10","gen1","Hard",[
+  ("ROCKET",3,"trainer:team-rocket",["Meowth","Victreebel"],"Both belong to Team Rocket's bumbling trio in the anime: Meowth is Jessie and James's talking partner, and James's Victreebel was famous for greeting him by swallowing his head."),
+  ("SHELLFISH",4,"genus:shellfish",["Blastoise","Kabuto"],"A Pokédex category trick: Blastoise and Kabuto are both officially the 'Shellfish Pokémon' -- a turtle with water cannons and an ancient horseshoe-crab fossil."),
+  ("FLOWER",2,"sprite:flower",["Venusaur","Gloom"],"Look at the sprites: Venusaur carries a huge pink flower on its back, and Gloom wears a big red-orange flower on its head -- both are based on the rafflesia, the world's biggest bloom."),
+  ("TELEPORT",4,"move:teleport",["Abra"],"Abra famously knows only one move when you catch it -- Teleport -- and uses it to vanish the moment it senses danger, even while asleep."),
+  ("TEMPER",3,"lore:anger",["Primeape","Tauros"],"Both are notorious hotheads: the Pokédex says Primeape flies into a rage at the slightest thing and won't stop chasing you, and Tauros is a wild bull that charges furiously while whipping itself with its three tails."),
+], exclude=sorted(set(ex("trainer:Giovanni","trainer:James","trainer:Jessie","trainer:Team Rocket",
+    extra=["Arbok","Ekans","Koffing","Weezing","Persian","Lickitung","Rhyhorn","Rhydon","Nidoqueen","Nidoking","Dugtrio","Kangaskhan",
+           "Kabutops","Squirtle","Wartortle","Shellder","Cloyster","Omanyte","Omastar","Krabby","Kingler","Slowbro",
+           "Bulbasaur","Ivysaur","Oddish","Vileplume","Bellsprout","Weepinbell","Exeggutor","Tangela",
+           "Kadabra","Alakazam","Mew","Mewtwo","Mr. Mime","Drowzee","Hypno","Jynx","Slowpoke",
+           "Mankey","Gyarados","Ponyta","Rapidash","Nidorino","Marowak","Cubone","Machamp"]))),
+  hints={"Meowth":("COIN",2,"Meowth has a gold coin on its forehead and loves anything round and shiny."),
+         "Victreebel":("VINE",2,"Victreebel lures prey with the long vine on its head, then swallows them whole."),
+         "Blastoise":("SPOUTS",2,"Blastoise has two water spouts poking out of its shell that fire high-pressure jets."),
+         "Kabuto":("DOME",3,"Kabuto is revived from the Dome Fossil -- an ancient shelled sea creature."),
+         "Venusaur":("PETALS",2,"Venusaur's back flower opens wide to soak up sunlight."),
+         "Gloom":("DROOL",3,"Gloom drools a sticky nectar that smells unbearably foul."),
+         "Abra":("NAPS",3,"Abra sleeps for 18 hours a day -- and can still teleport away in its sleep."),
+         "Tauros":("TAILS",2,"Tauros has three long tails it lashes like whips."),
+         "Primeape":("FURY",3,"Primeape is always furious, and gets even angrier if you look at it.")})
+
+# ===== 12-13 Sun : EVIL =====
+board("2026-12-13","gen1","Evil",[
+  ("DRILL",4,"genus:drill",["Rhydon","Nidoqueen","Nidoking"],"A Pokédex category trick: Rhydon, Nidoqueen and Nidoking are all officially classified as the 'Drill Pokémon' -- three armoured, horned brutes."),
+  ("MONSTER",5,"egg:monster",["Nidoking","Rhydon","Kangaskhan","Wartortle"],"A breeding secret: Nidoking, Rhydon, Kangaskhan and Wartortle all sit in the Monster Egg Group, the games' family of big, reptile-or-beast-shaped Pokémon. (Nidoqueen can't breed at all, so she's left out.)"),
+  ("HARDEN",4,"move:harden",["Metapod","Kakuna"],"Metapod and Kakuna can do nothing but Harden -- the anime even staged a whole standoff where Ash's Metapod and a Samurai's Kakuna just Hardened at each other."),
+  ("LONGEVITY",3,"lore:longevity",["Wartortle","Ninetales"],"Both are symbols of long life in the Pokédex: Wartortle's furry tail 'is a symbol of its longevity', and Ninetales is said to live for a thousand years."),
+  ("PHOENIX",5,"myth:phoenix",["Moltres"],"Moltres is the legendary firebird -- a phoenix that is said to bring spring when it appears and to heal itself by bathing in lava."),
+], exclude=sorted(set(egg("monster")+genus("Drill Pokémon","Poison Pin Pokémon","Flame Pokémon")+[
+    "Rhyhorn","Beedrill","Diglett","Dugtrio","Sandshrew","Sandslash","Goldeen","Seaking","Gengar","Gyarados","Dragonite","Aerodactyl",
+    "Caterpie","Weedle","Krabby","Kingler","Staryu","Starmie","Grimer","Muk","Onix","Shellder","Cloyster","Kabuto","Kabutops","Omanyte","Omastar","Geodude","Graveler","Golem",
+    "Vulpix","Mew","Alakazam","Chansey","Clefairy","Clefable","Articuno","Zapdos","Charizard","Flareon","Fearow","Pidgeot","Ponyta","Rapidash","Magmar","Arcanine","Growlithe","Butterfree","Venomoth","Paras","Parasect"])),
+  hints={"Rhydon":("HORN",2,"Rhydon's spinning horn can bore through solid rock."),
+         "Nidoqueen":("ARMOUR",2,"Nidoqueen's body is covered in hard, needle-like scales that work like armour."),
+         "Nidoking":("THRASH",3,"Nidoking's thick tail can snap a telephone pole like a twig."),
+         "Kangaskhan":("JOEY",3,"Kangaskhan raises its baby in its belly pouch, like a kangaroo."),
+         "Wartortle":("EARS",2,"Wartortle has big furry ears and a fluffy white tail."),
+         "Metapod":("SHELL",2,"Metapod is a green chrysalis with a steel-hard shell, waiting to become Butterfree."),
+         "Kakuna":("COCOON",2,"Kakuna is a yellow cocoon that hangs motionless until it becomes Beedrill."),
+         "Ninetales":("FOX",3,"Ninetales is a stunning golden fox with nine flowing tails."),
+         "Moltres":("FLAMES",2,"Moltres's wings are made of blazing flames.")})
+board("2026-12-13","mixed","Evil",[
+  ("PARADOX",4,"genus:paradox",["Great Tusk","Iron Moth","Scream Tail"],"All three are Paradox Pokémon from Scarlet & Violet: Great Tusk and Scream Tail are ancient-past versions of Donphan and Jigglypuff, while Iron Moth is a robotic future Volcarona."),
+  ("PACHYDERM",4,"arch:pachyderm",["Great Tusk","Copperajah"],"Both are thick-skinned elephants: Great Tusk is a prehistoric, mammoth-like Donphan, and Copperajah is a huge copper elephant whose trunk can knock down mountains."),
+  ("HEAVY-METAL",5,"ability:Heavy Metal",["Copperajah","Aron","Bronzor"],"Copperajah, Aron and Bronzor can all have the Ability Heavy Metal, which doubles the Pokémon's weight -- making it harder to toss around and boosting moves like Heavy Slam."),
+  ("MARNIE",4,"trainer:Marnie",["Morpeko","Grimmsnarl","Scrafty"],"All three are on Marnie's team in Pokémon Sword & Shield: her partner Morpeko rides on her shoulder, Grimmsnarl is her Gigantamax ace, and Scrafty is one of her Dark-type regulars."),
+  ("FAIRY",1,"type:fairy",["Scream Tail","Grimmsnarl"],"Scream Tail (Fairy/Psychic) and Grimmsnarl (Dark/Fairy) are the board's only Fairy-types -- the one easy anchor on an Evil board."),
+], exclude=sorted(set(PARADOX+ex("arch:pachyderm","arch:elephant","arch:mammoth","ability:Heavy Metal","trainer:Marnie",
+    extra=["Phanpy","Donphan","Cufant","Rhyhorn","Rhydon","Rhyperior","Hippopotas","Hippowdon","Mamoswine","Piloswine","Swinub","Nidoking","Nidoqueen",
+           "Liepard","Purrloin","Toxicroak","Croagunk","Scraggy","Impidimp","Morgrem","Jigglypuff","Igglybuff","Wigglytuff","Volcarona","Larvesta","Amoonguss","Misdreavus","Delibird",
+           "Lairon","Aggron","Bronzong","Duraludon","Archaludon","Registeel","Steelix","Tinkaton","Genesect","Frosmoth","Snom","Meltan","Melmetal","Dustox","Venomoth","Mothim"]))-{"Great Tusk","Iron Moth","Scream Tail","Copperajah","Aron","Bronzor","Morpeko","Grimmsnarl","Scrafty"}),
+  hints={"Great Tusk":("IVORY",2,"Great Tusk is a hairy, prehistoric beast with two enormous ivory tusks."),
+         "Iron Moth":("ROBOT",3,"Iron Moth looks like a robotic moth from the far future."),
+         "Scream Tail":("PINK",2,"Scream Tail is a fluffy pink ancient creature with a long, wild tail."),
+         "Copperajah":("TRUNK",2,"Copperajah's mighty trunk can lift and fling enormous loads."),
+         "Aron":("ARMOUR",2,"Aron is covered in steel armour and munches on iron ore -- even railway tracks."),
+         "Bronzor":("DISC",2,"Bronzor is a round bronze disc with patterns like an ancient mirror."),
+         "Morpeko":("HUNGRY",3,"Morpeko switches to its angry Hangry Mode when it gets too hungry."),
+         "Grimmsnarl":("HAIR",2,"Grimmsnarl wraps its long hair around its body like muscles."),
+         "Scrafty":("HOODIE",2,"Scrafty pulls its baggy, shed skin up like a pair of trousers and a hood.")})
