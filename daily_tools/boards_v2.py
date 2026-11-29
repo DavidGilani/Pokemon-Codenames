@@ -1538,3 +1538,54 @@ board("2026-12-21","mixed","Easy",[
          "Larvitar":("SOIL",3,"Larvitar is born deep underground and eats soil to grow."),
          "Budew":("SPRING",3,"Budew's closed flower bud only opens when spring arrives."),
          "Croagunk":("CHEEKS",2,"Croagunk inflates the poison sacs in its cheeks and croaks.")})
+
+# ===== 12-22 Tue : MEDIUM =====
+board("2026-12-22","gen1","Medium",[
+  ("WATER",1,"type:water",["Tentacool","Krabby","Golduck","Goldeen"],"Tentacool, Krabby, Golduck and Goldeen are the board's Water-types -- a jellyfish, a river crab, a sleek blue duck and a goldfish."),
+  ("ELECTRIC",1,"type:electric",["Magnemite","Voltorb"],"Magnemite and Voltorb are the board's Electric-types -- a floating magnet and a living Poké Ball."),
+  ("SKULL",2,"sprite:skull",["Cubone","Marowak"],"Look at the sprites: Cubone and Marowak both wear a bone-white skull as a helmet -- Cubone's is said to be its mother's."),
+  ("POWDER",3,"lore:powder",["Venomoth"],"Venomoth's wings are covered in dust-like scales -- the Pokédex says their colour shows which poison powder it will scatter when it flaps them."),
+], exclude=["Butterfree","Paras","Parasect","Venonat","Vileplume","Gloom","Oddish","Beedrill","Tentacruel","Kingler","Psyduck","Seaking","Magneton","Electrode","Pikachu","Raichu","Jolteon","Electabuzz","Zapdos","Gengar","Haunter","Gastly","Kabuto","Kabutops","Aerodactyl","Mewtwo","Mew"],
+  hints={"Tentacool":("CRYSTALS",2,"Tentacool has two red crystals on its head that soak up sunlight."),
+         "Krabby":("PINCERS",2,"Krabby has two big pincers that grow back if they break off."),
+         "Golduck":("GEM",2,"Golduck has a shining red gem on its forehead."),
+         "Goldeen":("FINS",2,"Goldeen has long, flowing fins like a ball gown."),
+         "Magnemite":("SCREWS",2,"Magnemite is a floating steel ball held together with screws and a magnet on each side."),
+         "Voltorb":("BALL",2,"Voltorb looks just like a Poké Ball -- and explodes if you touch it."),
+         "Cubone":("TEARS",3,"Cubone is the Lonely Pokémon -- it cries for its mother when the moon is full."),
+         "Marowak":("CLUB",2,"Marowak swings a bone like a club."),
+         "Venomoth":("WINGS",2,"Venomoth flaps its big purple wings to scatter poisonous scales.")})
+board("2026-12-22","mixed","Medium",[
+  ("BUG",1,"type:bug",["Sewaddle","Nincada","Dwebble"],"Sewaddle, Nincada and Dwebble are the board's Bug-types -- a leaf-wrapped caterpillar, a burrowing cicada nymph and a hermit crab living in a rock."),
+  ("STEEL",1,"type:steel",["Klink","Mawile"],"Klink and Mawile are the board's Steel-types -- a pair of interlocking gears and a deceiver with steel jaws on its head."),
+  ("JAWS",2,"sprite:jaws",["Mawile","Carvanha"],"Look at the sprites: Mawile's back-of-the-head horns form a giant pair of steel jaws, and Carvanha is a piranha that's practically all teeth."),
+  ("DOG",3,"arch:dog",["Lillipup","Maschiff","Greavard"],"Three dogs: Lillipup is a fluffy terrier-like puppy, Maschiff a stocky mastiff, and Greavard a ghostly little dog with a candle on its head."),
+], exclude=["Ninjask","Shedinja","Leavanny","Swadloon","Crustle","Durant","Klang","Klinklang","Sharpedo","Trapinch","Mega Mawile",
+            "Herdier","Stoutland","Mabosstiff","Houndstone","Growlithe","Arcanine","Rockruff","Lycanroc","Yamper","Boltund","Electrike","Manectric","Snubbull","Granbull","Poochyena","Mightyena","Houndour","Houndoom","Fidough","Dachsbun","Zacian","Zamazenta","Furfrou","Smeargle","Riolu","Lucario","Okidogi","Vulpix","Ninetales","Fennekin","Braixen","Delphox","Nickit","Thievul","Zorua","Zoroark","Eevee"],
+  hints={"Sewaddle":("HOOD",2,"Sewaddle wears a hood it sewed together from leaves."),
+         "Nincada":("BURROWS",3,"Nincada lives in underground burrows for years, feeding on tree roots."),
+         "Dwebble":("HERMIT",3,"Dwebble is a hermit crab that carves a rock into a home to carry around."),
+         "Klink":("GEARS",2,"Klink is made of two gears that turn together."),
+         "Mawile":("DECEIVER",3,"Mawile tricks foes with its cute face, then bites with the jaws on its head."),
+         "Carvanha":("TEETH",2,"Carvanha's fangs are sharp enough to bite through a boat's hull."),
+         "Lillipup":("TERRIER",3,"Lillipup is a brave little terrier-like puppy."),
+         "Maschiff":("STOCKY",2,"Maschiff is a stocky, wrinkly-faced guard dog that protects its trainer."),
+         "Greavard":("WAX",2,"Greavard has a little wax candle burning on top of its head.")})
+
+# ===== 12-23 Wed : CHALLENGING (mixed; gen1 already live) =====
+board("2026-12-23","mixed","Challenging",[
+  ("GHOST",1,"type:ghost",["Shuppet","Drifloon","Sinistea"],"Shuppet, Drifloon and Sinistea are the board's Ghost-types -- a puppet that feeds on grudges, a balloon made of spirits and a haunted cup of tea."),
+  ("MONKEY",3,"arch:monkey",["Aipom","Panpour","Chimchar"],"Three monkeys: Aipom swings around with a hand on the end of its tail, Panpour is a water monkey with a splashy tuft, and Chimchar is a mischievous fire chimp."),
+  ("PARROT",3,"arch:parrot",["Squawkabilly"],"Squawkabilly is a loud, gang-forming parrot -- it squawks, it squabbles and it travels in noisy flocks."),
+  ("IONO",4,"trainer:Iono",["Bellibolt","Luxray"],"Both battle for Iono, the streamer and Electric-type Gym Leader of Levincia in Pokémon Scarlet & Violet."),
+], exclude=["Ambipom","Pansage","Pansear","Simisage","Simisear","Simipour","Monferno","Infernape","Mankey","Primeape","Annihilape","Grookey","Thwackey","Rillaboom","Oranguru","Passimian","Darumaka","Darmanitan",
+            "Chatot","Oricorio","Toucannon","Trumbeak","Pikipek","Wattrel","Kilowattrel","Mismagius","Shinx","Luxio","Tadbulb","Banette","Polteageist","Drifblim"],
+  hints={"Shuppet":("GRUDGES",3,"Shuppet feeds on feelings of jealousy and grudges."),
+         "Drifloon":("WIND",3,"Drifloon drifts on the wind and is said to carry off children who hold its string."),
+         "Sinistea":("CUP",2,"Sinistea lives inside an old, cracked cup."),
+         "Aipom":("TAILHAND",2,"Aipom's tail ends in a hand it uses better than its real hands."),
+         "Panpour":("SPLASH",2,"Panpour stores water in its head tuft and sprays it from its tail."),
+         "Chimchar":("RUMP",2,"Chimchar's rump is always on fire -- not even rain puts it out."),
+         "Squawkabilly":("GANG",3,"Squawkabilly flocks together in loud, noisy gangs."),
+         "Bellibolt":("FROG",3,"Bellibolt is a round, electric frog with bulging eyes."),
+         "Luxray":("SIGHT",3,"Luxray's eyes can see right through walls.")})

@@ -5603,6 +5603,93 @@
   ]
  },
  {
+  "date": "2026-12-22",
+  "pool": "gen1",
+  "clues": [
+   {
+    "word": "ELECTRIC",
+    "n": 2,
+    "cat": 1,
+    "m": [
+     "Magnemite",
+     "Voltorb"
+    ]
+   },
+   {
+    "word": "SKULL",
+    "n": 2,
+    "cat": 2,
+    "m": [
+     "Marowak",
+     "Cubone"
+    ]
+   },
+   {
+    "word": "WATER",
+    "n": 4,
+    "cat": 1,
+    "m": [
+     "Golduck",
+     "Tentacool",
+     "Goldeen",
+     "Krabby"
+    ]
+   },
+   {
+    "word": "POWDER",
+    "n": 1,
+    "cat": 3,
+    "m": [
+     "Venomoth"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-22",
+  "pool": "mixed",
+  "clues": [
+   {
+    "word": "BUG",
+    "n": 3,
+    "cat": 1,
+    "m": [
+     "Nincada",
+     "Sewaddle",
+     "Dwebble"
+    ]
+   },
+   {
+    "word": "JAWS",
+    "n": 2,
+    "cat": 2,
+    "m": [
+     "Carvanha",
+     "Mawile"
+    ]
+   },
+   {
+    "word": "DOG",
+    "n": 3,
+    "cat": 3,
+    "m": [
+     "Lillipup",
+     "Greavard",
+     "Maschiff"
+    ]
+   },
+   {
+    "word": "STEEL",
+    "n": 2,
+    "cat": 1,
+    "m": [
+     "Klink",
+     "Mawile"
+    ]
+   }
+  ]
+ },
+ {
   "date": "2026-12-23",
   "pool": "gen1",
   "clues": [
@@ -5650,6 +5737,49 @@
     "m": [
      "Ditto",
      "Mew"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-23",
+  "pool": "mixed",
+  "clues": [
+   {
+    "word": "IONO",
+    "n": 2,
+    "cat": 4,
+    "m": [
+     "Luxray",
+     "Bellibolt"
+    ]
+   },
+   {
+    "word": "GHOST",
+    "n": 3,
+    "cat": 1,
+    "m": [
+     "Shuppet",
+     "Sinistea",
+     "Drifloon"
+    ]
+   },
+   {
+    "word": "MONKEY",
+    "n": 3,
+    "cat": 3,
+    "m": [
+     "Panpour",
+     "Aipom",
+     "Chimchar"
+    ]
+   },
+   {
+    "word": "PARROT",
+    "n": 1,
+    "cat": 3,
+    "m": [
+     "Squawkabilly"
     ]
    }
   ]
