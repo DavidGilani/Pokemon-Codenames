@@ -1281,3 +1281,71 @@ board("2026-12-13","mixed","Evil",[
          "Morpeko":("HUNGRY",3,"Morpeko switches to its angry Hangry Mode when it gets too hungry."),
          "Grimmsnarl":("HAIR",2,"Grimmsnarl wraps its long hair around its body like muscles."),
          "Scrafty":("HOODIE",2,"Scrafty pulls its baggy, shed skin up like a pair of trousers and a hood.")})
+def colour2(c): return [n for n,r in FACTS.items() if r["color_secondary"]==c or r["color_primary"]==c]
+
+# ===== 12-14 Mon : EASY =====
+board("2026-12-14","gen1","Easy",[
+  ("WATER",1,"type:water",["Poliwag","Seaking"],"Poliwag and Seaking are the board's Water-types -- a swirly tadpole and a horned goldfish."),
+  ("BUG",1,"type:bug",["Beedrill","Paras","Pinsir"],"Beedrill, Paras and Pinsir are the board's Bug-types -- a giant wasp, a little bug with mushrooms on its back and a stag beetle with huge pincers."),
+  ("PSYCHIC",1,"type:psychic",["Kadabra","Drowzee","Mr. Mime"],"Kadabra, Drowzee and Mr. Mime are the board's Psychic-types -- a spoon-bender, a dream-eating tapir and a mime who builds invisible walls."),
+  ("CAT",3,"arch:cat",["Persian"],"Persian is the Classy Cat Pokémon -- a sleek, elegant feline with a red gem set in its forehead."),
+], exclude=["Meowth","Mew","Mewtwo","Abra","Alakazam","Hypno","Jynx","Slowpoke","Slowbro","Starmie","Exeggcute","Exeggutor","Eevee","Jolteon","Flareon","Vaporeon",
+            "Caterpie","Metapod","Weedle","Kakuna","Butterfree","Parasect","Venonat","Venomoth","Scyther","Goldeen","Poliwhirl","Poliwrath"],
+  hints={"Poliwag":("BELLY",2,"Poliwag's belly has a black-and-white spiral -- it's actually its see-through skin showing its insides."),
+         "Seaking":("GOLDFISH",3,"Seaking looks like a fancy goldfish with a big horn on its head."),
+         "Beedrill":("BARBS",2,"Beedrill has three venomous stingers -- one on each arm and one on its tail."),
+         "Paras":("MUSHROOMS",2,"Paras has two red mushrooms growing on its back."),
+         "Pinsir":("HORNS",2,"Pinsir grips its prey between the two huge, spiky horns on its head."),
+         "Kadabra":("SPOON",2,"Kadabra holds a silver spoon that amplifies its psychic waves."),
+         "Drowzee":("DREAMS",3,"Drowzee eats people's dreams while they sleep."),
+         "Mr. Mime":("GLOVES",2,"Mr. Mime has big round hands like a mime's gloves."),
+         "Persian":("JEWEL",2,"Persian has a shining red jewel in the middle of its forehead.")})
+board("2026-12-14","mixed","Easy",[
+  ("GHOST",1,"type:ghost",["Duskull","Misdreavus","Honedge"],"Duskull, Misdreavus and Honedge are the board's Ghost-types -- a floating skull-faced spirit, a shrieking little ghost and a haunted sword."),
+  ("STEEL",1,"type:steel",["Honedge","Skarmory","Pawniard"],"Honedge, Skarmory and Pawniard are the board's Steel-types -- a sword, an armoured bird and a bladed chess pawn. Honedge counts for Ghost too!"),
+  ("YELLOW",1,"colour:yellow",["Chingling","Sunkern","Combee"],"Chingling, Sunkern and Combee are the board's yellow Pokémon -- a little bell, a sunflower seed and a trio of honeycomb bees."),
+  ("BEAR",3,"arch:bear",["Pancham"],"Pancham is a little panda cub -- the Playful Pokémon, who chews a leaf and scowls to look tough."),
+], exclude=sorted(set(colour2("yellow")+ex("arch:bear","arch:panda",extra=["Teddiursa","Ursaring","Ursaluna","Cubchoo","Beartic","Pangoro","Kubfu","Urshifu","Bewear","Stufful","Spinda","Snorlax","Munchlax","Komala","Swablu","Altaria","Xurkitree"]))),
+  hints={"Duskull":("MASK",2,"Duskull's face looks like a skull mask with a single red eye peering through."),
+         "Misdreavus":("SHRIEK",3,"Misdreavus loves to frighten people by shrieking and sobbing in the night."),
+         "Honedge":("SWORD",2,"Honedge is a haunted sword with a blue tassel and a single eye."),
+         "Skarmory":("RAZOR",2,"Skarmory is an armoured bird with razor-sharp steel wings."),
+         "Pawniard":("CHESS",3,"Pawniard is based on a pawn from chess, with blades all over its body."),
+         "Chingling":("BELL",2,"Chingling is shaped like a little bell and rings as it hops along."),
+         "Sunkern":("SEED",2,"Sunkern is a little sunflower seed that drops from the sky."),
+         "Combee":("HIVE",3,"Combee is three little bees stuck together, always busy gathering honey for their hive."),
+         "Pancham":("LEAF",2,"Pancham always has a leaf in its mouth.")})
+
+# ===== 12-15 Tue : MEDIUM =====
+board("2026-12-15","gen1","Medium",[
+  ("FIRE",1,"type:fire",["Charmeleon","Arcanine","Flareon","Rapidash"],"Charmeleon, Arcanine, Flareon and Rapidash are the board's Fire-types -- a flame-tailed lizard, a majestic dog, a fluffy Eeveelution and a galloping fire horse."),
+  ("POISON",1,"type:poison",["Venonat","Nidorino","Golbat"],"Venonat, Nidorino and Golbat are the board's Poison-types -- a fuzzy bug with big red eyes, a spiky horned rabbit and a big-mouthed bat."),
+  ("DUCK",3,"arch:duck",["Farfetch'd"],"Farfetch'd is a wild duck -- the Wild Duck Pokémon -- that carries a leek stalk everywhere and fights with it like a sword."),
+  ("SPIRAL",2,"sprite:swirl",["Poliwhirl"],"Look at the sprite: Poliwhirl has a big black-and-white spiral on its belly -- staring at it is said to make you sleepy."),
+], exclude=sorted(set(["Psyduck","Golduck","Poliwag","Poliwrath","Pidgey","Pidgeotto","Pidgeot","Doduo","Dodrio","Spearow","Fearow","Zubat","Venomoth","Hypno","Drowzee","Abra","Kadabra","Alakazam","Seaking","Goldeen","Omanyte","Omastar","Shellder","Cloyster"])),
+  hints={"Charmeleon":("CLAWS",2,"Charmeleon slashes with sharp claws and has a flame burning on its tail."),
+         "Arcanine":("MANE",2,"Arcanine has a big fluffy mane and orange fur with black stripes."),
+         "Flareon":("FLUFFY",2,"Flareon has a huge fluffy collar of fur and a bushy tail."),
+         "Rapidash":("HORSE",3,"Rapidash is a horse with a blazing mane and a single horn."),
+         "Venonat":("EYES",2,"Venonat has huge red compound eyes that work like radar."),
+         "Nidorino":("HORN",2,"Nidorino has a big poisonous horn on its forehead."),
+         "Golbat":("FANGS",2,"Golbat has a huge mouth full of fangs for draining blood."),
+         "Farfetch'd":("LEEK",2,"Farfetch'd always carries a leek, which it uses like a sword."),
+         "Poliwhirl":("FROG",3,"Poliwhirl is a grown-up tadpole that can live on land or in water.")})
+board("2026-12-15","mixed","Medium",[
+  ("PINK",1,"colour:pink",["Corsola","Hoppip","Skitty"],"Corsola, Hoppip and Skitty are the board's pink Pokémon -- a living coral, a floating cottonweed and a playful kitten."),
+  ("FIGHTING",1,"type:fighting",["Mienfoo","Makuhita","Riolu"],"Mienfoo, Makuhita and Riolu are the board's Fighting-types -- a kung-fu weasel, a young sumo wrestler and the pup that grows into Lucario."),
+  ("NUT",3,"food:acorn",["Seedot"],"Seedot is a living acorn -- it hangs from tree branches looking exactly like a nut, and loves to startle Pokémon that peck at it."),
+  ("ANCHOR",3,"object:anchor",["Dhelmise"],"Dhelmise is a ship's anchor tangled in seaweed -- the seaweed is the actual Pokémon, which swings the anchor at its prey."),
+  ("REEF",4,"habitat:reef",["Corsola","Mareanie"],"Both live on coral reefs: Corsola's branches form whole reefs in warm southern seas, and Mareanie roams the seabed eating those very branches."),
+], exclude=sorted(set(colour2("pink")+["Toxapex","Luvdisc","Alomomola","Cursola","Clauncher","Clawitzer","Mantyke","Mantine","Bruxish","Pyukumuku","Wishiwashi","Clamperl","Pincurchin","Remoraid","Octillery","Staryu","Starmie","Finneon","Lumineon",
+            "Nuzleaf","Shiftry","Skwovet","Greedent","Pachirisu","Treecko","Applin","Phantump","Wailmer","Wailord","Delcatty","Skiploom","Jumpluff","Cherubi","Cherrim","Seedot","Shroomish","Foongus","Carracosta","Tirtouga"])-{"Corsola","Hoppip","Skitty","Seedot"}),
+  hints={"Corsola":("WARM",3,"Corsola lives in warm, shallow seas, and the branches on its back grow back if they snap off."),
+         "Hoppip":("FLOATS",2,"Hoppip is so light it floats on the wind, steering with the leaves on its head."),
+         "Skitty":("TAIL",2,"Skitty loves to chase its own tail until it gets dizzy."),
+         "Mienfoo":("KUNGFU",3,"Mienfoo is a weasel that has mastered kung fu, striking in a flurry of blows."),
+         "Makuhita":("SUMO",3,"Makuhita is a young sumo wrestler that trains by slapping trees."),
+         "Riolu":("AURA",3,"Riolu can sense the aura of people and Pokémon around it."),
+         "Seedot":("BRANCH",2,"Seedot hangs from a tree branch by the stalk on its head."),
+         "Dhelmise":("KELP",2,"Dhelmise is a clump of green kelp-like seaweed attached to an anchor."),
+         "Mareanie":("SPIKES",2,"Mareanie has poisonous spikes on its head that it stabs into prey.")})

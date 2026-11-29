@@ -4812,6 +4812,187 @@
   ]
  },
  {
+  "date": "2026-12-14",
+  "pool": "gen1",
+  "clues": [
+   {
+    "word": "PSYCHIC",
+    "n": 3,
+    "cat": 1,
+    "m": [
+     "Kadabra",
+     "Mr. Mime",
+     "Drowzee"
+    ]
+   },
+   {
+    "word": "WATER",
+    "n": 2,
+    "cat": 1,
+    "m": [
+     "Seaking",
+     "Poliwag"
+    ]
+   },
+   {
+    "word": "CAT",
+    "n": 1,
+    "cat": 3,
+    "m": [
+     "Persian"
+    ]
+   },
+   {
+    "word": "BUG",
+    "n": 3,
+    "cat": 1,
+    "m": [
+     "Pinsir",
+     "Paras",
+     "Beedrill"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-14",
+  "pool": "mixed",
+  "clues": [
+   {
+    "word": "GHOST",
+    "n": 3,
+    "cat": 1,
+    "m": [
+     "Misdreavus",
+     "Honedge",
+     "Duskull"
+    ]
+   },
+   {
+    "word": "YELLOW",
+    "n": 3,
+    "cat": 1,
+    "m": [
+     "Sunkern",
+     "Chingling",
+     "Combee"
+    ]
+   },
+   {
+    "word": "STEEL",
+    "n": 3,
+    "cat": 1,
+    "m": [
+     "Pawniard",
+     "Honedge",
+     "Skarmory"
+    ]
+   },
+   {
+    "word": "BEAR",
+    "n": 1,
+    "cat": 3,
+    "m": [
+     "Pancham"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-15",
+  "pool": "gen1",
+  "clues": [
+   {
+    "word": "FIRE",
+    "n": 4,
+    "cat": 1,
+    "m": [
+     "Arcanine",
+     "Rapidash",
+     "Flareon",
+     "Charmeleon"
+    ]
+   },
+   {
+    "word": "DUCK",
+    "n": 1,
+    "cat": 3,
+    "m": [
+     "Farfetch'd"
+    ]
+   },
+   {
+    "word": "SPIRAL",
+    "n": 1,
+    "cat": 2,
+    "m": [
+     "Poliwhirl"
+    ]
+   },
+   {
+    "word": "POISON",
+    "n": 3,
+    "cat": 1,
+    "m": [
+     "Golbat",
+     "Nidorino",
+     "Venonat"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-15",
+  "pool": "mixed",
+  "clues": [
+   {
+    "word": "PINK",
+    "n": 3,
+    "cat": 1,
+    "m": [
+     "Corsola",
+     "Hoppip",
+     "Skitty"
+    ]
+   },
+   {
+    "word": "FIGHTING",
+    "n": 3,
+    "cat": 1,
+    "m": [
+     "Riolu",
+     "Makuhita",
+     "Mienfoo"
+    ]
+   },
+   {
+    "word": "ANCHOR",
+    "n": 1,
+    "cat": 3,
+    "m": [
+     "Dhelmise"
+    ]
+   },
+   {
+    "word": "REEF",
+    "n": 2,
+    "cat": 4,
+    "m": [
+     "Corsola",
+     "Mareanie"
+    ]
+   },
+   {
+    "word": "NUT",
+    "n": 1,
+    "cat": 3,
+    "m": [
+     "Seedot"
+    ]
+   }
+  ]
+ },
+ {
   "date": "2026-12-16",
   "pool": "gen1",
   "clues": [
