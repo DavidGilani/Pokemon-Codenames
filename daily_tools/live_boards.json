@@ -5985,5 +5985,216 @@
     ]
    }
   ]
+ },
+ {
+  "date": "2026-12-26",
+  "pool": "gen1",
+  "clues": [
+   {
+    "word": "FISTICUFFS",
+    "n": 3,
+    "cat": 4,
+    "m": [
+     "Kangaskhan",
+     "Hitmonchan",
+     "Magmar"
+    ]
+   },
+   {
+    "word": "ATTACK",
+    "n": 2,
+    "cat": 5,
+    "m": [
+     "Machamp",
+     "Hitmonlee"
+    ]
+   },
+   {
+    "word": "GLOVES",
+    "n": 2,
+    "cat": 2,
+    "m": [
+     "Hitmonchan",
+     "Mr. Mime"
+    ]
+   },
+   {
+    "word": "FIRE",
+    "n": 2,
+    "cat": 1,
+    "m": [
+     "Ponyta",
+     "Magmar"
+    ]
+   },
+   {
+    "word": "KARATE-CHOP",
+    "n": 2,
+    "cat": 4,
+    "m": [
+     "Primeape",
+     "Mankey"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-26",
+  "pool": "mixed",
+  "clues": [
+   {
+    "word": "HORSE",
+    "n": 2,
+    "cat": 3,
+    "m": [
+     "Keldeo",
+     "Mudsdale"
+    ]
+   },
+   {
+    "word": "IRON-FIST",
+    "n": 3,
+    "cat": 5,
+    "m": [
+     "Pangoro",
+     "Crabominable",
+     "Pawmot"
+    ]
+   },
+   {
+    "word": "PINCERS",
+    "n": 2,
+    "cat": 2,
+    "m": [
+     "Crabominable",
+     "Crabrawler"
+    ]
+   },
+   {
+    "word": "BEA",
+    "n": 3,
+    "cat": 4,
+    "m": [
+     "Pangoro",
+     "Hitmontop",
+     "Sirfetch'd"
+    ]
+   },
+   {
+    "word": "STRIKER",
+    "n": 1,
+    "cat": 4,
+    "m": [
+     "Cinderace"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-27",
+  "pool": "gen1",
+  "clues": [
+   {
+    "word": "RAZOR-LEAF",
+    "n": 2,
+    "cat": 4,
+    "m": [
+     "Weepinbell",
+     "Ivysaur"
+    ]
+   },
+   {
+    "word": "LEAF-STONE",
+    "n": 3,
+    "cat": 5,
+    "m": [
+     "Weepinbell",
+     "Exeggcute",
+     "Gloom"
+    ]
+   },
+   {
+    "word": "SPIKE-CANNON",
+    "n": 2,
+    "cat": 4,
+    "m": [
+     "Cloyster",
+     "Omastar"
+    ]
+   },
+   {
+    "word": "BLAINE",
+    "n": 2,
+    "cat": 3,
+    "m": [
+     "Growlithe",
+     "Rapidash"
+    ]
+   },
+   {
+    "word": "FOSSIL",
+    "n": 2,
+    "cat": 4,
+    "m": [
+     "Kabuto",
+     "Omastar"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-27",
+  "pool": "mixed",
+  "clues": [
+   {
+    "word": "CYNTHIA",
+    "n": 4,
+    "cat": 3,
+    "m": [
+     "Lucario",
+     "Spiritomb",
+     "Togekiss",
+     "Milotic"
+    ]
+   },
+   {
+    "word": "WALLACE",
+    "n": 3,
+    "cat": 4,
+    "m": [
+     "Wailord",
+     "Milotic",
+     "Ludicolo"
+    ]
+   },
+   {
+    "word": "HP",
+    "n": 2,
+    "cat": 5,
+    "m": [
+     "Wailord",
+     "Blissey"
+    ]
+   },
+   {
+    "word": "HEALER",
+    "n": 2,
+    "cat": 5,
+    "m": [
+     "Audino",
+     "Blissey"
+    ]
+   },
+   {
+    "word": "MEGA",
+    "n": 3,
+    "cat": 5,
+    "m": [
+     "Lucario",
+     "Audino",
+     "Altaria"
+    ]
+   }
+  ]
  }
 ]

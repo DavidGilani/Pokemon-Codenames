@@ -1661,3 +1661,74 @@ board("2026-12-25","mixed","Hard",[
          "Alcremie":("WHIPPED",2,"Alcremie is made of sweet whipped cream."),
          "Appletun":("NECTAR",2,"Appletun's back is covered in a sweet, sticky nectar."),
          "Swirlix":("CANDYFLOSS",2,"Swirlix's fur is like sticky candyfloss.")})
+
+# ===== 12-26 Sat : BRUTAL (Boxing Day holiday board, holiday_boards.md) =====
+board("2026-12-26","gen1","Brutal",[
+  ("FISTICUFFS",4,"move:punch",["Hitmonchan","Kangaskhan","Magmar"],"Happy Boxing Day! Time for fisticuffs: in Red & Blue all three learn a punching move by levelling up: Hitmonchan throws Comet, Fire, Ice and Thunder Punches, Kangaskhan uses Comet Punch and Mega Punch, and Magmar learns Fire Punch."),
+  ("KARATE-CHOP",4,"move:karate-chop",["Mankey","Primeape"],"Both learn Karate Chop in Red & Blue -- the martial-arts move that's especially likely to land a critical hit."),
+  ("ATTACK",5,"stat:attack",["Machamp","Hitmonlee"],"The board's two hardest hitters: Machamp has a huge base Attack of 130 and Hitmonlee 120 -- the heavyweights of this Boxing Day bout."),
+  ("GLOVES",2,"sprite:gloves",["Hitmonchan","Mr. Mime"],"Look at the sprites: Hitmonchan wears a pair of red boxing gloves, and Mr. Mime has big round mime's gloves -- perfect for a Boxing Day panto."),
+  ("FIRE",1,"type:fire",["Magmar","Ponyta"],"Magmar and Ponyta are the board's Fire-types -- warming the ring on a cold Boxing Day."),
+], exclude=sorted(set([n for n in GEN1 if FACTS[n]["base"]["attack"]>=105]+["Electabuzz","Jynx","Machop","Machoke","Poliwhirl","Poliwrath","Clefairy","Clefable"])-{"Machamp","Hitmonlee","Hitmonchan","Primeape"}),
+  hints={"Hitmonchan":("BOXER",3,"Hitmonchan is a boxer that throws punches faster than a bullet train."),
+         "Kangaskhan":("JOEY",3,"Kangaskhan raises its baby in its belly pouch, like a kangaroo."),
+         "Magmar":("VOLCANO",3,"Magmar is born in the craters of volcanoes."),
+         "Primeape":("FURY",3,"Primeape flies into a rage at the slightest thing and won't stop chasing you."),
+         "Mankey":("PIG",3,"Mankey is a pig-nosed monkey with a terrible temper."),
+         "Machamp":("ARMS",2,"Machamp has four muscular arms."),
+         "Hitmonlee":("KICKS",3,"Hitmonlee's legs stretch out like springs to deliver huge kicks."),
+         "Mr. Mime":("PANTO",3,"Mr. Mime is a natural performer -- straight out of a Boxing Day panto."),
+         "Ponyta":("HOOVES",2,"Ponyta's hooves are harder than diamond.")})
+board("2026-12-26","mixed","Brutal",[
+  ("IRON-FIST",5,"ability:Iron Fist",["Pangoro","Crabominable","Pawmot"],"Happy Boxing Day! Pangoro, Crabominable and Pawmot can all have the Ability Iron Fist, which powers up punching moves by 20%."),
+  ("BEA",4,"trainer:Bea",["Pangoro","Hitmontop","Sirfetch'd"],"All three fight for Bea, the Fighting-type Gym Leader of Stow-on-Side in Pokémon Sword -- a karate champion through and through."),
+  ("PINCERS",2,"sprite:pincers",["Crabrawler","Crabominable"],"Look at the sprites: Crabrawler (literally the 'Boxing Pokémon') and Crabominable both have huge pincers they use like boxing gloves."),
+  ("STRIKER",4,"genus:striker",["Cinderace"],"A Pokédex category: Cinderace is officially the 'Striker Pokémon' -- it juggles a fireball like a footballer, perfect for a Boxing Day match."),
+  ("HORSE",3,"arch:horse",["Mudsdale","Keldeo"],"Boxing Day at the races: Mudsdale is a powerful draft horse, and Keldeo is a young colt -- the Colt Pokémon."),
+], exclude=sorted(set(abil("Iron Fist")+["Machamp","Grapploct","Falinks","Pancham","Clobbopus",
+    "Kingler","Krabby","Crawdaunt","Corphish","Clawitzer","Clauncher","Pinsir","Scizor","Gligar","Gliscor","Skorupi","Drapion","Dwebble","Crustle","Kabutops","Klawf",
+    "Scorbunny","Raboot","Ponyta","Rapidash","Mudbray","Zebstrika","Blitzle","Glastrier","Spectrier","Cobalion","Terrakion","Virizion","Sawsbuck","Gogoat","Tauros","Bouffalant","Wyrdeer","Stantler"])-{"Pangoro","Crabominable","Pawmot"}),
+  hints={"Pangoro":("LEAF",2,"Pangoro chews a leaf and leads a gang of Pancham."),
+         "Crabominable":("FURRY",2,"Crabominable is a furry crab that climbed all the way to snowy mountaintops."),
+         "Pawmot":("CHEEKS",2,"Pawmot charges its electric cheek pouches and fights with lightning-fast punches."),
+         "Hitmontop":("HANDSTAND",3,"Hitmontop spins on its head like a top while kicking."),
+         "Sirfetch'd":("LEEK",2,"Sirfetch'd carries a giant leek like a lance, and a leaf like a shield."),
+         "Crabrawler":("BOXING",3,"Crabrawler is the Boxing Pokémon -- it punches to win the top spot."),
+         "Cinderace":("FIREBALL",2,"Cinderace kicks a fiery ball made from a pebble."),
+         "Mudsdale":("CLAY",2,"Mudsdale's legs are coated in clay that makes its kicks hit like trucks."),
+         "Keldeo":("COLT",3,"Keldeo is a young colt with a single horn.")})
+
+# ===== 12-27 Sun : EVIL =====
+board("2026-12-27","gen1","Evil",[
+  ("LEAF-STONE",5,"evo:leaf-stone",["Gloom","Weepinbell","Exeggcute"],"A Leaf Stone evolves all three: Gloom into Vileplume, Weepinbell into Victreebel and Exeggcute into Exeggutor."),
+  ("RAZOR-LEAF",4,"move:razor-leaf",["Weepinbell","Ivysaur"],"In Red & Blue both learn Razor Leaf by levelling up -- Bellsprout's family and Bulbasaur's family are the only ones that do."),
+  ("SPIKE-CANNON",4,"move:spike-cannon",["Cloyster","Omastar"],"Cloyster and Omastar both learn Spike Cannon by levelling up in Red & Blue -- a volley of sharp spikes fired two to five times."),
+  ("FOSSIL",4,"role:fossil",["Omastar","Kabuto"],"Both come from fossils revived at the Cinnabar Lab: Kabuto from the Dome Fossil, and Omastar evolves from Omanyte, revived from the Helix Fossil."),
+  ("BLAINE",3,"trainer:blaine",["Rapidash","Growlithe"],"Both are on the team of Blaine, the quiz-loving Fire Gym Leader of Cinnabar Island in Red & Blue."),
+], exclude=sorted(set(["Vileplume","Victreebel","Exeggutor","Oddish","Bellsprout","Eevee","Leafeon","Bulbasaur","Venusaur","Shellder","Omanyte","Kabutops","Aerodactyl","Arcanine","Ponyta","Magmar","Ninetales","Vulpix"])),
+  hints={"Gloom":("DROOL",3,"Gloom drools a sticky nectar that smells horribly foul."),
+         "Weepinbell":("HOOK",2,"Weepinbell hangs from branches using the hook on its rear."),
+         "Exeggcute":("SEEDS",3,"Exeggcute looks like a cluster of eggs, but they're really seeds."),
+         "Ivysaur":("BUD",2,"Ivysaur has a big pink bud on its back that's about to bloom."),
+         "Cloyster":("ARMOUR",2,"Cloyster's shell is so hard that even a bomb can't crack it."),
+         "Omastar":("TENTACLES",2,"Omastar grabs prey with its tentacles inside its heavy spiral shell."),
+         "Kabuto":("DOME",3,"Kabuto is revived from the Dome Fossil."),
+         "Rapidash":("GALLOP",3,"Rapidash gallops at up to 150 mph with its mane ablaze."),
+         "Growlithe":("PUPPY",3,"Growlithe is the Puppy Pokémon, a fiercely loyal little fire dog.")})
+board("2026-12-27","mixed","Evil",[
+  ("HP",5,"stat:hp",["Wailord","Blissey"],"The board's two biggest HP pools: Blissey has a gigantic base HP of 255 -- the highest of any Pokémon -- and Wailord 170."),
+  ("WALLACE",4,"trainer:Wallace",["Wailord","Milotic","Ludicolo"],"All three are on the team of Wallace, the Water-type Champion of Hoenn in Pokémon Emerald -- Milotic is his elegant ace."),
+  ("CYNTHIA",3,"trainer:Cynthia",["Milotic","Spiritomb","Lucario","Togekiss"],"All four battle for Cynthia, the Sinnoh Champion in Pokémon Platinum -- she famously leads with Spiritomb."),
+  ("MEGA",5,"role:mega",["Lucario","Altaria","Audino"],"All three can Mega Evolve: Mega Lucario's aura spikes grow, Mega Altaria turns into a fluffy Fairy, and Mega Audino gets frilly ear-ribbons."),
+  ("HEALER",5,"ability:Healer",["Audino","Blissey"],"Audino and Blissey share the Ability Healer, which sometimes cures an ally's status problem at the end of each turn -- fitting for two Pokémon Centre nurses."),
+], exclude=sorted(set([n for n,r in FACTS.items() if r["base"]["hp"]>=110]+[n for n,r in FACTS.items() if "mega" in r.get("role",[])]+abil("Healer")+[
+    "Tentacruel","Whiscash","Gyarados","Luvdisc","Sealeo","Seaking","Starmie","Roserade","Gastrodon","Garchomp","Feebas","Chansey","Happiny","Riolu"])-{"Wailord","Blissey","Lucario","Altaria","Audino"}),
+  hints={"Wailord":("WHALE",2,"Wailord is an enormous whale -- one of the biggest Pokémon of all."),
+         "Blissey":("EGG",2,"Blissey carries a precious egg that makes anyone who eats it happy."),
+         "Milotic":("SCALES",2,"Milotic's rainbow scales are said to be the most beautiful of any Pokémon."),
+         "Ludicolo":("DANCES",3,"Ludicolo's lily-pad head looks like a sombrero, and it dances to happy music."),
+         "Spiritomb":("KEYSTONE",3,"Spiritomb is bound to an odd keystone holding 108 spirits."),
+         "Lucario":("AURA",3,"Lucario can sense and control the aura of all living things."),
+         "Togekiss":("BLESSINGS",3,"Togekiss shares blessings with people who respect one another."),
+         "Altaria":("CLOUDS",2,"Altaria's cottony wings look like fluffy clouds."),
+         "Audino":("EARS",2,"Audino listens to heartbeats with the feelers on its ears.")})
