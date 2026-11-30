@@ -545,11 +545,11 @@
     "n": 5,
     "cat": 1,
     "m": [
+     "Froslass",
+     "Mimikyu",
      "Banette",
      "Pumpkaboo",
-     "Chandelure",
-     "Froslass",
-     "Mimikyu"
+     "Chandelure"
     ]
    },
    {
@@ -557,10 +557,10 @@
     "n": 4,
     "cat": 4,
     "m": [
+     "Ariados",
      "Pumpkaboo",
      "Zubat",
-     "Chandelure",
-     "Ariados"
+     "Chandelure"
     ]
    },
    {
@@ -991,8 +991,8 @@
     "cat": 4,
     "m": [
      "Electrode",
-     "Golem",
-     "Voltorb"
+     "Voltorb",
+     "Golem"
     ]
    },
    {
@@ -1036,8 +1036,8 @@
     "cat": 2,
     "m": [
      "Shellder",
-     "Haunter",
-     "Heatmor"
+     "Heatmor",
+     "Haunter"
     ]
    },
    {
@@ -6193,6 +6193,93 @@
      "Lucario",
      "Audino",
      "Altaria"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-28",
+  "pool": "gen1",
+  "clues": [
+   {
+    "word": "PINK",
+    "n": 3,
+    "cat": 1,
+    "m": [
+     "Slowbro",
+     "Lickitung",
+     "Clefable"
+    ]
+   },
+   {
+    "word": "GROUND",
+    "n": 3,
+    "cat": 1,
+    "m": [
+     "Diglett",
+     "Cubone",
+     "Sandslash"
+    ]
+   },
+   {
+    "word": "FOX",
+    "n": 1,
+    "cat": 3,
+    "m": [
+     "Vulpix"
+    ]
+   },
+   {
+    "word": "NORMAL",
+    "n": 3,
+    "cat": 1,
+    "m": [
+     "Persian",
+     "Tauros",
+     "Lickitung"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-28",
+  "pool": "mixed",
+  "clues": [
+   {
+    "word": "FIGHTING",
+    "n": 2,
+    "cat": 1,
+    "m": [
+     "Tyrogue",
+     "Gurdurr"
+    ]
+   },
+   {
+    "word": "POISON",
+    "n": 2,
+    "cat": 1,
+    "m": [
+     "Roselia",
+     "Skuntank"
+    ]
+   },
+   {
+    "word": "ICE",
+    "n": 3,
+    "cat": 1,
+    "m": [
+     "Glalie",
+     "Glaceon",
+     "Spheal"
+    ]
+   },
+   {
+    "word": "CHEERLEADER",
+    "n": 2,
+    "cat": 3,
+    "m": [
+     "Plusle",
+     "Minun"
     ]
    }
   ]

@@ -1801,3 +1801,35 @@ board("2027-01-01","mixed","Hard",[
          "Pachirisu":("SQUIRREL",3,"Pachirisu is an electric squirrel that stores static in its cheeks."),
          "Buzzwole":("MOSQUITO",3,"Buzzwole is like a giant, muscle-bound mosquito."),
          "Conkeldurr":("PILLARS",2,"Conkeldurr swings two concrete pillars like walking sticks.")})
+
+# ===== 12-28 Mon : EASY =====
+board("2026-12-28","gen1","Easy",[
+  ("GROUND",1,"type:ground",["Diglett","Sandslash","Cubone"],"Diglett, Sandslash and Cubone are the board's Ground-types -- a little burrower poking out of the earth, a spiky desert digger and the lonely bone-wielder."),
+  ("NORMAL",1,"type:normal",["Tauros","Persian","Lickitung"],"Tauros, Persian and Lickitung are the board's Normal-types -- a wild bull, an elegant cat and a pink licker with a huge tongue."),
+  ("PINK",1,"colour:pink",["Clefable","Slowbro","Lickitung"],"Clefable, Slowbro and Lickitung are the board's pink Pokémon -- a moon fairy, a dozy pink hippo-like Pokémon with a Shellder on its tail, and Lickitung (which is also Normal)."),
+  ("FOX",3,"arch:fox",["Vulpix"],"Vulpix is based on a fox -- in particular the kitsune of Japanese folklore, which grows more tails as it ages (Vulpix starts with six)."),
+], exclude=sorted(set(colour2("pink")+["Ninetales","Jigglypuff","Wigglytuff","Chansey","Mr. Mime","Slowpoke","Porygon","Exeggcute","Clefairy","Mew","Ditto","Starmie","Venomoth","Shellder","Dugtrio","Marowak","Sandshrew"])-{"Clefable","Slowbro","Lickitung"}),
+  hints={"Diglett":("MOLE",3,"Diglett is a mole-like Pokémon that lives about a metre underground."),
+         "Sandslash":("SPINES",2,"Sandslash's back is covered in sharp spines that it curls up behind."),
+         "Cubone":("HELMET",2,"Cubone wears its mother's skull like a helmet."),
+         "Tauros":("BULL",3,"Tauros is a wild bull that charges at anything in its way."),
+         "Persian":("JEWEL",2,"Persian has a red jewel set in its forehead."),
+         "Lickitung":("TONGUE",2,"Lickitung's tongue is twice as long as its body."),
+         "Clefable":("HEARING",3,"Clefable's ears are so sharp it can hear a pin drop half a mile away."),
+         "Slowbro":("DOZY",3,"Slowbro is famously dozy -- it barely notices the Shellder biting its tail."),
+         "Vulpix":("CURLS",2,"Vulpix has six curled tails that split from one as it grows.")})
+board("2026-12-28","mixed","Easy",[
+  ("ICE",1,"type:ice",["Glalie","Glaceon","Spheal"],"Glalie, Glaceon and Spheal are the board's Ice-types -- a floating icy face, Eevee's frosty evolution and a round little seal that rolls across the ice."),
+  ("POISON",1,"type:poison",["Roselia","Skuntank"],"Roselia and Skuntank are the board's Poison-types -- the thorny rose Pokémon and a stinky skunk."),
+  ("FIGHTING",1,"type:fighting",["Tyrogue","Gurdurr"],"Tyrogue and Gurdurr are the board's Fighting-types -- a pint-sized brawler and a muscly builder who carries a steel girder."),
+  ("CHEERLEADER",3,"role:cheerleader",["Plusle","Minun"],"Plusle and Minun are the Pokédex's cheerleaders -- Plusle 'always acts as a cheerleader for its partners', and Minun loves to cheer its partner on, making pom-pom sparks."),
+], exclude=["Pachirisu","Emolga","Dedenne","Togedemaru","Morpeko","Oricorio","Pikachu","Raichu","Pichu","Minccino","Cinccino","Volbeat","Illumise","Vanillite","Vanillish","Vanilluxe","Snorunt","Froslass","Sealeo","Walrein","Eevee","Budew","Roserade","Stunky","Hitmonlee","Hitmonchan","Hitmontop","Timburr","Conkeldurr","Kirlia","Jigglypuff"],
+  hints={"Glalie":("HORNS",2,"Glalie's icy face has two big horns."),
+         "Glaceon":("EEVEE",1,"Glaceon is one of Eevee's evolutions."),
+         "Spheal":("ROLLING",3,"Spheal's body is so round it rolls around rather than walking."),
+         "Roselia":("BOUQUET",2,"Roselia holds a flower in each hand like a little bouquet."),
+         "Skuntank":("STINK",3,"Skuntank sprays a foul-smelling liquid from its tail."),
+         "Tyrogue":("TRAINING",3,"Tyrogue is always training and gets back up every time it loses."),
+         "Gurdurr":("GIRDER",2,"Gurdurr carries a steel girder around to train its muscles."),
+         "Plusle":("POSITIVE",3,"Plusle is marked with red plus signs -- the positive half of the pair."),
+         "Minun":("NEGATIVE",3,"Minun is marked with blue minus signs -- the negative half of the pair.")})
