@@ -1833,3 +1833,39 @@ board("2026-12-28","mixed","Easy",[
          "Gurdurr":("GIRDER",2,"Gurdurr carries a steel girder around to train its muscles."),
          "Plusle":("POSITIVE",3,"Plusle is marked with red plus signs -- the positive half of the pair."),
          "Minun":("NEGATIVE",3,"Minun is marked with blue minus signs -- the negative half of the pair.")})
+
+# ===== 12-29 Tue : MEDIUM =====
+board("2026-12-29","gen1","Medium",[
+  ("ROCK",1,"type:rock",["Geodude","Aerodactyl","Kabutops"],"Geodude, Aerodactyl and Kabutops are the board's Rock-types -- a boulder with arms, a fossil pterosaur brought back to life and a fossil hunter with scythes for arms."),
+  ("FLYING",1,"type:flying",["Aerodactyl","Fearow","Scyther"],"Aerodactyl, Fearow and Scyther are the board's Flying-types -- an ancient winged reptile, a long-beaked bird of prey and a mantis that can fly short distances (Aerodactyl is also Rock)."),
+  ("BLADES",2,"sprite:blades",["Scyther","Kabutops"],"Look at the arms: Scyther and Kabutops both have curved scythe blades instead of hands -- Scyther slashes with them, Kabutops uses them to catch prey."),
+  ("STRIPES",2,"sprite:stripes",["Arcanine","Beedrill"],"Look at the sprites: Arcanine's orange coat has bold black tiger-stripes, and Beedrill's abdomen is striped yellow and black like a wasp."),
+  ("MISTY",3,"trainer:misty",["Starmie","Psyduck"],"Both belong to Misty, Cerulean City's Gym Leader: Starmie is her ace in the games, and her Psyduck famously popped out of its Poké Ball at the worst moments in the anime."),
+], exclude=sorted(set([n for n,r in FACTS.items() if r["gen"]==1 and "water" in r["types"]]+["Staryu","Goldeen","Horsea","Gyarados","Togepi","Sandslash","Sandshrew","Pinsir","Kingler","Parasect","Electabuzz","Growlithe","Raichu","Pikachu","Weedle","Kakuna","Venomoth","Venonat","Kabuto","Omanyte","Ponyta","Rapidash","Persian","Mankey","Ninetales","Ekans","Arbok"])-{"Starmie","Psyduck","Kabutops"}),
+  hints={"Geodude":("BOULDER",2,"Geodude is a round boulder with two muscly arms -- hikers often step on it by mistake."),
+         "Aerodactyl":("AMBER",3,"Aerodactyl was brought back to life from genetic material found in a piece of ancient amber."),
+         "Kabutops":("SICKLES",2,"Kabutops's arms end in sharp, sickle-shaped blades."),
+         "Fearow":("BEAK",2,"Fearow has a long, thin beak for plucking prey from soil and water."),
+         "Scyther":("INSECT",3,"Scyther is a sword-armed insect whose speed makes it look like there are several of it."),
+         "Starmie":("CORE",2,"Starmie's red core glows in seven colours -- some call it the gem of the sea."),
+         "Psyduck":("DAZED",3,"Psyduck always looks dazed because it is troubled by a constant headache -- when it gets bad, it unleashes mysterious psychic powers."),
+         "Arcanine":("MAJESTIC",3,"Arcanine's Pokédex praises its majestic, regal beauty -- it can run 10,000 km in a single day."),
+         "Beedrill":("STINGERS",2,"Beedrill has three poisonous stingers -- one on each forelimb and one on its tail.")})
+board("2026-12-29","mixed","Medium",[
+  ("DRAGON",1,"type:dragon",["Goomy","Gible"],"Goomy and Gible are the board's Dragon-types -- a squishy slime that's said to be the weakest Dragon of all, and a little land-shark that lives in sun-baked caves."),
+  ("DARK",1,"type:dark",["Umbreon","Scrafty"],"Umbreon and Scrafty are the board's Dark-types -- Eevee's moonlight evolution and a hoodlum lizard that holds up its baggy skin like trousers."),
+  ("CIRCLES",2,"sprite:circles",["Umbreon","Ursaring"],"Look at the markings: Umbreon has glowing yellow circles on its ears, tail, legs and forehead, and Ursaring has a big golden circle on its chest."),
+  ("PETALS",2,"sprite:flowers",["Bellossom","Florges"],"Look at the petals: Bellossom wears big red flowers on its head and a skirt of leafy petals, and Florges is crowned with a ring of flower petals it tends in its garden."),
+  ("WIZARD",3,"role:wizard",["Delphox","Mismagius"],"Two wizards: Delphox is a fox-sorcerer who reads the future in the flames at the tip of its wand, and Mismagius wears a witch's-hat-shaped head and chants spells like incantations."),
+], exclude=sorted(set(["Alakazam","Kadabra","Abra","Braixen","Fennekin","Hatenna","Hattrem","Hatterene","Misdreavus","Murkrow","Honchkrow","Gothita","Gothorita","Gothitelle","Grimmsnarl","Impidimp","Morgrem","Banette","Shuppet","Pumpkaboo","Gourgeist","Drifblim","Drifloon","Indeedee","Espurr","Meowstic","Sigilyph","Necrozma","Magearna",
+    "Teddiursa","Ursaluna","Xatu","Natu","Yanma","Yanmega","Magnemite","Munna","Musharna","Golduck","Solgaleo","Magneton","Voltorb","Electrode","Octillery","Seaking","Cradily","Lileep","Chinchou","Lanturn","Klinklang","Klang","Klink","Shedinja","Bellibolt","Dottler","Koffing","Arboliva","Flaaffy","Mareep","Ampharos","Marill","Azumarill","Flutter Mane","Spinda","Minior","Unown","Lunatone","Solrock","Shuckle","Espeon","Eevee","Mew","Sylveon","Chingling","Chimecho","Cosmog","Cosmoem",
+    "Oddish","Gloom","Vileplume","Flabébé","Floette","Comfey","Roselia","Budew","Roserade","Lilligant","Petilil","Shaymin","Gossifleur","Eldegoss","Sunflora","Sunkern","Meganium","Chikorita","Cherrim","Cherubi","Bayleef","Jumpluff","Hoppip","Skiploom","Tangrowth","Venusaur","Ivysaur","Bulbasaur","Leafeon","Celebi","Tropius","Sewaddle","Hisuian Lilligant","Bellsprout","Weepinbell","Victreebel","Fomantis","Lurantis","Bounsweet","Tsareena","Rowlet","Breloom","Shiinotic","Morelull"])-{"Bellossom","Florges"}),
+  hints={"Goomy":("SLIME",2,"Goomy's soft body is coated in slippery slime that helps blows slide off."),
+         "Gible":("SHARK",3,"Gible is a land-shark that lives in caves warmed by geothermal heat."),
+         "Umbreon":("MOONLIGHT",3,"Umbreon is the form Eevee takes when it evolves under the moon's light."),
+         "Scrafty":("HOODLUM",3,"Scrafty is the Hoodlum Pokémon -- it lifts its baggy, rubbery skin like a pair of trousers."),
+         "Ursaring":("BEAR",3,"Ursaring is a huge bear that can sniff out food buried deep underground."),
+         "Bellossom":("DANCER",3,"Bellossom gathers in groups and performs a sun-worshipping dance."),
+         "Florges":("GARDEN",3,"Florges tends huge flower gardens -- castle owners once invited it to make their grounds beautiful."),
+         "Delphox":("WAND",2,"Delphox carries a flaming twig like a magic wand."),
+         "Mismagius":("CHANTS",3,"Mismagius chants spells that can cause headaches or terrifying visions -- or, sometimes, bring happiness.")})

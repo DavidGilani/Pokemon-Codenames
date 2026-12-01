@@ -6285,6 +6285,110 @@
   ]
  },
  {
+  "date": "2026-12-29",
+  "pool": "gen1",
+  "clues": [
+   {
+    "word": "BLADES",
+    "n": 2,
+    "cat": 2,
+    "m": [
+     "Scyther",
+     "Kabutops"
+    ]
+   },
+   {
+    "word": "MISTY",
+    "n": 2,
+    "cat": 3,
+    "m": [
+     "Psyduck",
+     "Starmie"
+    ]
+   },
+   {
+    "word": "FLYING",
+    "n": 3,
+    "cat": 1,
+    "m": [
+     "Aerodactyl",
+     "Scyther",
+     "Fearow"
+    ]
+   },
+   {
+    "word": "ROCK",
+    "n": 3,
+    "cat": 1,
+    "m": [
+     "Aerodactyl",
+     "Geodude",
+     "Kabutops"
+    ]
+   },
+   {
+    "word": "STRIPES",
+    "n": 2,
+    "cat": 2,
+    "m": [
+     "Arcanine",
+     "Beedrill"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-29",
+  "pool": "mixed",
+  "clues": [
+   {
+    "word": "CIRCLES",
+    "n": 2,
+    "cat": 2,
+    "m": [
+     "Umbreon",
+     "Ursaring"
+    ]
+   },
+   {
+    "word": "WIZARD",
+    "n": 2,
+    "cat": 3,
+    "m": [
+     "Mismagius",
+     "Delphox"
+    ]
+   },
+   {
+    "word": "DARK",
+    "n": 2,
+    "cat": 1,
+    "m": [
+     "Scrafty",
+     "Umbreon"
+    ]
+   },
+   {
+    "word": "PETALS",
+    "n": 2,
+    "cat": 2,
+    "m": [
+     "Bellossom",
+     "Florges"
+    ]
+   },
+   {
+    "word": "DRAGON",
+    "n": 2,
+    "cat": 1,
+    "m": [
+     "Goomy",
+     "Gible"
+    ]
+   }
+  ]
+ },
+ {
   "date": "2026-12-31",
   "pool": "gen1",
   "clues": [
