@@ -6389,6 +6389,109 @@
   ]
  },
  {
+  "date": "2026-12-30",
+  "pool": "gen1",
+  "clues": [
+   {
+    "word": "BROCK",
+    "n": 2,
+    "cat": 3,
+    "m": [
+     "Onix",
+     "Zubat"
+    ]
+   },
+   {
+    "word": "ELECTRIC",
+    "n": 2,
+    "cat": 1,
+    "m": [
+     "Magnemite",
+     "Jolteon"
+    ]
+   },
+   {
+    "word": "LANCE",
+    "n": 2,
+    "cat": 3,
+    "m": [
+     "Dragonite",
+     "Gyarados"
+    ]
+   },
+   {
+    "word": "ANTENNAE",
+    "n": 3,
+    "cat": 2,
+    "m": [
+     "Dragonite",
+     "Butterfree",
+     "Venomoth"
+    ]
+   },
+   {
+    "word": "SPLASH",
+    "n": 1,
+    "cat": 4,
+    "m": [
+     "Magikarp"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-30",
+  "pool": "mixed",
+  "clues": [
+   {
+    "word": "SWORD",
+    "n": 2,
+    "cat": 2,
+    "m": [
+     "Aegislash",
+     "Gallade"
+    ]
+   },
+   {
+    "word": "MYSTIC",
+    "n": 2,
+    "cat": 4,
+    "m": [
+     "Xatu",
+     "Flygon"
+    ]
+   },
+   {
+    "word": "BIRD",
+    "n": 2,
+    "cat": 3,
+    "m": [
+     "Xatu",
+     "Hawlucha"
+    ]
+   },
+   {
+    "word": "WRESTLER",
+    "n": 3,
+    "cat": 3,
+    "m": [
+     "Incineroar",
+     "Hawlucha",
+     "Hariyama"
+    ]
+   },
+   {
+    "word": "WATER",
+    "n": 2,
+    "cat": 1,
+    "m": [
+     "Mudkip",
+     "Corphish"
+    ]
+   }
+  ]
+ },
+ {
   "date": "2026-12-31",
   "pool": "gen1",
   "clues": [

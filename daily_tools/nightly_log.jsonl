@@ -24,3 +24,4 @@
 {"date": "2026-11-29", "qa_addressed": 0, "boards_created": 32, "retest": ["2026-12-09 All-gens: SERVANT/Indeedee swapped for BUILDER/Timburr"], "moved": [], "checked": [], "issues": ["Tooling: live_boards.json still keeps rows back to 10-26 (not trimmed to today-21) because boards_v2.py holds board() entries from 10-25 on; trimming makes the verifier re-emit those old dates. Prune pre-window entries from boards_v2.py before trimming."], "emailed": false}
 {"date": "2026-11-30", "qa_addressed": 0, "boards_created": 2, "retest": [], "moved": [], "checked": [], "issues": [], "emailed": false}
 {"date": "2026-12-01", "qa_addressed": 0, "boards_created": 2, "retest": [], "moved": [], "checked": [], "issues": [], "emailed": false}
+{"date": "2026-12-02", "qa_addressed": 0, "boards_created": 2, "retest": [], "moved": [], "checked": [], "issues": [], "emailed": false}

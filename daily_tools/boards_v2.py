@@ -1869,3 +1869,38 @@ board("2026-12-29","mixed","Medium",[
          "Florges":("GARDEN",3,"Florges tends huge flower gardens -- castle owners once invited it to make their grounds beautiful."),
          "Delphox":("WAND",2,"Delphox carries a flaming twig like a magic wand."),
          "Mismagius":("CHANTS",3,"Mismagius chants spells that can cause headaches or terrifying visions -- or, sometimes, bring happiness.")})
+
+# ===== 12-30 Wed : CHALLENGING =====
+board("2026-12-30","gen1","Challenging",[
+  ("ELECTRIC",1,"type:electric",["Jolteon","Magnemite"],"Jolteon and Magnemite are the board's Electric-types -- Eevee's spiky Thunder Stone evolution and a floating magnet that feeds on electricity."),
+  ("ANTENNAE",2,"sprite:antennae",["Dragonite","Butterfree","Venomoth"],"Look at the tops of their heads: Dragonite has two thin feelers sprouting from its brow, and Butterfree and Venomoth both have long insect antennae."),
+  ("LANCE",3,"trainer:lance",["Gyarados","Dragonite"],"Lance, the dragon-master Champion of the Elite Four, leads with Gyarados and saves his Dragonite for last in Red and Blue."),
+  ("BROCK",3,"trainer:brock",["Onix","Zubat"],"Brock's partners in the anime: Onix, his giant rock snake from the Pewter Gym, and the Zubat he caught on the road that later evolved into Golbat and Crobat."),
+  ("SPLASH",4,"move:splash",["Magikarp"],"Splash is Magikarp's famous move -- it just flops about and 'nothing happens!' In Gen I, no other Pokémon could learn it."),
+], exclude=sorted(set([n for n,r in FACTS.items() if r["gen"]==1 and ("bug" in r["types"] or "rock" in r["types"])]+["Dragonair","Dratini","Aerodactyl","Charizard","Charmeleon","Charmander","Vulpix","Ninetales","Golbat","Seaking","Goldeen","Nidoking","Nidoqueen","Nidoran♂","Nidorino","Psyduck","Golduck","Raichu","Pikachu","Pidgeotto","Pidgeot"])-{"Onix","Butterfree","Venomoth"}),
+  hints={"Gyarados":("RAMPAGE",3,"Gyarados is infamous for its violent temper -- once it goes on a rampage it can burn down whole cities."),
+         "Dragonite":("RESCUER",3,"Dragonite is a kind-hearted Pokémon said to guide foundering ships and drowning people safely to land."),
+         "Magikarp":("FLOP",3,"Magikarp is famously the weakest Pokémon -- all it can do is flop around helplessly."),
+         "Butterfree":("NECTAR",3,"Butterfree collects nectar from flowers every day, sniffing it out from miles away with the fine hairs on its antennae."),
+         "Venomoth":("SCALES",3,"Venomoth's wings are covered in dust-like scales -- different colours carry different poisons."),
+         "Jolteon":("NEEDLES",2,"Jolteon's fur bristles into a coat of sharp needles when it is charged up."),
+         "Magnemite":("SCREWS",2,"Magnemite is a round steel ball with a single eye, two magnets on its sides and screws sticking out of its body."),
+         "Onix":("BOULDERS",2,"Onix's body is a long chain of grey boulders -- it burrows through the ground at 80 km/h."),
+         "Zubat":("BLIND",3,"Zubat has no eyes at all -- it finds its way in the dark by bouncing ultrasonic waves off things.")})
+board("2026-12-30","mixed","Challenging",[
+  ("WATER",1,"type:water",["Mudkip","Corphish"],"Mudkip and Corphish are the board's Water-types -- Hoenn's mud-fish starter and a hardy crayfish that can live in the dirtiest water."),
+  ("SWORD",2,"object:sword",["Aegislash","Gallade"],"Two swordsmen: Aegislash literally is a sword with a shield, and Gallade fights with long blades that extend from its elbows."),
+  ("WRESTLER",3,"role:wrestler",["Incineroar","Hawlucha","Hariyama"],"Three wrestlers: Incineroar is a villainous 'heel' pro-wrestler tiger, Hawlucha is a masked luchador, and Hariyama is a sumo wrestler with huge slapping palms."),
+  ("BIRD",3,"arch:bird",["Xatu","Hawlucha"],"Both are birds: Xatu is a totem-pole-like bird that stands staring at the sun all day, and Hawlucha is a small hawk that fights like a wrestler."),
+  ("MYSTIC",4,"genus:mystic",["Xatu","Flygon"],"Xatu and Flygon share a Pokédex category: both are officially 'the Mystic Pokémon'."),
+], exclude=sorted(set([n for n,r in FACTS.items() if any(t in r["types"] for t in ("fighting","flying","psychic"))]+[n for n,r in FACTS.items() if any(a in ("bird","penguin","duck","owl","parrot","eagle","hawk","chicken","swan","pelican","seagull","flamingo") for a in r.get("arch",[]))]+
+    ["Litten","Torracat","Honedge","Doublade","Scyther","Scizor","Kleavor","Kabutops","Samurott","Dewott","Oshawott","Ceruledge","Escavalier","Pawniard","Bisharp","Kingambit","Sirfetch'd","Farfetch'd","Cobalion","Terrakion","Virizion","Keldeo","Zacian","Kartana","Leavanny","Lurantis","Absol","Sneasel","Weavile","Ralts","Kirlia","Gardevoir","Natu","Trapinch","Vibrava","Mismagius","Piplup","Prinplup","Empoleon","Torchic","Combusken","Blaziken","Psyduck","Golduck","Ducklett","Swanna","Cramorant","Eiscue","Wingull","Pelipper","Delibird","Quaxly","Quaxwell","Quaquaval","Doduo","Dodrio","Flamigo","Chatot","Squawkabilly","Rowlet","Dartrix","Decidueye","Snorlax","Machoke","Swampert","Marshtomp","Crawdaunt","Dracozolt","Arctozolt","Zarude","Gimmighoul","Gholdengo","Grovyle","Sceptile","Treecko"])-{"Xatu","Hawlucha","Gallade","Hariyama","Incineroar","Aegislash","Flygon"}),
+  hints={"Mudkip":("FIN",2,"Mudkip's big head fin works like a radar, sensing movement in the water and air around it."),
+         "Corphish":("CRAWDAD",3,"Corphish is based on a crawdad (crayfish) -- originally a foreign species released into the wild, it's so hardy it thrives in filthy water."),
+         "Incineroar":("HEEL",3,"Incineroar is based on a 'heel' -- the villain of pro-wrestling -- and its belt of fire ignites as it finishes off foes."),
+         "Hawlucha":("MASKED",2,"Hawlucha's face markings look just like a Mexican luchador's wrestling mask."),
+         "Hariyama":("SUMO",3,"Hariyama is a sumo wrestler -- its palm thrusts are strong enough to send a truck flying."),
+         "Aegislash":("SHIELD",2,"Aegislash is a sword that carries its own shield -- it switches between the two stances in battle."),
+         "Gallade":("COURTESY",3,"Gallade's Pokédex calls it a master of courtesy and swordsmanship that fights with blades from its elbows."),
+         "Xatu":("TOTEM",3,"Xatu looks like a carved totem pole and stands motionless all day, staring at the sun."),
+         "Flygon":("DESERT",3,"Flygon is known as 'the Desert Spirit' -- the beat of its wings whips up sandstorms that hide it from view.")})
