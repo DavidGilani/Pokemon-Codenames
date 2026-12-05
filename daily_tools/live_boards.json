@@ -6677,5 +6677,105 @@
     ]
    }
   ]
+ },
+ {
+  "date": "2027-01-02",
+  "pool": "gen1",
+  "clues": [
+   {
+    "word": "LADIES",
+    "n": 3,
+    "cat": 5,
+    "m": [
+     "Nidoqueen",
+     "Jynx",
+     "Chansey"
+    ]
+   },
+   {
+    "word": "DRILL",
+    "n": 2,
+    "cat": 4,
+    "m": [
+     "Nidoking",
+     "Nidoqueen"
+    ]
+   },
+   {
+    "word": "SHELL",
+    "n": 3,
+    "cat": 2,
+    "m": [
+     "Omanyte",
+     "Lapras",
+     "Cloyster"
+    ]
+   },
+   {
+    "word": "LORELEI",
+    "n": 4,
+    "cat": 3,
+    "m": [
+     "Jynx",
+     "Lapras",
+     "Cloyster",
+     "Dewgong"
+    ]
+   },
+   {
+    "word": "GENTS",
+    "n": 2,
+    "cat": 5,
+    "m": [
+     "Nidoking",
+     "Hitmonlee"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2027-01-02",
+  "pool": "mixed",
+  "clues": [
+   {
+    "word": "PRESSURE",
+    "n": 3,
+    "cat": 5,
+    "m": [
+     "Lugia",
+     "Absol",
+     "Vespiquen"
+    ]
+   },
+   {
+    "word": "MASCOT",
+    "n": 3,
+    "cat": 4,
+    "m": [
+     "Lugia",
+     "Yveltal",
+     "Kyogre"
+    ]
+   },
+   {
+    "word": "UNOVA",
+    "n": 3,
+    "cat": 3,
+    "m": [
+     "Krookodile",
+     "Zorua",
+     "Munna"
+    ]
+   },
+   {
+    "word": "BAKU",
+    "n": 2,
+    "cat": 5,
+    "m": [
+     "Munna",
+     "Drowzee"
+    ]
+   }
+  ]
  }
 ]

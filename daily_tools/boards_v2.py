@@ -1904,3 +1904,39 @@ board("2026-12-30","mixed","Challenging",[
          "Gallade":("COURTESY",3,"Gallade's Pokédex calls it a master of courtesy and swordsmanship that fights with blades from its elbows."),
          "Xatu":("TOTEM",3,"Xatu looks like a carved totem pole and stands motionless all day, staring at the sun."),
          "Flygon":("DESERT",3,"Flygon is known as 'the Desert Spirit' -- the beat of its wings whips up sandstorms that hide it from view.")})
+
+# ===== 2027-01-02 Sat : BRUTAL (nightly 2026-12-05) =====
+board("2027-01-02","gen1","Brutal",[
+  ("LORELEI",3,"trainer:Lorelei",["Dewgong","Cloyster","Jynx","Lapras"],"Lorelei, the ice queen of the Kanto Elite Four, sends out Dewgong, Cloyster, Slowbro, Jynx and Lapras in Red & Blue -- every one of her team except Slowbro is a blue here."),
+  ("DRILL",4,"genus:drill",["Nidoqueen","Nidoking"],"A Pokédex category: Nidoqueen and Nidoking are both officially the 'Drill Pokémon' -- a nod to the horns they use to bore into opponents (Rhydon, the third Drill Pokémon, is kept off this board)."),
+  ("LADIES",5,"gender:female",["Nidoqueen","Jynx","Chansey"],"Nidoqueen, Jynx and Chansey are all-female species -- you'll never find a male one in the wild or hatch one from an Egg."),
+  ("GENTS",5,"gender:male",["Nidoking","Hitmonlee"],"The flip side of LADIES: Nidoking and Hitmonlee are all-male species -- every one ever caught is male."),
+  ("SHELL",2,"sprite:shell",["Cloyster","Lapras","Omanyte"],"Look at the sprites: Cloyster is a spiky bivalve shell, Lapras carries a knobbly shell on its back, and Omanyte peeks out of a coiled ammonite shell."),
+], exclude=sorted(set(genus("Drill Pokémon")+["Slowbro","Slowpoke","Beedrill","Diglett","Dugtrio","Fearow","Spearow","Dodrio","Doduo","Rhyhorn",
+    "Nidoran♀","Nidorina","Kangaskhan","Nidoran♂","Nidorino","Hitmonchan","Tauros","Seel",
+    "Squirtle","Wartortle","Blastoise","Shellder","Omastar","Kabuto","Kabutops","Krabby","Kingler","Turtwig"])-{"Nidoqueen","Nidoking"}),
+  hints={"Dewgong":("SEAL",3,"Dewgong is a sleek white seal that loves bitterly cold seas."),
+         "Cloyster":("SPIKES",2,"Cloyster's shell bristles with sharp spikes that it fires in volleys."),
+         "Jynx":("LIPS",2,"Jynx has big, pouty red lips."),
+         "Lapras":("FERRY",3,"Lapras loves to ferry people across the sea on its back."),
+         "Nidoqueen":("SCALES",2,"Nidoqueen's body is covered in hard, needle-like scales."),
+         "Nidoking":("TAIL",3,"Nidoking's thick, powerful tail can smash and constrict its foes."),
+         "Chansey":("NURSE",3,"Chansey helps out as a nurse in Pokémon Centers."),
+         "Hitmonlee":("KICKS",3,"Hitmonlee's legs stretch out like springs to deliver huge kicks."),
+         "Omanyte":("SPIRAL",2,"Omanyte's shell is a coiled spiral, like an ancient ammonite.")})
+board("2027-01-02","mixed","Brutal",[
+  ("MASCOT",4,"boxart:mascot",["Lugia","Kyogre","Yveltal"],"Each is a version mascot, staring out from its game's box: Lugia on Pokémon Silver (and SoulSilver), Kyogre on Pokémon Sapphire, and Yveltal on Pokémon Y."),
+  ("PRESSURE",5,"ability:Pressure",["Lugia","Absol","Vespiquen"],"Lugia, Absol and Vespiquen all have the Ability Pressure, which makes an opponent's moves use up 2 PP instead of 1 -- grinding foes down."),
+  ("BAKU",5,"myth:baku",["Munna","Drowzee"],"Both come from the baku, a tapir-like spirit of Japanese folklore that devours nightmares: Munna eats dreams and puffs out pink mist, and Drowzee sneaks up to eat your dreams through your nose."),
+  ("UNOVA",3,"region:unova",["Zorua","Krookodile","Munna"],"Zorua, Krookodile and Munna all debuted in Pokémon Black & White, set in the Unova region -- they're the only Generation V Pokémon on this board."),
+], exclude=sorted(set([n for n,r in FACTS.items() if r["legendary"] or r["mythical"]]+abil("Pressure")+[n for n,r in FACTS.items() if r["gen"]==5]+
+    ["Pikachu","Eevee","Charizard","Venusaur","Blastoise","Hypno","Musharna","Zoroark","Sandile","Krokorok"])-{"Lugia","Kyogre","Yveltal","Absol","Vespiquen","Zorua","Krookodile","Munna"}),
+  hints={"Lugia":("DIVER",3,"Lugia is the Diving Pokémon -- it rests in trenches deep under the sea."),
+         "Kyogre":("RAIN",3,"Kyogre summons heavy rain and is said to have expanded the seas."),
+         "Yveltal":("COCOON",3,"When its life nears its end, Yveltal wraps itself into a dark cocoon."),
+         "Absol":("DISASTER",3,"Absol is the Disaster Pokémon -- it appears when a calamity is coming."),
+         "Vespiquen":("HIVE",3,"Vespiquen's abdomen is a honeycomb hive where it raises its grubs."),
+         "Munna":("MIST",3,"When Munna eats a pleasant dream, it gives off a pink mist."),
+         "Drowzee":("PILLOW",3,"Drowzee lurks by your pillow to eat your dreams."),
+         "Zorua":("ILLUSION",3,"Zorua tricks people by taking on the appearance of others."),
+         "Krookodile":("SUNGLASSES",2,"The black markings around Krookodile's eyes look like sunglasses.")})
