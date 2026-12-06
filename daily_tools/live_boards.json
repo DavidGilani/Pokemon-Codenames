@@ -6777,5 +6777,118 @@
     ]
    }
   ]
+ },
+ {
+  "date": "2027-01-03",
+  "pool": "gen1",
+  "clues": [
+   {
+    "word": "AGATHA",
+    "n": 4,
+    "cat": 3,
+    "m": [
+     "Golbat",
+     "Haunter",
+     "Gengar",
+     "Arbok"
+    ]
+   },
+   {
+    "word": "HUMAN-LIKE",
+    "n": 3,
+    "cat": 5,
+    "m": [
+     "Mr. Mime",
+     "Machoke",
+     "Kadabra"
+    ]
+   },
+   {
+    "word": "TRADE",
+    "n": 3,
+    "cat": 5,
+    "m": [
+     "Haunter",
+     "Machoke",
+     "Kadabra"
+    ]
+   },
+   {
+    "word": "MOUSE",
+    "n": 2,
+    "cat": 4,
+    "m": [
+     "Sandshrew",
+     "Pikachu"
+    ]
+   },
+   {
+    "word": "SPECIAL",
+    "n": 2,
+    "cat": 5,
+    "m": [
+     "Gengar",
+     "Kadabra"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2027-01-03",
+  "pool": "mixed",
+  "clues": [
+   {
+    "word": "FRIENDSHIP",
+    "n": 3,
+    "cat": 5,
+    "m": [
+     "Riolu",
+     "Woobat",
+     "Snom"
+    ]
+   },
+   {
+    "word": "LIGHTWEIGHT",
+    "n": 4,
+    "cat": 5,
+    "m": [
+     "Litwick",
+     "Cottonee",
+     "Woobat",
+     "Snom"
+    ]
+   },
+   {
+    "word": "INFILTRATOR",
+    "n": 4,
+    "cat": 5,
+    "m": [
+     "Ninjask",
+     "Litwick",
+     "Cottonee",
+     "Seviper"
+    ]
+   },
+   {
+    "word": "BUG",
+    "n": 3,
+    "cat": 1,
+    "m": [
+     "Ninjask",
+     "Snom",
+     "Accelgor"
+    ]
+   },
+   {
+    "word": "SHINOBI",
+    "n": 3,
+    "cat": 4,
+    "m": [
+     "Ninjask",
+     "Greninja",
+     "Accelgor"
+    ]
+   }
+  ]
  }
 ]

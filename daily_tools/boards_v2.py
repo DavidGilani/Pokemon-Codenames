@@ -1940,3 +1940,52 @@ board("2027-01-02","mixed","Brutal",[
          "Drowzee":("PILLOW",3,"Drowzee lurks by your pillow to eat your dreams."),
          "Zorua":("ILLUSION",3,"Zorua tricks people by taking on the appearance of others."),
          "Krookodile":("SUNGLASSES",2,"The black markings around Krookodile's eyes look like sunglasses.")})
+
+# ===== 2027-01-03 Sun : EVIL (nightly 2026-12-06) =====
+def _pre(method):
+    """Species whose NEXT evolution happens by `method` (e.g. friendship, trade)."""
+    fam = {}
+    for n, r in FACTS.items(): fam.setdefault(r["family"], []).append(n)
+    out = set()
+    for n, r in FACTS.items():
+        if any(FACTS[m]["stage"] == r["stage"] + 1 and FACTS[m]["evo"] == method for m in fam[r["family"]]): out.add(n)
+    return out
+board("2027-01-03","gen1","Evil",[
+  ("AGATHA",3,"trainer:agatha",["Gengar","Golbat","Haunter","Arbok"],"Agatha, the ghost-loving veteran of the Kanto Elite Four (and Professor Oak's old rival), sends out Gengar, Golbat, Haunter, Arbok and a second Gengar in Red & Blue -- every species on her team is a blue here."),
+  ("TRADE",5,"evo:trade",["Haunter","Kadabra","Machoke"],"In Red & Blue these three only evolve when traded to another player: Haunter becomes Gengar, Kadabra becomes Alakazam and Machoke becomes Machamp (Graveler, the fourth, is kept off this board)."),
+  ("HUMAN-LIKE",5,"egg:humanlike",["Kadabra","Machoke","Mr. Mime"],"Kadabra, Machoke and Mr. Mime all belong to the Human-Like Egg Group -- the breeding group for Pokémon that stand and move much like people do."),
+  ("SPECIAL",5,"stat:special",["Gengar","Kadabra"],"In Red & Blue a single Special stat powered both special attack and defence: Gengar's is 130 and Kadabra's 120 -- the two highest on this board (Haunter is close behind on 115)."),
+  ("MOUSE",4,"genus:mouse",["Pikachu","Sandshrew"],"A Pokédex category: Pikachu and Sandshrew are both officially the 'Mouse Pokémon' -- an electric mouse and a burrowing desert mouse that curls into a ball."),
+], exclude=sorted(set([n for n in GEN1 if "humanshape" in FACTS[n]["egg"]]+genus("Mouse Pokémon")+
+    [n for n in GEN1 if max(FACTS[n]["base"]["special-attack"],FACTS[n]["base"]["special-defense"])>=100]+
+    [n for n in GEN1 if n in _pre("trade")]+
+    ["Graveler","Golem","Slowpoke","Slowbro","Gastly","Tentacruel","Hypno","Alakazam","Machamp","Raichu","Sandslash","Rattata","Raticate","Koffing","Weezing","Zubat","Ekans","Lorelei"])
+    -{"Gengar","Golbat","Haunter","Arbok","Kadabra","Machoke","Mr. Mime","Pikachu","Sandshrew"}),
+  hints={"Gengar":("GRIN",2,"Gengar wears a wide, menacing grin as it lurks in the shadows."),
+         "Golbat":("FANGS",2,"Golbat's huge mouth is lined with sharp fangs for draining its prey."),
+         "Haunter":("TONGUE",2,"Haunter licks its victims with its long, ghostly tongue, leaving them shaking."),
+         "Arbok":("HOOD",2,"Arbok flares the scary face-pattern on its hood to frighten foes."),
+         "Kadabra":("SPOON",2,"Kadabra holds a silver spoon that amplifies its psychic power."),
+         "Machoke":("BELT",2,"Machoke wears a power-save belt to keep its huge strength in check."),
+         "Mr. Mime":("BARRIER",3,"Mr. Mime is the Barrier Pokémon -- it mimes invisible walls into existence."),
+         "Pikachu":("CHEEKS",2,"Pikachu stores electricity in the red pouches on its cheeks."),
+         "Sandshrew":("BURROW",3,"Sandshrew burrows deep underground in dry places far from water.")})
+board("2027-01-03","mixed","Evil",[
+  ("SHINOBI",4,"job:ninja",["Greninja","Ninjask","Accelgor"],"Shinobi is the Japanese word for a ninja: Greninja and Ninjask are both officially the 'Ninja Pokémon', and Accelgor is a ninja-styled slug that wraps its body in membranes like a ninja's mask and moves too quickly to follow."),
+  ("BUG",1,"type:bug",["Ninjask","Accelgor","Snom"],"Ninjask (Bug/Flying), Accelgor (pure Bug) and Snom (Ice/Bug) are the board's Bug-types."),
+  ("INFILTRATOR",5,"ability:Infiltrator",["Ninjask","Litwick","Cottonee","Seviper"],"Ninjask, Litwick, Cottonee and Seviper can all have the Ability Infiltrator, which lets their moves slip straight past an opponent's Reflect, Light Screen, Safeguard and Substitute."),
+  ("FRIENDSHIP",5,"evo:friendship",["Riolu","Snom","Woobat"],"All three evolve through high friendship with their trainer: Riolu into Lucario (during the day), Snom into Frosmoth (at night) and Woobat into Swoobat."),
+  ("LIGHTWEIGHT",5,"stat:weight",["Cottonee","Woobat","Litwick","Snom"],"The four lightest Pokémon on the board: Cottonee weighs just 0.6 kg, Woobat 2.1 kg, Litwick 3.1 kg and Snom 3.8 kg -- everything else is over 10 kg."),
+], exclude=sorted(set([n for n,r in FACTS.items() if r["weight"]<100]+abil("Infiltrator")+list(_pre("friendship"))+genus("Ninja Pokémon")+
+    ["Froakie","Frogadier","Nincada","Shedinja","Shelmet","Sneasel","Weavile","Zorua","Zoroark","Golisopod","Decidueye","Mienfoo","Mienshao","Kecleon",
+     "Lucario","Frosmoth","Swoobat","Whimsicott","Lampent","Chandelure","Zangoose"])
+    -{"Greninja","Ninjask","Accelgor","Litwick","Cottonee","Seviper","Riolu","Snom","Woobat"}),
+  hints={"Greninja":("SCARF",2,"Greninja wraps its long tongue around its neck like a scarf."),
+         "Ninjask":("INVISIBLE",3,"Ninjask moves so fast that it's said to be invisible -- you only hear its cry."),
+         "Accelgor":("MEMBRANE",3,"Accelgor wraps itself in many layers of thin membrane so it doesn't dry out."),
+         "Litwick":("CANDLE",2,"Litwick is a little candle whose flame drains the life force of anyone it guides."),
+         "Cottonee":("FLUFF",2,"Cottonee is a ball of cotton fluff that floats on the wind."),
+         "Seviper":("BLADE",2,"Seviper sharpens the blade on the tip of its tail and coats it in poison."),
+         "Riolu":("AURA",3,"Riolu reads others' feelings through their aura, the waves every living thing gives off."),
+         "Snom":("FROST",3,"Snom eats the frost that builds up on the ground."),
+         "Woobat":("NOSE",2,"Woobat's heart-shaped nose gives off ultrasonic waves.")})
