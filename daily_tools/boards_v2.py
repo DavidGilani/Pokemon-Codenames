@@ -1989,3 +1989,35 @@ board("2027-01-03","mixed","Evil",[
          "Riolu":("AURA",3,"Riolu reads others' feelings through their aura, the waves every living thing gives off."),
          "Snom":("FROST",3,"Snom eats the frost that builds up on the ground."),
          "Woobat":("NOSE",2,"Woobat's heart-shaped nose gives off ultrasonic waves.")})
+
+# ===== 2027-01-04 Mon : EASY (nightly 2026-12-07) =====
+board("2027-01-04","gen1","Easy",[
+  ("FIRE",1,"type:fire",["Charizard","Ponyta","Flareon"],"Charizard, Ponyta and Flareon are the board's Fire-types -- the flame-tailed dragon-like starter, a pony with a blazing mane and Eevee's fiery evolution."),
+  ("GRASS",1,"type:grass",["Victreebel","Tangela","Gloom"],"Victreebel, Tangela and Gloom are the board's Grass-types -- a pitcher-plant flycatcher, a ball of blue vines and a drooling, smelly weed."),
+  ("PSYCHIC",1,"type:psychic",["Slowbro","Abra"],"Slowbro and Abra are the board's Psychic-types -- the dozy Water/Psychic with a Shellder on its tail, and the sleepy little teleporter."),
+  ("SEAL",3,"arch:seal",["Seel"],"Seel is based on a seal -- a white sea lion-like Pokémon with a little horn, which loves swimming in icy water."),
+], exclude=["Dewgong","Eevee","Charmander","Charmeleon","Slowpoke","Oddish","Vileplume","Bellossom","Bellsprout","Weepinbell","Kadabra","Alakazam","Lapras"],
+  hints={"Charizard":("WINGS",2,"Charizard soars through the sky on its huge wings, looking for strong opponents."),
+         "Ponyta":("HOOVES",2,"Ponyta's hooves are ten times harder than diamonds."),
+         "Flareon":("FLUFFY",2,"Flareon has a big fluffy mane and tail, and stores fire in a flame sac inside its body."),
+         "Victreebel":("PITCHER",3,"Victreebel is based on a pitcher plant -- it lures prey in with a sweet aroma, then swallows them whole."),
+         "Tangela":("VINES",2,"Tangela's whole body is hidden inside a tangle of blue vines."),
+         "Gloom":("DROOL",2,"Gloom drools a sticky nectar that smells absolutely horrible."),
+         "Slowbro":("TAIL",2,"Slowbro has a Shellder clamped onto its tail."),
+         "Abra":("SLEEPY",3,"Abra sleeps 18 hours a day, and teleports away even while asleep."),
+         "Seel":("HORN",2,"Seel has a small horn on its forehead that it uses to break through ice.")})
+board("2027-01-04","mixed","Easy",[
+  ("GHOST",1,"type:ghost",["Frillish","Polteageist","Dusclops"],"Frillish, Polteageist and Dusclops are the board's Ghost-types -- a jellyfish phantom, a haunted teapot and a one-eyed mummy-like spirit."),
+  ("STEEL",1,"type:steel",["Durant","Mawile","Klefki"],"Durant, Mawile and Klefki are the board's Steel-types -- an armoured ant, a Pokémon with giant steel jaws on the back of its head, and a living key ring."),
+  ("FAIRY",1,"type:fairy",["Granbull","Ribombee","Mawile","Klefki"],"Granbull, Ribombee, Mawile and Klefki are the board's Fairy-types -- a bulldog with big fangs, a tiny pollen-collecting bee-fly, and Mawile and Klefki (which are both also Steel)."),
+  ("SQUID",3,"arch:squid",["Inkay"],"Inkay is based on a squid -- it even evolves into Malamar when you turn your game upside down, like a squid flipping over."),
+], exclude=["Malamar","Snubbull","Cutiefly","Onix","Steelix","Duskull","Dusknoir","Jellicent","Sinistea"],
+  hints={"Frillish":("TENTACLES",2,"Frillish wraps its veil-like tentacles around prey and drags it down to the depths."),
+         "Polteageist":("BREW",2,"Polteageist pours its ghostly tea for others -- drinking it saps their energy."),
+         "Dusclops":("MUMMY",2,"Dusclops' body is hollow and wrapped up like a mummy's bandages."),
+         "Klefki":("KEYS",2,"Klefki collects keys it likes and jangles them on its ring to scare off attackers."),
+         "Durant":("COLONY",3,"Durant live in colonies and work together to defend their nest."),
+         "Mawile":("DECEIVER",3,"Mawile is the Deceiver Pokémon -- it lures foes with its cute face, then chomps with its huge jaws."),
+         "Granbull":("JOWLS",2,"Granbull has a heavy jaw with big jowls and fangs."),
+         "Ribombee":("PUFFS",2,"Ribombee rolls flower pollen into little puffs that it uses in battle."),
+         "Inkay":("FLASHING",3,"Inkay flashes the lights on its body to confuse and drive away enemies.")})

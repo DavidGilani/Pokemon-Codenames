@@ -6687,9 +6687,9 @@
     "n": 3,
     "cat": 5,
     "m": [
-     "Nidoqueen",
+     "Chansey",
      "Jynx",
-     "Chansey"
+     "Nidoqueen"
     ]
    },
    {
@@ -6887,6 +6887,94 @@
      "Ninjask",
      "Greninja",
      "Accelgor"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2027-01-04",
+  "pool": "gen1",
+  "clues": [
+   {
+    "word": "PSYCHIC",
+    "n": 2,
+    "cat": 1,
+    "m": [
+     "Slowbro",
+     "Abra"
+    ]
+   },
+   {
+    "word": "GRASS",
+    "n": 3,
+    "cat": 1,
+    "m": [
+     "Victreebel",
+     "Gloom",
+     "Tangela"
+    ]
+   },
+   {
+    "word": "SEAL",
+    "n": 1,
+    "cat": 3,
+    "m": [
+     "Seel"
+    ]
+   },
+   {
+    "word": "FIRE",
+    "n": 3,
+    "cat": 1,
+    "m": [
+     "Flareon",
+     "Ponyta",
+     "Charizard"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2027-01-04",
+  "pool": "mixed",
+  "clues": [
+   {
+    "word": "FAIRY",
+    "n": 4,
+    "cat": 1,
+    "m": [
+     "Ribombee",
+     "Granbull",
+     "Klefki",
+     "Mawile"
+    ]
+   },
+   {
+    "word": "STEEL",
+    "n": 3,
+    "cat": 1,
+    "m": [
+     "Klefki",
+     "Mawile",
+     "Durant"
+    ]
+   },
+   {
+    "word": "GHOST",
+    "n": 3,
+    "cat": 1,
+    "m": [
+     "Dusclops",
+     "Polteageist",
+     "Frillish"
+    ]
+   },
+   {
+    "word": "SQUID",
+    "n": 1,
+    "cat": 3,
+    "m": [
+     "Inkay"
     ]
    }
   ]
