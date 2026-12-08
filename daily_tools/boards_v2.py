@@ -2021,3 +2021,40 @@ board("2027-01-04","mixed","Easy",[
          "Granbull":("JOWLS",2,"Granbull has a heavy jaw with big jowls and fangs."),
          "Ribombee":("PUFFS",2,"Ribombee rolls flower pollen into little puffs that it uses in battle."),
          "Inkay":("FLASHING",3,"Inkay flashes the lights on its body to confuse and drive away enemies.")})
+
+# ===== 2027-01-05 Tue : MEDIUM (nightly 2026-12-08) =====
+board("2027-01-05","gen1","Medium",[
+  ("NORMAL",1,"type:normal",["Raticate","Fearow","Persian"],"Raticate, Fearow and Persian are the board's Normal-types -- a big-toothed rat, a long-beaked bird (Normal/Flying) and the classy cat."),
+  ("FINS",2,"sprite:fins",["Seaking","Vaporeon"],"Seaking has big, flowing koi-like fins, and Vaporeon has a fin-shaped frill on its head and a mermaid-style tail fin."),
+  ("GROUND",1,"type:ground",["Marowak","Dugtrio"],"Marowak and Dugtrio are the board's Ground-types -- the bone-wielding Pokémon and Diglett's three-headed evolution."),
+  ("BOXER",3,"job:boxer",["Hitmonchan"],"Hitmonchan is the boxer of Pokémon -- it wears boxing gloves and fires off punches faster than a professional boxer's."),
+  ("JEWEL",2,"sprite:gem",["Persian","Starmie"],"Persian has a red jewel set in its forehead, and Starmie's glittering red core has earned it the nickname 'the gem of the sea'."),
+], exclude=["Goldeen","Magikarp","Gyarados","Horsea","Seadra","Dewgong","Seel","Lapras","Dratini","Dragonair","Dragonite","Staryu","Meowth","Eevee",
+            "Hitmonlee","Machop","Machoke","Machamp","Mankey","Primeape","Poliwrath","Mr. Mime","Cubone","Magneton"],
+  hints={"Raticate":("INCISORS",2,"Raticate's sturdy front teeth never stop growing, so it gnaws on hard things to whittle them down."),
+         "Fearow":("TIRELESS",3,"Fearow's huge, magnificent wings let it stay aloft for ages without ever needing to land and rest."),
+         "Persian":("CLASSY",3,"Persian is the Classy Cat Pokémon -- its sleek fur has many admirers, but its fickle meanness makes it hard to raise."),
+         "Seaking":("UPSTREAM",3,"In the autumn spawning season, Seaking can be seen swimming powerfully up rivers and creeks."),
+         "Vaporeon":("MELT",3,"Vaporeon's cells are so like water molecules that it melts into water and becomes invisible."),
+         "Starmie":("SEVEN",3,"Starmie's central core shines in seven colours."),
+         "Hitmonchan":("GLOVES",2,"Hitmonchan wears bright red boxing gloves on its fists."),
+         "Marowak":("CLUB",2,"Marowak wields the bone it carries as a club, and can throw it like a boomerang."),
+         "Dugtrio":("TREMORS",3,"Dugtrio is a team of Diglett triplets that triggers huge earthquakes by burrowing 100 km underground.")})
+board("2027-01-05","mixed","Medium",[
+  ("CAMOUFLAGE",3,"trait:camouflage",["Kecleon","Sobble"],"Both hide by changing colour: Kecleon is a chameleon that alters its body colour to blend into its surroundings, and when Sobble gets wet its skin changes colour so it turns invisible."),
+  ("POISON",1,"type:poison",["Gulpin","Shroodle","Venipede"],"Gulpin, Shroodle and Venipede are the board's Poison-types -- an all-stomach blob, a graffiti-painting mouse (Poison/Normal) and a centipede (Bug/Poison)."),
+  ("BEAVER",3,"arch:beaver",["Bibarel"],"Bibarel is a beaver -- it gnaws on trees with its big front teeth and builds dams across rivers, just like the real animal."),
+  ("ICE",1,"type:ice",["Cubchoo","Bergmite"],"Cubchoo and Bergmite are the board's Ice-types -- a little polar bear cub with a runny nose, and a chunk of living iceberg."),
+  ("LANTERN",2,"sprite:lantern",["Lampent"],"Lampent's body is literally an old-fashioned hanging lantern with a ghostly flame burning inside."),
+], exclude=["Bidoof","Ditto","Zorua","Zoroark","Mimikyu","Sudowoodo","Bonsly","Drizzile","Inteleon","Treecko","Grovyle","Sceptile","Charmander","Helioptile","Heliolisk","Salandit","Salazzle",
+            "Litwick","Chandelure","Chinchou","Lanturn","Ampharos","Morelull","Shiinotic","Volbeat","Illumise","Beartic","Avalugg","Swalot","Grafaiai","Whirlipede","Scolipede",
+            "Smeargle","Toxel","Toxtricity"],
+  hints={"Kecleon":("ZIGZAG",2,"Kecleon has a red zigzag stripe across its belly -- the one part of its body that never changes colour."),
+         "Sobble":("TEARS",2,"When Sobble cries, its tears are as potent as 100 onions, making everyone around it cry too."),
+         "Gulpin":("STOMACH",3,"Gulpin is almost all stomach -- its heart and brain are tiny, and it can swallow nearly anything whole."),
+         "Shroodle":("GRAFFITI",3,"Shroodle dips its tail in toxic fluid and paints marks on trees and walls to claim its territory."),
+         "Venipede":("FEELERS",2,"Venipede senses what is going on around it with the feelers on its head and tail."),
+         "Bibarel":("DAMS",3,"Bibarel builds dams from mud and tree bark it gnaws off, damming rivers to make its nest."),
+         "Cubchoo":("SNIFFLES",2,"Cubchoo's nose is always running -- its snot is the source of its icy moves."),
+         "Bergmite":("ARMOUR",3,"Bergmite blocks attacks with the ice that covers its body, and repairs any cracks with cold air."),
+         "Lampent":("OMEN",3,"Lampent appears just before someone's passing, lurking in cities while pretending to be an ordinary lamp.")})

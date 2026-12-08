@@ -6978,5 +6978,106 @@
     ]
    }
   ]
+ },
+ {
+  "date": "2027-01-05",
+  "pool": "gen1",
+  "clues": [
+   {
+    "word": "BOXER",
+    "n": 1,
+    "cat": 3,
+    "m": [
+     "Hitmonchan"
+    ]
+   },
+   {
+    "word": "JEWEL",
+    "n": 2,
+    "cat": 2,
+    "m": [
+     "Persian",
+     "Starmie"
+    ]
+   },
+   {
+    "word": "GROUND",
+    "n": 2,
+    "cat": 1,
+    "m": [
+     "Marowak",
+     "Dugtrio"
+    ]
+   },
+   {
+    "word": "FINS",
+    "n": 2,
+    "cat": 2,
+    "m": [
+     "Seaking",
+     "Vaporeon"
+    ]
+   },
+   {
+    "word": "NORMAL",
+    "n": 3,
+    "cat": 1,
+    "m": [
+     "Fearow",
+     "Persian",
+     "Raticate"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2027-01-05",
+  "pool": "mixed",
+  "clues": [
+   {
+    "word": "ICE",
+    "n": 2,
+    "cat": 1,
+    "m": [
+     "Bergmite",
+     "Cubchoo"
+    ]
+   },
+   {
+    "word": "POISON",
+    "n": 3,
+    "cat": 1,
+    "m": [
+     "Shroodle",
+     "Gulpin",
+     "Venipede"
+    ]
+   },
+   {
+    "word": "LANTERN",
+    "n": 1,
+    "cat": 2,
+    "m": [
+     "Lampent"
+    ]
+   },
+   {
+    "word": "CAMOUFLAGE",
+    "n": 2,
+    "cat": 3,
+    "m": [
+     "Kecleon",
+     "Sobble"
+    ]
+   },
+   {
+    "word": "BEAVER",
+    "n": 1,
+    "cat": 3,
+    "m": [
+     "Bibarel"
+    ]
+   }
+  ]
  }
 ]
