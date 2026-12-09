@@ -2058,3 +2058,42 @@ board("2027-01-05","mixed","Medium",[
          "Cubchoo":("SNIFFLES",2,"Cubchoo's nose is always running -- its snot is the source of its icy moves."),
          "Bergmite":("ARMOUR",3,"Bergmite blocks attacks with the ice that covers its body, and repairs any cracks with cold air."),
          "Lampent":("OMEN",3,"Lampent appears just before someone's passing, lurking in cities while pretending to be an ordinary lamp.")})
+
+# ===== 2027-01-06 Wed : CHALLENGING (nightly 2026-12-09) =====
+board("2027-01-06","gen1","Challenging",[
+  ("TINY",4,"genus:tiny",["Squirtle","Pidgey","Spearow"],"A Pokédex-category clue: Squirtle is officially the 'Tiny Turtle Pokémon', and Pidgey and Spearow are both the 'Tiny Bird Pokémon' -- the only three Gen I species whose category starts with 'Tiny'."),
+  ("CURLS",2,"sprite:curl",["Clefairy","Jigglypuff","Vulpix","Squirtle"],"Look at the sprites: Clefairy and Jigglypuff each have a curly tuft on their foreheads, Vulpix has a curly fringe and curled tails, and Squirtle's tail curls round into a spiral."),
+  ("LEGENDARY",1,"role:legendary",["Zapdos","Moltres"],"Zapdos and Moltres are two of Kanto's legendary birds -- the electric bird of the Power Plant and the fire bird of Victory Road (in Red & Blue)."),
+  ("POLICE",3,"job:police",["Growlithe"],"In the anime, nearly every Officer Jenny works with a Growlithe as her police partner -- its loyalty and keen nose make it the perfect police dog."),
+], exclude=["Articuno","Mewtwo","Mew","Arcanine","Dragonite","Dratini","Dragonair","Pidgeotto","Pidgeot","Fearow","Wartortle","Blastoise",
+            "Wigglytuff","Clefable","Ninetales","Poliwag","Poliwhirl","Poliwrath","Omanyte","Omastar","Horsea","Seadra","Ekans","Arbok",
+            "Lickitung","Tangela","Butterfree","Weepinbell","Jynx","Gengar","Diglett","Slowbro","Caterpie","Weedle","Pikachu","Rattata","Farfetch'd","Doduo"],
+  hints={"Clefairy":("MOONLIGHT",3,"Clefairy are said to gather and dance in the moonlight on nights with a full moon."),
+         "Jigglypuff":("LULLABY",3,"Jigglypuff's soothing song is a lullaby that sends everyone who hears it to sleep."),
+         "Vulpix":("SIX",2,"Vulpix is born with one white tail that splits into six as it grows."),
+         "Squirtle":("SUNGLASSES",3,"In the anime, the Squirtle Squad's leader wears a pair of cool pointed sunglasses."),
+         "Pidgey":("DOCILE",3,"Pidgey is very docile -- rather than fight back, it flaps its wings to kick up blinding sand."),
+         "Spearow":("FLAPPING",3,"Spearow has short wings, so it has to flap them very fast to stay in the air."),
+         "Zapdos":("THUNDERCLOUDS",3,"Zapdos is said to appear from thunderclouds, and it gains power when struck by lightning."),
+         "Moltres":("PHOENIX",3,"Moltres is the flame bird of legend -- a phoenix whose blazing wings herald the coming of spring."),
+         "Growlithe":("LOYAL",3,"Growlithe is fiercely loyal and will bark at any foe to protect its trainer.")})
+board("2027-01-06","mixed","Challenging",[
+  ("FUNGI",3,"arch:fungus",["Morelull","Amoonguss","Toedscool"],"All three are mushrooms: Morelull is a glowing little toadstool, Amoonguss has Poké Ball-patterned mushroom caps, and Toedscool is a mushroom that looks like a jellyfish (it was inspired by a sea-dwelling fungus legend)."),
+  ("GLOW",3,"trait:glow",["Morelull","Lanturn"],"Both give off their own light: Morelull scatters spores that flicker and glow in the dark, and Lanturn's bright antenna light shines up to the surface from the deep sea."),
+  ("COIN",2,"sprite:coin",["Gholdengo","Perrserker"],"Both wear coins: Gholdengo's whole body is built from 1,000 gold coins, and Perrserker has a battered coin set in its forehead like an old helmet badge."),
+  ("ROCK",1,"type:rock",["Nosepass","Shuckle"],"Nosepass and Shuckle are the board's Rock-types -- the compass-nosed moai statue and the berry-hoarding Bug/Rock that hides inside its shell."),
+  ("DEPTHS",4,"place:deepsea",["Lanturn","Kingdra"],"Both live far down in the deep sea: Lanturn's light can be seen from the surface even from over three miles down, and Kingdra sleeps on the ocean floor, stirring up whirlpools when it yawns."),
+], exclude=sorted(set([n for n,r in FACTS.items() if "water" in r["types"] or "dragon" in r["types"]]+
+    ["Paras","Parasect","Shroomish","Breloom","Foongus","Shiinotic","Brute Bonnet","Toedscruel","Litwick","Lampent","Chandelure","Volbeat","Illumise",
+     "Ampharos","Flaaffy","Mareep","Umbreon","Xurkitree","Tynamo","Eelektrik","Eelektross","Tadbulb","Bellibolt","Glimmet","Glimmora","Minior","Solrock","Lunatone",
+     "Jirachi","Cosmog","Meowth","Persian","Gimmighoul","Kingambit","Bisharp","Sableye","Carbink","Diancie","Electrode","Voltorb","Magnezone","Lucario","Dhelmise","Elgyem","Beheeyem","Regieleki","Zeraora","Grapploct","Clobbopus","Regigigas","Regice","Registeel","Regirock","Overqwil","Xerneas","Duskull","Dusclops","Dusknoir","Ledian","Ledyba","Shinx","Luxio","Luxray","Golett","Golurk","Cosmoem","Necrozma","Bronzor","Bronzong","Magearna","Musharna","Munna"])
+    -{"Lanturn","Kingdra"}),
+  hints={"Morelull":("SLUMBER",3,"Morelull's flickering spores lull anyone who looks at them into a deep slumber."),
+         "Amoonguss":("POKEBALL",2,"Amoonguss's mushroom caps are patterned like Poké Balls to lure in prey."),
+         "Toedscool":("JELLYFISH",3,"Toedscool looks just like a jellyfish, but it's actually a mushroom-like Pokémon that lives on land."),
+         "Lanturn":("BEACON",3,"Lanturn's light is so bright it shines like a beacon from the dark ocean depths."),
+         "Gholdengo":("SURFBOARD",2,"Gholdengo rides on a surfboard of coins."),
+         "Perrserker":("WARRIOR",3,"Perrserker is modelled on a Viking warrior -- its thick head fur looks like a horned helmet."),
+         "Nosepass":("NORTH",3,"Nosepass's magnetic nose always points north, like a compass needle."),
+         "Shuckle":("JUICE",3,"Shuckle stores berries inside its shell, where they slowly ferment into a sweet juice."),
+         "Kingdra":("YAWN",3,"When Kingdra yawns on the sea floor, it stirs up whirlpools at the surface.")})

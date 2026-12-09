@@ -7079,5 +7079,101 @@
     ]
    }
   ]
+ },
+ {
+  "date": "2027-01-06",
+  "pool": "gen1",
+  "clues": [
+   {
+    "word": "LEGENDARY",
+    "n": 2,
+    "cat": 1,
+    "m": [
+     "Moltres",
+     "Zapdos"
+    ]
+   },
+   {
+    "word": "CURLS",
+    "n": 4,
+    "cat": 2,
+    "m": [
+     "Clefairy",
+     "Jigglypuff",
+     "Squirtle",
+     "Vulpix"
+    ]
+   },
+   {
+    "word": "TINY",
+    "n": 3,
+    "cat": 4,
+    "m": [
+     "Pidgey",
+     "Spearow",
+     "Squirtle"
+    ]
+   },
+   {
+    "word": "POLICE",
+    "n": 1,
+    "cat": 3,
+    "m": [
+     "Growlithe"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2027-01-06",
+  "pool": "mixed",
+  "clues": [
+   {
+    "word": "COIN",
+    "n": 2,
+    "cat": 2,
+    "m": [
+     "Gholdengo",
+     "Perrserker"
+    ]
+   },
+   {
+    "word": "ROCK",
+    "n": 2,
+    "cat": 1,
+    "m": [
+     "Nosepass",
+     "Shuckle"
+    ]
+   },
+   {
+    "word": "DEPTHS",
+    "n": 2,
+    "cat": 4,
+    "m": [
+     "Kingdra",
+     "Lanturn"
+    ]
+   },
+   {
+    "word": "FUNGI",
+    "n": 3,
+    "cat": 3,
+    "m": [
+     "Amoonguss",
+     "Morelull",
+     "Toedscool"
+    ]
+   },
+   {
+    "word": "GLOW",
+    "n": 2,
+    "cat": 3,
+    "m": [
+     "Lanturn",
+     "Morelull"
+    ]
+   }
+  ]
  }
 ]
