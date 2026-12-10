@@ -2097,3 +2097,47 @@ board("2027-01-06","mixed","Challenging",[
          "Nosepass":("NORTH",3,"Nosepass's magnetic nose always points north, like a compass needle."),
          "Shuckle":("JUICE",3,"Shuckle stores berries inside its shell, where they slowly ferment into a sweet juice."),
          "Kingdra":("YAWN",3,"When Kingdra yawns on the sea floor, it stirs up whirlpools at the surface.")})
+
+# ===== 2027-01-07 Thu : HARD (nightly 2026-12-10) =====
+board("2027-01-07","gen1","Hard",[
+  ("VIRIDIAN",4,"place:viridian-forest",["Caterpie","Kakuna"],"A place clue: in Pokémon Red & Blue, Caterpie and Kakuna are two of the bugs you meet in Viridian Forest -- the very first forest of the journey, between Viridian City and Pewter City."),
+  ("ASH",3,"trainer:ash",["Caterpie","Pidgeot","Krabby"],"All three belonged to Ash in the anime: Caterpie was the first Pokémon he ever caught (in Viridian Forest!), his Pidgeotto evolved into Pidgeot, and his Krabby later evolved into Kingler at the Indigo League."),
+  ("GENDER",5,"gender:split",["Nidoran♀","Nidoran♂"],"Nidoran is the only Pokémon split into two separate species by gender: Nidoran♀ is always female and Nidoran♂ is always male, with the ♀ and ♂ symbols right there in their names."),
+  ("POLLEN",3,"lore:pollen",["Vileplume"],"Vileplume's Pokédex entry: 'The larger its petals, the more toxic pollen it contains' -- it scatters clouds of allergy-causing pollen from the huge flower on its head."),
+  ("SNAKE",3,"arch:snake",["Ekans","Dratini"],"Both are snake-like: Ekans is a snake (its name is 'snake' spelled backwards), and Dratini is a long, slender, snake-shaped dragon that was once thought to be a mirage."),
+], exclude=["Metapod","Weedle","Beedrill","Pikachu","Raichu","Pidgey","Pidgeotto","Rattata","Raticate","Spearow","Fearow","Mankey","Primeape",
+            "Rhyhorn","Rhydon","Dugtrio","Diglett","Persian","Onix","Giovanni",
+            "Butterfree","Bulbasaur","Ivysaur","Venusaur","Charmander","Charmeleon","Charizard","Squirtle","Wartortle","Blastoise","Kingler","Muk","Tauros","Lapras","Snorlax","Haunter",
+            "Nidorina","Nidorino","Nidoqueen","Nidoking","Chansey","Jynx","Kangaskhan","Hitmonlee","Hitmonchan",
+            "Magnemite","Magneton","Voltorb","Electrode","Ditto","Articuno","Zapdos","Moltres","Mewtwo","Mew","Porygon","Staryu","Starmie",
+            "Oddish","Gloom","Paras","Parasect","Venonat","Venomoth","Exeggcute","Exeggutor","Tangela","Bellsprout","Weepinbell","Victreebel",
+            "Arbok","Dragonair","Dragonite","Gyarados","Seadra","Horsea"],
+  hints={"Caterpie":("ANTENNA",2,"Caterpie has a red antenna-like feeler on its head that releases a terrible stench to drive enemies away."),
+         "Kakuna":("MOTIONLESS",3,"Kakuna stays almost completely motionless -- all it can do is harden its shell and wait to evolve into Beedrill."),
+         "Pidgeot":("TALONS",2,"Pidgeot's large talons are feared as wicked weapons, and its Pokédex says it flies at Mach 2."),
+         "Krabby":("PINCERS",2,"Krabby has two big pincers -- if it loses one, it simply grows back."),
+         "Nidoran♀":("BARBS",2,"Nidoran♀ is small, but the venomous barbs on its body make it dangerous; the female's horn is smaller than the male's."),
+         "Nidoran♂":("EARS",2,"Nidoran♂ stiffens its huge ears to sense danger, and its horn secretes a powerful poison."),
+         "Vileplume":("PETALS",2,"Vileplume has the largest petals of any flower in the world, and they're toxic."),
+         "Ekans":("FANGS",2,"Ekans has sharp, venomous fangs -- and it can swallow eggs whole by unhinging its jaw."),
+         "Dratini":("SHEDS",3,"Dratini constantly grows, so it sheds its skin over and over, hiding behind a waterfall while it does.")})
+board("2027-01-07","mixed","Hard",[
+  ("ROYAL",4,"genus:royal",["Slowking","Pyroar","Tyrunt"],"A Pokédex-category clue: Slowking and Pyroar are both officially the 'Royal Pokémon', and Tyrunt is the 'Royal Heir Pokémon' -- a baby T. rex, the tyrant 'king' of the dinosaurs."),
+  ("LEVITATE",5,"ability:Levitate",["Latios","Rotom","Vikavolt"],"Latios, Rotom and Vikavolt share the Ability Levitate, which lets them float above the ground so Ground-type moves can't touch them."),
+  ("VOCALIST",3,"music:singer",["Primarina","Meloetta"],"Both are singers: Primarina is the 'Soloist Pokémon' that controls water balloons with its singing voice, and Meloetta is the 'Melody Pokémon' whose Aria Forme song can sway the hearts of everyone who hears it."),
+  ("BREAD",3,"food:bread",["Dachsbun"],"Dachsbun is a dachshund that looks like a freshly baked loaf -- its Pokédex says its body gives off the pleasant aroma of baked bread."),
+], exclude=sorted(set(abil("Levitate")+[n for n,r in FACTS.items() if "fish" in r["arch"]]+["Slowpoke","Slowbro","Litleo","Tyrantrum","Aegislash","Doublade","Honedge","Kingambit","Bisharp","Kingler","Krabby","Nidoking","Nidoqueen","Empoleon",
+    "Tsareena","Vespiquen","Kingdra","Mewtwo","Mew","Grubbin","Charjabug","Dondozo","Shellder","Cloyster","Clamperl","Octillery","Remoraid",
+    "Jigglypuff","Wigglytuff","Igglybuff","Chatot","Kricketune","Kricketot","Lapras","Altaria","Swablu","Whismur","Loudred","Exploud","Noivern","Noibat",
+    "Toxtricity","Toxel","Rillaboom","Popplio","Brionne","Chimecho","Chingling","Bellossom","Oricorio","Ludicolo","Banette","Shuppet"]
+    +["Fidough","Slurpuff","Swirlix","Alcremie","Milcery","Snorlax","Munchlax"])
+    -{"Latios","Rotom","Vikavolt"}),
+  hints={"Slowking":("CROWN",2,"Slowking wears a Shellder on its head like a crown, and the Shellder's poison has made it a genius."),
+         "Pyroar":("MANE",2,"The male Pyroar has a huge, fiery mane -- the bigger the flames, the higher its status in the pride."),
+         "Tyrunt":("TANTRUM",3,"Tyrunt throws a tantrum when it doesn't get its way, and its jaws can crunch up a car."),
+         "Latios":("JET",3,"Latios tucks in its arms and flies faster than a jet plane."),
+         "Rotom":("APPLIANCES",3,"Rotom can slip inside electrical appliances -- a fridge, a washing machine, a fan -- and take control of them."),
+         "Vikavolt":("STAG",3,"Vikavolt is a stag beetle that fires powerful electric beams from its big jaws."),
+         "Primarina":("BALLOONS",2,"Primarina sings to control the water balloons it creates, and uses them to attack."),
+         "Meloetta":("MUSIC",3,"Meloetta's melodies are said to sway the emotions of everyone who hears them."),
+         "Dachsbun":("AROMA",3,"Dachsbun's body gives off a toasty aroma that helps wheat grow, so farming villages treasure it.")})

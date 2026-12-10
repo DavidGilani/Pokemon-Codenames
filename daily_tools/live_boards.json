@@ -7085,12 +7085,30 @@
   "pool": "gen1",
   "clues": [
    {
+    "word": "TINY",
+    "n": 3,
+    "cat": 4,
+    "m": [
+     "Pidgey",
+     "Spearow",
+     "Squirtle"
+    ]
+   },
+   {
     "word": "LEGENDARY",
     "n": 2,
     "cat": 1,
     "m": [
      "Moltres",
      "Zapdos"
+    ]
+   },
+   {
+    "word": "POLICE",
+    "n": 1,
+    "cat": 3,
+    "m": [
+     "Growlithe"
     ]
    },
    {
@@ -7102,24 +7120,6 @@
      "Jigglypuff",
      "Squirtle",
      "Vulpix"
-    ]
-   },
-   {
-    "word": "TINY",
-    "n": 3,
-    "cat": 4,
-    "m": [
-     "Pidgey",
-     "Spearow",
-     "Squirtle"
-    ]
-   },
-   {
-    "word": "POLICE",
-    "n": 1,
-    "cat": 3,
-    "m": [
-     "Growlithe"
     ]
    }
   ]
@@ -7172,6 +7172,100 @@
     "m": [
      "Lanturn",
      "Morelull"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2027-01-07",
+  "pool": "gen1",
+  "clues": [
+   {
+    "word": "SNAKE",
+    "n": 2,
+    "cat": 3,
+    "m": [
+     "Dratini",
+     "Ekans"
+    ]
+   },
+   {
+    "word": "ASH",
+    "n": 3,
+    "cat": 3,
+    "m": [
+     "Caterpie",
+     "Krabby",
+     "Pidgeot"
+    ]
+   },
+   {
+    "word": "POLLEN",
+    "n": 1,
+    "cat": 3,
+    "m": [
+     "Vileplume"
+    ]
+   },
+   {
+    "word": "GENDER",
+    "n": 2,
+    "cat": 5,
+    "m": [
+     "Nidoran♀",
+     "Nidoran♂"
+    ]
+   },
+   {
+    "word": "VIRIDIAN",
+    "n": 2,
+    "cat": 4,
+    "m": [
+     "Caterpie",
+     "Kakuna"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2027-01-07",
+  "pool": "mixed",
+  "clues": [
+   {
+    "word": "LEVITATE",
+    "n": 3,
+    "cat": 5,
+    "m": [
+     "Latios",
+     "Rotom",
+     "Vikavolt"
+    ]
+   },
+   {
+    "word": "BREAD",
+    "n": 1,
+    "cat": 3,
+    "m": [
+     "Dachsbun"
+    ]
+   },
+   {
+    "word": "VOCALIST",
+    "n": 2,
+    "cat": 3,
+    "m": [
+     "Meloetta",
+     "Primarina"
+    ]
+   },
+   {
+    "word": "ROYAL",
+    "n": 3,
+    "cat": 4,
+    "m": [
+     "Pyroar",
+     "Slowking",
+     "Tyrunt"
     ]
    }
   ]
