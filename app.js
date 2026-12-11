@@ -2396,7 +2396,8 @@ async function loadQaStats() {
       sb.rpc("daily_stats"),
       Promise.resolve(sb.rpc("daily_completion_stats")).catch(() => ({})),
       Promise.resolve(sb.rpc("feature_stats")).catch(() => ({})),
-    ]);
+      Promise.resolve(sb.rpc("nudge_stats")).catch(() => ({})),
+    ]).then((r) => { _qaNudge = (r[3] && r[3].data) || null; return r; });
     if (error) throw error;
     renderQaStats(data || {}, (comp && comp.data) || null, (feat && feat.data) || null);
   } catch (err) {
@@ -2423,6 +2424,23 @@ function _qaCompletionsHtml(c) {
       ${row("Today", c.today)}${row("Yesterday", c.yesterday)}${row("Daily average", c.average)}${row("Best day", c.best)}
     </tbody></table>
     <div class="qa-stats-note">Best day was ${fmt(c.best && c.best.date)}. Average covers full days since ${fmt(c.since)}. Total counts each person once, even if they finished both boards.</div>`;
+}
+
+// Share-message test results: which result-card message gets the most shares.
+let _qaNudge = null;
+const _NUDGE_LABEL = { control: "No message (control)", gems: "💎 Earn 10 gems per friend", challenge: "⚔️ Challenge a friend",
+  streak: "🛡️ Friends' gems save streaks", pokedex: "🎲 Gems for a random Pokémon" };
+function _qaNudgeHtml(rows) {
+  if (!rows) return "";
+  const body = rows.length ? rows.slice().sort((a, b) => (b.shared / (b.seen || 1)) - (a.shared / (a.seen || 1))).map((r) =>
+    `<tr><td>${_NUDGE_LABEL[r.variant] || escapeHtml(r.variant)}</td><td>${r.seen}</td><td>${r.shared}</td>
+     <td><strong>${_pct(r.shared, r.seen)}%</strong></td><td>${r.friends}</td></tr>`).join("")
+    : `<tr><td colspan="5">No data yet – started 11 Dec 2026.</td></tr>`;
+  return `
+    <div class="qa-stats-sec">Share-message test</div>
+    <table class="qa-stats-tbl"><thead><tr><th>Message on the result card</th><th>Seen</th><th>Shared</th><th>Share rate</th><th>Friends played</th></tr></thead>
+      <tbody>${body}</tbody></table>
+    <div class="qa-stats-note">Each finished puzzle shows one message at random. "Seen" and "Shared" count puzzles (one per player per board). Wait for ~50+ "Seen" per message before trusting a winner.</div>`;
 }
 
 // "New features" table: Pokédex, gems & friend links, saved progress.
@@ -2495,6 +2513,7 @@ function renderQaStats(s, comp, feat) {
     <div class="qa-stats-note">Anonymous per-device counts. This month is partial. Some activity is your own.</div>
     ${_qaCompletionsHtml(comp)}
     ${_qaFeaturesHtml(feat)}
+    ${_qaNudgeHtml(_qaNudge)}
 
     <div class="qa-stats-sec">By month</div>
     <table class="qa-stats-tbl"><thead><tr>
@@ -3324,7 +3343,7 @@ function renderDailyResult() {
     <div class="daily-rate-row">${rateBtns}</div>
     ${daily.rating ? _dailyRateFollow(daily.rating) : ""}
     <div class="daily-result-btns">
-      <button class="btn btn-share" id="daily-share-btn">↗ Share result</button>
+      <button class="btn btn-share" id="daily-share-btn">${escapeHtml(_shareNudge().button)}</button>
       <button class="btn btn-ghost" id="daily-other-btn">Play the ${daily.pool === "gen1" ? "All-gens" : "Gen I"} puzzle</button>
       <button class="btn btn-ghost" id="daily-home-btn">Home</button>
     </div>
@@ -3641,6 +3660,7 @@ function openDailyShareModal() {
   }
 
   _fillDailyRank();
+  _renderShareNudge();
   _renderShareSaveBtn();
   const catchEl = $("#dshare-catch");
   if (catchEl) {
@@ -4221,12 +4241,53 @@ function logDailyEvent(event) {
   } catch (_) { /* ignore */ }
 }
 
+// ---- Share-message test ---------------------------------------------------
+// Each finished daily gets one of these messages at random (kept the same for
+// that puzzle on this device). We log "seen" and "share" per message so the QA
+// page can show which one gets the most shares.
+const SHARE_NUDGES = {
+  control:   { button: "↗ Share result", line: () => "" },
+  gems:      { button: "↗ Share result", line: () => "💎 Earn 10 gems for each friend who plays from your link today – 20 if they're new to the site!" },
+  challenge: { button: "⚔️ Challenge a friend", line: () => daily.outcome === "win"
+                 ? `Think your friends can beat ${fmtClock(dailyElapsedSecs())}? Send them today's puzzle.`
+                 : "Bet your friends can't do better? Send them today's puzzle." },
+  streak:    { button: "↗ Share result", line: () => "🛡️ Two friends playing from your link earns enough gems to save a broken streak." },
+  pokedex:   { button: "↗ Share result", line: () => "🎲 Friends who play from your link earn you gems – 75 gets you a random Pokémon for your Pokédex." },
+};
+function _nudgeKey() { return `pc_nudge:${daily.date}:${daily.pool}`; }
+function _shareNudge() {
+  const ids = Object.keys(SHARE_NUDGES);
+  let id = null;
+  try { id = localStorage.getItem(_nudgeKey()); } catch (_) {}
+  if (!SHARE_NUDGES[id]) {
+    id = ids[Math.floor(Math.random() * ids.length)];
+    try { localStorage.setItem(_nudgeKey(), id); } catch (_) {}
+  }
+  return { id, ...SHARE_NUDGES[id] };
+}
+function _nudgeLog(kind) { // kind: "seen" | "share" – once per puzzle per device
+  if (daily.practice || daily.qa || daily.qaView || !daily.date || !daily.finished) return;
+  const n = _shareNudge(), flag = `${_nudgeKey()}:${kind}`;
+  try { if (localStorage.getItem(flag)) return; localStorage.setItem(flag, "1"); } catch (_) {}
+  logDailyEvent(`nudge_${kind}_${n.id}`);
+}
+function _renderShareNudge() {
+  const el = $("#dshare-nudge"), btn = $("#dshare-text");
+  if (!el) return;
+  const n = _shareNudge(), text = n.line();
+  el.textContent = text; el.hidden = !text;
+  if (btn) btn.textContent = n.button.replace("↗ ", "");
+  _nudgeLog("seen");
+}
+
 function dailyShareText() {
+  _nudgeLog("share");
   logDailyEvent("share");
   nativeShare({ title: "Pokémon Codenames – Daily", text: _dailyShareText(true) });
 }
 
 async function dailyCopyText() {
+  _nudgeLog("share");
   logDailyEvent("copy");
   const text = _dailyShareText(true);
   try {

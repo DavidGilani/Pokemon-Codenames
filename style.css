@@ -1246,3 +1246,6 @@ a { color: var(--accent); }
 
 .gem-badges { margin-top: 10px; }
 .gem-badges summary { cursor: pointer; font-size: 14px; opacity: .9; }
+
+.dshare-nudge { margin: 12px 0 2px; padding: 10px 12px; border-radius: 10px; font-size: 14px; line-height: 1.4;
+  background: rgba(127, 211, 255, .08); border: 1px solid rgba(127, 211, 255, .3); }
