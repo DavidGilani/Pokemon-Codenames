@@ -154,7 +154,8 @@ for b in sorted(B,key=lambda x:(x["date"],x["pool"])):
     d,pool,where=b["date"],b["pool"],f'{b["date"]} {b["pool"]}'
     # Already live? The DB owns it; leave it be. (Keeps stale historical entries
     # in boards_v2.py from being re-verified/re-emitted.)
-    if (d,pool) in LIVE_DATES:
+    if (d,pool) in LIVE_DATES or d < TODAY.isoformat():
+        # Already live, or a past date (long since played): the DB owns it.
         skipped_live+=1
         continue
     authored_dates.add((d,pool))

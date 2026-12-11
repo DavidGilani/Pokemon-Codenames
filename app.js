@@ -2392,12 +2392,13 @@ async function loadQaStats() {
   if (!el) return;
   el.innerHTML = `<div class="qa-stats-title">Usage stats</div><div class="qa-stats-loading">Loading…</div>`;
   try {
-    const [{ data, error }, comp] = await Promise.all([
+    const [{ data, error }, comp, feat] = await Promise.all([
       sb.rpc("daily_stats"),
       Promise.resolve(sb.rpc("daily_completion_stats")).catch(() => ({})),
+      Promise.resolve(sb.rpc("feature_stats")).catch(() => ({})),
     ]);
     if (error) throw error;
-    renderQaStats(data || {}, (comp && comp.data) || null);
+    renderQaStats(data || {}, (comp && comp.data) || null, (feat && feat.data) || null);
   } catch (err) {
     console.error(err);
     el.innerHTML = `<div class="qa-stats-title">Usage stats</div><div class="qa-stats-loading">Couldn't load stats.</div>`;
@@ -2424,7 +2425,38 @@ function _qaCompletionsHtml(c) {
     <div class="qa-stats-note">Best day was ${fmt(c.best && c.best.date)}. Average covers full days since ${fmt(c.since)}. Total counts each person once, even if they finished both boards.</div>`;
 }
 
-function renderQaStats(s, comp) {
+// "New features" table: Pokédex, gems & friend links, saved progress.
+function _qaFeaturesHtml(f) {
+  if (!f) return "";
+  const row = (label, v, note) => `<tr><td>${label}${note ? `<div class="qa-stats-n">${note}</div>` : ""}</td><td>${v}</td></tr>`;
+  return `
+    <div class="qa-stats-sec">New features <span class="qa-stats-n">(since 28 Nov 2026)</span></div>
+    <table class="qa-stats-tbl"><thead><tr><th>📕 Pokédex</th><th></th></tr></thead><tbody>
+      ${row("Players catching Pokémon – last 7 days", f.dex_players_7d)}
+      ${row("Players who've caught since launch", f.dex_players_all)}
+      ${row("Winning puzzles that caught Pokémon – last 7 days", f.catch_wins_7d)}
+      ${row("Players who opened their Pokédex – last 7 days", f.pokedex_opens_7d)}
+      ${row("✨ Shiny Pokémon (caught 10+ times)", f.shiny, `${f.shiny_players} player${f.shiny_players === 1 ? "" : "s"}`)}
+      ${row("🏆 Players with Gen I complete", f.gen1_complete)}
+    </tbody></table>
+    <table class="qa-stats-tbl"><thead><tr><th>💎 Sharing & gems</th><th></th></tr></thead><tbody>
+      ${row("Shares – last 7 days", f.shares_7d, `${f.sharers_7d} player${f.sharers_7d === 1 ? "" : "s"}`)}
+      ${row("Friends who finished from a share link", f.friend_finishes, `${f.friend_finishes_new} brand-new to the site · ${f.referrers} sharer${f.referrers === 1 ? "" : "s"} rewarded`)}
+      ${row("Gems earned / spent", `${f.gems_earned} / ${f.gems_spent}`, `${f.gem_holders} player${f.gem_holders === 1 ? "" : "s"} holding gems`)}
+      ${row("🛡️ Streak saves bought", f.streak_saves)}
+      ${row("🎲 Pokémon rolls bought", f.rolls)}
+    </tbody></table>
+    <table class="qa-stats-tbl"><thead><tr><th>💾 Saved progress</th><th></th></tr></thead><tbody>
+      ${row("Saved with email", f.saved_email)}
+      ${row("Saved with a save code", f.saved_code)}
+      ${row("Chose a public name", f.named)}
+      ${row("Opted in to streak reminders", f.reminders)}
+      ${row("Tapped “Not now” on the save prompt", f.prompt_snoozed)}
+    </tbody></table>
+    <div class="qa-stats-note">Some of these will be you testing. Early gems (before 29 Nov) came from the old share reward.</div>`;
+}
+
+function renderQaStats(s, comp, feat) {
   const el = $("#qa-stats");
   if (!el) return;
   const esc = (x) => escapeHtml(String(x));
@@ -2462,6 +2494,7 @@ function renderQaStats(s, comp) {
     <div class="qa-stats-title">Usage stats</div>
     <div class="qa-stats-note">Anonymous per-device counts. This month is partial. Some activity is your own.</div>
     ${_qaCompletionsHtml(comp)}
+    ${_qaFeaturesHtml(feat)}
 
     <div class="qa-stats-sec">By month</div>
     <table class="qa-stats-tbl"><thead><tr>
@@ -3730,6 +3763,7 @@ async function openPokedex(view) {
   $("#pokedex-summary").innerHTML = `<div class="qa-stats-loading">Loading your Pokédex…</div>`;
   renderGemPanel();
   _renderDeviceNote();
+  logDailyEvent("pokedex_open");
   try { renderPokedex(await _loadPokedex()); }
   catch (err) { console.error(err); $("#pokedex-summary").innerHTML = `<div class="qa-stats-loading">Couldn't load your Pokédex – check your connection.</div>`; }
 }
