@@ -2141,3 +2141,44 @@ board("2027-01-07","mixed","Hard",[
          "Primarina":("BALLOONS",2,"Primarina sings to control the water balloons it creates, and uses them to attack."),
          "Meloetta":("MUSIC",3,"Meloetta's melodies are said to sway the emotions of everyone who hears them."),
          "Dachsbun":("AROMA",3,"Dachsbun's body gives off a toasty aroma that helps wheat grow, so farming villages treasure it.")})
+
+# ===== 2027-01-08 Fri : HARD (nightly 2026-12-11) =====
+board("2027-01-08","gen1","Hard",[
+  ("TRANSFORM",4,"move:transform",["Ditto","Mew"],"A famous-move clue: in the original Red & Blue, Ditto and Mew are the only two Pokémon that can learn Transform -- it's Ditto's one and only move, and Mew picks it up at level 10, copying the foe's look, moves and stats."),
+  ("ARTIFICIAL",3,"lore:artificial",["Porygon","Mewtwo"],"Both were made by people: Porygon's Pokédex calls it 'a Pokémon that consists entirely of programming code', built with cutting-edge science, and Mewtwo 'was created by a scientist after years of horrific gene splicing and DNA engineering experiments'."),
+  ("SHELLFISH",4,"genus:shellfish",["Blastoise","Kabuto"],"A Pokédex-category clue: Blastoise and Kabuto are both officially the 'Shellfish Pokémon' -- a surprise for a giant cannon-backed turtle, but that really is Blastoise's category (Kabutops shares it too, which is why it's not on the board)."),
+  ("GIOVANNI",3,"trainer:giovanni",["Rhyhorn","Kangaskhan"],"Team Rocket's boss Giovanni sends out Rhyhorn and Kangaskhan when you battle him in the Rocket Hideout and again at Silph Co. in Pokémon Red & Blue -- and Rhyhorn returns once more in his Viridian City Gym team."),
+  ("BALLOON",2,"object:balloon",["Wigglytuff"],"Wigglytuff is officially the 'Balloon Pokémon': its body is so stretchy that it can inflate itself, puffing up like a balloon when it breathes in deeply."),
+], exclude=["Eevee","Metapod","Kakuna","Magikarp","Magnemite","Magneton","Voltorb","Electrode","Omanyte","Omastar","Kabutops","Aerodactyl",
+            "Grimer","Muk","Koffing","Weezing","Shellder","Cloyster","Krabby","Kingler","Squirtle","Wartortle","Slowbro","Staryu","Starmie","Lapras",
+            "Nidoqueen","Nidoking","Nidorino","Nidorina","Dugtrio","Diglett","Persian","Meowth","Rhydon","Onix","Ekans","Arbok",
+            "Jigglypuff","Clefairy","Clefable","Gastly","Articuno","Zapdos","Moltres"],
+  hints={"Ditto":("COPYCAT",3,"Ditto rearranges its cells to copy anything it sees -- though a poorly copied Ditto can keep its own dotty face."),
+         "Mew":("MIRAGE",3,"Mew is so rare that many experts still believe it to be a mirage -- only a few people worldwide have ever seen it."),
+         "Porygon":("CYBERSPACE",3,"Porygon can convert itself into digital data and move freely around cyberspace."),
+         "Mewtwo":("SPLICING",3,"Mewtwo was created through years of gene splicing, using the DNA of Mew."),
+         "Blastoise":("CANNONS",2,"Blastoise has two water cannons sticking out of its shell, powerful enough to punch through steel."),
+         "Kabuto":("DOME",3,"Kabuto is brought back to life from the Dome Fossil found in Mt. Moon."),
+         "Rhyhorn":("TRAILER",3,"Rhyhorn's bones are a thousand times harder than ours -- it can easily send a trailer flying with one charge."),
+         "Kangaskhan":("POUCH",2,"Kangaskhan raises its baby in the pouch on its belly, and never lets it out of its sight."),
+         "Wigglytuff":("SILKY",2,"Wigglytuff's fur is so fine and silky that anyone who strokes it finds it hard to stop.")})
+board("2027-01-08","mixed","Hard",[
+  ("MUSKETEERS",4,"fiction:musketeers",["Cobalion","Terrakion","Virizion"],"Cobalion, Terrakion and Virizion are the Swords of Justice, modelled on Alexandre Dumas' The Three Musketeers (Athos, Porthos and Aramis) -- with Keldeo, who isn't on the board, as their young d'Artagnan."),
+  ("TENGU",5,"myth:tengu",["Shiftry"],"Shiftry is based on the tengu, a long-nosed mountain goblin of Japanese folklore -- just like the tengu, it carries leaf fans that can whip up hurricane-force winds."),
+  ("SPEAKERS",3,"music:speakers",["Exploud","Noivern"],"Both are built like sound systems: Exploud's body is dotted with speaker-like holes that blast its howl for miles, and Noivern's huge ears look like loudspeakers that pump out ultrasonic waves."),
+  ("PALDEA",3,"region:paldea",["Tinkaton","Cetitan","Clodsire"],"Tinkaton, Cetitan and Clodsire are the board's only Pokémon from Paldea, the Spain-and-Portugal-inspired region of Pokémon Scarlet & Violet (Generation IX)."),
+], exclude=sorted(set([n for n,r in FACTS.items() if r["gen"]==9]
+    +["Keldeo","Gallade","Aegislash","Doublade","Honedge","Sirfetch'd","Escavalier","Bisharp","Zacian","Zamazenta","Samurott","Kleavor","Lucario","Cobalion",
+      "Nuzleaf","Seedot","Hawlucha","Honchkrow","Hariyama","Ludicolo",
+      "Loudred","Whismur","Noibat","Toxtricity","Toxel","Kricketune","Kricketot","Jigglypuff","Wigglytuff","Igglybuff","Meloetta","Primarina","Brionne","Popplio",
+      "Chatot","Rillaboom","Thwackey","Grookey","Chimecho","Chingling","Bronzong","Bronzor","Altaria","Swablu","Lapras","Kommo-o","Hakamo-o","Jangmo-o","Rotom","Magnezone"])
+    -{"Tinkaton","Cetitan","Clodsire","Cobalion"}),
+  hints={"Cobalion":("LEADER",3,"Cobalion is the calm leader of its trio, said to have protected Pokémon from people who hurt them."),
+         "Terrakion":("FORTRESS",3,"Legend says Terrakion smashed through a fortress wall with its charge to rescue Pokémon caught up in a war."),
+         "Virizion":("NIMBLE",3,"Virizion is so nimble and graceful that its foes can't keep track of its movements."),
+         "Shiftry":("FANS",2,"Shiftry holds a leafy fan in each hand, and can whip up gusts strong enough to blow houses away."),
+         "Exploud":("HOWL",3,"Exploud's howl is so loud it can be heard over six miles away."),
+         "Noivern":("ULTRASONIC",3,"Noivern's ears emit ultrasonic waves powerful enough to crush huge boulders."),
+         "Tinkaton":("HAMMER",2,"Tinkaton swings a huge hammer it builds from scrap metal -- and it's fond of smashing Corviknight with it."),
+         "Cetitan":("BLUBBER",3,"Cetitan wanders snowy areas, protected from the cold by powerful muscles and a thick layer of fat."),
+         "Clodsire":("SPINES",2,"When threatened, Clodsire raises the poisonous spines along its back.")})

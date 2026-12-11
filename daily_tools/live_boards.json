@@ -7089,9 +7089,9 @@
     "n": 3,
     "cat": 4,
     "m": [
-     "Pidgey",
+     "Squirtle",
      "Spearow",
-     "Squirtle"
+     "Pidgey"
     ]
    },
    {
@@ -7116,10 +7116,10 @@
     "n": 4,
     "cat": 2,
     "m": [
-     "Clefairy",
-     "Jigglypuff",
+     "Vulpix",
      "Squirtle",
-     "Vulpix"
+     "Clefairy",
+     "Jigglypuff"
     ]
    }
   ]
@@ -7133,8 +7133,8 @@
     "n": 2,
     "cat": 2,
     "m": [
-     "Gholdengo",
-     "Perrserker"
+     "Perrserker",
+     "Gholdengo"
     ]
    },
    {
@@ -7142,8 +7142,8 @@
     "n": 2,
     "cat": 1,
     "m": [
-     "Nosepass",
-     "Shuckle"
+     "Shuckle",
+     "Nosepass"
     ]
    },
    {
@@ -7160,9 +7160,9 @@
     "n": 3,
     "cat": 3,
     "m": [
-     "Amoonguss",
+     "Toedscool",
      "Morelull",
-     "Toedscool"
+     "Amoonguss"
     ]
    },
    {
@@ -7170,8 +7170,8 @@
     "n": 2,
     "cat": 3,
     "m": [
-     "Lanturn",
-     "Morelull"
+     "Morelull",
+     "Lanturn"
     ]
    }
   ]
@@ -7185,8 +7185,8 @@
     "n": 2,
     "cat": 3,
     "m": [
-     "Dratini",
-     "Ekans"
+     "Ekans",
+     "Dratini"
     ]
    },
    {
@@ -7194,8 +7194,8 @@
     "n": 3,
     "cat": 3,
     "m": [
-     "Caterpie",
      "Krabby",
+     "Caterpie",
      "Pidgeot"
     ]
    },
@@ -7212,8 +7212,8 @@
     "n": 2,
     "cat": 5,
     "m": [
-     "Nidoran♀",
-     "Nidoran♂"
+     "Nidoran♂",
+     "Nidoran♀"
     ]
    },
    {
@@ -7236,9 +7236,9 @@
     "n": 3,
     "cat": 5,
     "m": [
-     "Latios",
      "Rotom",
-     "Vikavolt"
+     "Vikavolt",
+     "Latios"
     ]
    },
    {
@@ -7263,9 +7263,102 @@
     "n": 3,
     "cat": 4,
     "m": [
-     "Pyroar",
+     "Tyrunt",
      "Slowking",
-     "Tyrunt"
+     "Pyroar"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2027-01-08",
+  "pool": "gen1",
+  "clues": [
+   {
+    "word": "GIOVANNI",
+    "n": 2,
+    "cat": 3,
+    "m": [
+     "Rhyhorn",
+     "Kangaskhan"
+    ]
+   },
+   {
+    "word": "SHELLFISH",
+    "n": 2,
+    "cat": 4,
+    "m": [
+     "Blastoise",
+     "Kabuto"
+    ]
+   },
+   {
+    "word": "TRANSFORM",
+    "n": 2,
+    "cat": 4,
+    "m": [
+     "Ditto",
+     "Mew"
+    ]
+   },
+   {
+    "word": "BALLOON",
+    "n": 1,
+    "cat": 2,
+    "m": [
+     "Wigglytuff"
+    ]
+   },
+   {
+    "word": "ARTIFICIAL",
+    "n": 2,
+    "cat": 3,
+    "m": [
+     "Mewtwo",
+     "Porygon"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2027-01-08",
+  "pool": "mixed",
+  "clues": [
+   {
+    "word": "MUSKETEERS",
+    "n": 3,
+    "cat": 4,
+    "m": [
+     "Terrakion",
+     "Cobalion",
+     "Virizion"
+    ]
+   },
+   {
+    "word": "TENGU",
+    "n": 1,
+    "cat": 5,
+    "m": [
+     "Shiftry"
+    ]
+   },
+   {
+    "word": "SPEAKERS",
+    "n": 2,
+    "cat": 3,
+    "m": [
+     "Exploud",
+     "Noivern"
+    ]
+   },
+   {
+    "word": "PALDEA",
+    "n": 3,
+    "cat": 3,
+    "m": [
+     "Cetitan",
+     "Tinkaton",
+     "Clodsire"
     ]
    }
   ]
