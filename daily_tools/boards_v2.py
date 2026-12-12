@@ -2182,3 +2182,46 @@ board("2027-01-08","mixed","Hard",[
          "Tinkaton":("HAMMER",2,"Tinkaton swings a huge hammer it builds from scrap metal -- and it's fond of smashing Corviknight with it."),
          "Cetitan":("BLUBBER",3,"Cetitan wanders snowy areas, protected from the cold by powerful muscles and a thick layer of fat."),
          "Clodsire":("SPINES",2,"When threatened, Clodsire raises the poisonous spines along its back.")})
+
+# ===== 2027-01-09 Sat : BRUTAL (nightly 2026-12-12) =====
+board("2027-01-09","gen1","Brutal",[
+  ("YOKAI",5,"myth:yokai",["Ninetales","Golduck","Drowzee"],"Each is built on a yokai, a creature from Japanese folklore: Ninetales is the kitsune, the nine-tailed fox said to live a thousand years; Golduck's Red & Blue Pokédex says it 'is often mistaken for the Japanese monster, Kappa'; and Drowzee is the baku, the tapir-like spirit that eats dreams."),
+  ("HYPNOSIS",4,"move:hypnosis",["Drowzee","Poliwag","Exeggcute"],"A famous-move clue: in the original Red & Blue, Hypnosis could only be learned by four evolution lines -- Drowzee, Poliwag, Exeggcute and Gastly. Drowzee and Exeggcute start with it, and Poliwag learns it at level 16 (Gastly's line is kept off this board)."),
+  ("VICEGRIP",4,"move:vicegrip",["Pinsir","Kingler"],"A famous-move clue: ViceGrip (spelled as one word in the original games, now 'Vise Grip') clamps the foe in a pair of huge pincers. In Red & Blue only Pinsir and the Krabby line can learn it -- Pinsir starts with it, and Krabby picks it up at level 20."),
+  ("BRUNO",3,"trainer:Bruno",["Onix","Machamp"],"Bruno of the Kanto Elite Four sends out two Onix, Hitmonchan, Hitmonlee and his ace Machamp in Red & Blue -- Onix and Machamp are the two on this board."),
+  ("WATER",1,"type:water",["Golduck","Poliwag","Kingler"],"Golduck, Poliwag and Kingler are the board's only Water-type Pokémon."),
+], exclude=sorted(set(["Vulpix","Psyduck","Hypno","Jynx","Gastly","Haunter","Gengar","Lickitung","Electabuzz","Magmar","Arcanine","Growlithe",
+    "Cubone","Marowak","Farfetch'd","Mr. Mime","Raichu","Pikachu","Slowpoke","Slowbro","Clefairy","Clefable","Kangaskhan",
+    "Poliwhirl","Poliwrath","Exeggutor","Jigglypuff","Wigglytuff","Abra","Kadabra","Alakazam",
+    "Krabby","Scyther","Kabutops",
+    "Hitmonchan","Hitmonlee","Machop","Machoke","Mankey","Primeape","Meowth","Persian","Dragonair","Dratini","Dragonite"])),
+  hints={"Ninetales":("MILLENNIUM",3,"Ninetales is said to live for a thousand years, and each of its nine tails holds a different mystic power."),
+         "Golduck":("SWIMMER",3,"Golduck is a superb swimmer -- its Pokédex says it's often seen swimming elegantly by the shores of lakes."),
+         "Drowzee":("DREAMS",3,"Drowzee puts people to sleep and eats their dreams -- it particularly likes the taste of fun ones."),
+         "Poliwag":("SWIRL",2,"Poliwag has a big swirl on its belly -- it's actually its intestines showing through its thin skin."),
+         "Exeggcute":("SEEDS",3,"Exeggcute looks like a clutch of eggs, but its Pokédex says they're really seeds."),
+         "Pinsir":("STAG",3,"Pinsir is a stag beetle: it grips prey in its huge pincer-horns and won't let go until they're torn apart."),
+         "Kingler":("CLAW",2,"Kingler has one enormous claw, with a crushing force of 10,000 horsepower."),
+         "Onix":("BOULDERS",2,"Onix is a giant chain of boulders that tunnels underground at 50 mph."),
+         "Machamp":("ARMS",2,"Machamp has four muscular arms and can throw 500 punches in two seconds.")})
+board("2027-01-09","mixed","Brutal",[
+  ("MOMOTARO",5,"myth:momotaro",["Okidogi","Munkidori","Fezandipiti"],"Okidogi (a dog), Munkidori (a monkey) and Fezandipiti (a pheasant) are the Loyal Three of Pokémon Scarlet & Violet's Teal Mask, based on the dog, monkey and pheasant who help Momotarō, the Peach Boy of Japanese folklore, defeat the ogres."),
+  ("BRUTAL",4,"genus:brutal",["Sharpedo","Hydreigon"],"Happy Brutal Saturday! A Pokédex-category clue: Sharpedo and Hydreigon are the only two Pokémon officially called the 'Brutal Pokémon'."),
+  ("SHINY-STONE",5,"evo:shiny-stone",["Togetic","Minccino","Floette"],"An evolution-method clue: Togetic, Minccino and Floette all evolve when exposed to a Shiny Stone, into Togekiss, Cinccino and Florges."),
+  ("IRIS",3,"trainer:Iris",["Hydreigon","Haxorus"],"Iris, the dragon-loving Champion of Pokémon Black 2 & White 2, leads with Hydreigon and closes with her ace Haxorus -- the two members of her team on this board (Druddigon, Archeops, Aggron and Lapras are kept off it)."),
+  ("WINGS",2,"sprite:wings",["Togetic","Fezandipiti","Hydreigon"],"Look at the sprites: Togetic has a pair of little white wings, Fezandipiti spreads a pheasant's wings, and Hydreigon has six ragged black wings along its back -- the only three winged Pokémon on the board."),
+], exclude=sorted(set(["Pecharunt","Ogerpon","Unfezant","Tranquill","Pidove",
+    "Togepi","Togekiss","Roselia","Roserade","Budew","Cinccino","Flabébé","Florges"]
+    +[n for n,r in FACTS.items() if any(a in r["arch"] for a in ["dog","canine","monkey","primate","pheasant","bird","bat","insect","dragon"])]
+    +[n for n,r in FACTS.items() if set(r["types"])&{"flying","bug","dragon"} or any("wing" in t for t in r["sprite"])]
+    +["Druddigon","Archeops","Archen","Aggron","Lapras","Axew","Fraxure","Excadrill","Emolga","Dragonite","Ribombee","Cutiefly","Volbeat","Illumise","Arctozolt","Dracozolt"])
+    -{"Okidogi","Munkidori","Fezandipiti","Togetic","Hydreigon","Haxorus"}),
+  hints={"Okidogi":("HOUND",3,"Okidogi is a hulking, dog-like Pokémon whose toxic chain pumps poison into its muscles, making them balloon in size."),
+         "Munkidori":("MONKEY",3,"Munkidori is a small monkey-like Pokémon that uses psychic power and the toxic chain around its neck to confuse foes."),
+         "Fezandipiti":("PHEASANT",3,"Fezandipiti is a pheasant-like Pokémon with beautiful plumage that charms people with its scent."),
+         "Sharpedo":("BULLY",3,"Sharpedo is known as 'the bully of the sea' -- it can tear through iron with its fangs."),
+         "Hydreigon":("HEADS",2,"Hydreigon has three heads -- the two on the ends of its arms have no brains."),
+         "Togetic":("HAPPINESS",3,"Togetic is the Happiness Pokémon -- it's said to bring happiness to kind-hearted people."),
+         "Minccino":("TIDY",3,"Minccino loves cleanliness and uses its tail like a broom to sweep away dust."),
+         "Floette":("BLOSSOM",2,"Floette holds a single flower blossom and tends to flower beds."),
+         "Haxorus":("TUSKS",2,"Haxorus's huge axe-like tusks are sharp enough to slice through steel girders without chipping.")})
