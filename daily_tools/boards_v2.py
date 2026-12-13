@@ -2225,3 +2225,49 @@ board("2027-01-09","mixed","Brutal",[
          "Minccino":("TIDY",3,"Minccino loves cleanliness and uses its tail like a broom to sweep away dust."),
          "Floette":("BLOSSOM",2,"Floette holds a single flower blossom and tends to flower beds."),
          "Haxorus":("TUSKS",2,"Haxorus's huge axe-like tusks are sharp enough to slice through steel girders without chipping.")})
+
+# ===== 2027-01-10 Sun : EVIL (nightly 2026-12-13) =====
+board("2027-01-10","gen1","Evil",[
+  ("DEFENSE",5,"stat:defense",["Shellder","Graveler","Sandslash"],"The three highest Defense stats on this board: Graveler (115), Sandslash (110) and Shellder (100) -- a boulder, a spiky armoured shell and a clam that clamps shut. Every other tile is well under 90."),
+  ("PARENT",5,"baby:parent",["Electabuzz","Magmar","Jynx"],"Each is the grown-up form of a baby Pokémon added in Gold & Silver: Elekid evolves into Electabuzz, Magby into Magmar and Smoochum into Jynx. The three babies hatch only from eggs."),
+  ("REGROW",4,"lore:regrow",["Staryu","Slowpoke"],"Both can regrow lost body parts: Red & Blue's Pokédex says Staryu 'can effortlessly regenerate any appendage it loses in battle', and Slowpoke's tail grows back after it is cut off -- the reason Team Rocket harvests the tails in Slowpoke Well."),
+  ("MOUNTAIN",3,"place:mountain",["Graveler","Magmar"],"Both live high in the mountains: Graveler travels by rolling down mountain paths (it doesn't mind if bits break off), and Magmar is found in the craters of volcanoes, healing its wounds by dipping them in lava."),
+  ("OBLIVIOUS",5,"ability:Oblivious",["Slowpoke","Jynx","Lickitung"],"Slowpoke, Jynx and Lickitung can all have the Ability Oblivious, which makes them immune to being infatuated (Attract) or taunted -- they simply don't notice."),
+], exclude=sorted(set([n for n in GEN1 if FACTS[n]["base"]["defense"]>=90]+abil("Oblivious")+
+    ["Pikachu","Raichu","Clefairy","Clefable","Jigglypuff","Wigglytuff","Hitmonlee","Hitmonchan","Chansey","Mr. Mime","Snorlax",
+     "Starmie","Slowbro","Tangela","Exeggutor","Exeggcute","Ditto","Paras","Parasect","Cloyster","Sandshrew","Geodude","Golem",
+     "Onix","Moltres","Zubat","Golbat","Machop","Machoke","Machamp","Charmander","Charmeleon","Charizard","Ponyta","Rapidash","Aerodactyl","Rhyhorn","Rhydon"]+[n for n in GEN1 if FACTS[n]["habitat"]=="mountain"])
+    -{"Shellder","Graveler","Sandslash","Electabuzz","Magmar","Jynx","Staryu","Slowpoke","Lickitung"}),
+  hints={"Shellder":("CLAM",3,"Shellder is a clam -- it clamps its two-part shell shut to protect the soft body inside."),
+         "Graveler":("ROCKS",3,"Graveler feeds on rocks -- it can munch through a tonne of them a day."),
+         "Sandslash":("SPIKES",2,"Sandslash's back is covered in sharp spikes; it curls into a spiky ball to protect itself."),
+         "Electabuzz":("STRIPES",2,"Electabuzz has yellow fur with bold black tiger stripes."),
+         "Magmar":("FLAMES",2,"Magmar's body is wreathed in flickering orange flames."),
+         "Jynx":("LIPS",2,"Jynx has huge pouting red lips."),
+         "Staryu":("GEM",2,"Staryu has a glowing red gem at its centre -- its core."),
+         "Slowpoke":("DOPEY",3,"Slowpoke is the Dopey Pokémon -- it takes it five seconds to notice when its tail is bitten."),
+         "Lickitung":("TONGUE",2,"Lickitung's enormous tongue is twice as long as its body.")})
+board("2027-01-10","mixed","Evil",[
+  ("SPACE",4,"lore:space",["Beheeyem","Solrock","Deoxys"],"All three come from outer space: Solrock is a 'new species said to have fallen from space' (the Meteorite Pokémon), Deoxys formed when a space virus's DNA was mutated by a laser, and Beheeyem is a classic grey alien whose pre-evolution Elgyem is linked to a UFO crash in the desert."),
+  ("KNIGHT",3,"job:knight",["Sirfetch'd","Escavalier"],"Both are armoured knights: Sirfetch'd jousts with its leek as a lance and a leaf as its shield, while Escavalier (the Cavalry Pokémon) charges with two lances for arms inside a suit of armour."),
+  ("PUPPY",4,"genus:puppy",["Rockruff","Yamper","Fidough"],"A Pokédex category: Rockruff, Yamper and Fidough are all officially the 'Puppy Pokémon' -- a rock-collared pup, an electric corgi and a puppy made of bread dough."),
+  ("SLOW",5,"stat:speed-low",["Escavalier","Yamper","Beheeyem"],"The three lowest Speed stats on the board: Escavalier (20), Yamper (26) and Beheeyem (40). Every other tile has a base Speed of 60 or more."),
+  ("TELEPATHY",5,"ability:Telepathy",["Beheeyem","Oranguru"],"Beheeyem and Oranguru can both have the Ability Telepathy, which lets them read their allies' minds and dodge their attacks in double battles."),
+], exclude=sorted(set([n for n,r in FACTS.items() if r["base"]["speed"]<58]+abil("Telepathy")+genus("Puppy Pokémon")+
+    ["Elgyem","Lunatone","Clefairy","Clefable","Cleffa","Minior","Cosmog","Cosmoem","Solgaleo","Lunala","Necrozma","Jirachi","Rayquaza","Staryu","Starmie","Kyurem",
+     "Nihilego","Buzzwole","Pheromosa","Xurkitree","Celesteela","Kartana","Guzzlord","Poipole","Naganadel","Stakataka","Blacephalon",
+     "Magnemite","Magneton","Magnezone","Blipbug","Dottler","Orbeetle","Sigilyph","Meltan","Melmetal","Beldum","Metang","Metagross",
+     "Gallade","Pawniard","Bisharp","Kingambit","Golisopod","Wimpod","Ceruledge","Armarouge","Charcadet","Cobalion","Terrakion","Virizion","Keldeo",
+     "Honedge","Doublade","Aegislash","Zacian","Zamazenta","Chesnaught","Samurott","Dewott","Kleavor","Falinks","Farfetch'd","Karrablast","Corviknight",
+     "Lillipup","Herdier","Stoutland","Growlithe","Arcanine","Snubbull","Granbull","Poochyena","Mightyena","Houndour","Houndoom","Electrike","Manectric",
+     "Lycanroc","Boltund","Dachsbun","Maschiff","Mabosstiff","Greavard","Houndstone","Furfrou","Riolu","Lucario","Smeargle","Eevee","Entei","Okidogi"])
+    -{"Beheeyem","Solrock","Deoxys","Sirfetch'd","Escavalier","Rockruff","Yamper","Fidough","Oranguru"}),
+  hints={"Beheeyem":("FINGERS",2,"Beheeyem flashes the red, yellow and green lights on its three fingers to communicate."),
+         "Solrock":("SUN",2,"Solrock is shaped like the sun, with a ring of fiery rock points around its face."),
+         "Deoxys":("DNA",3,"Deoxys is the DNA Pokémon -- the crystalline organ in its chest is its brain."),
+         "Sirfetch'd":("LEEK",2,"Sirfetch'd carries a huge leek as a lance -- when the leek withers, it retires from battle."),
+         "Escavalier":("LANCES",2,"Escavalier's arms end in two sharp lances that it uses to charge."),
+         "Rockruff":("PEBBLES",2,"Rockruff has a collar of rocks around its neck."),
+         "Yamper":("CORGI",3,"Yamper is a corgi-like pup that generates electricity from its tail as it runs."),
+         "Fidough":("YEAST",3,"The yeast in Fidough's breath makes things ferment around it -- it's a puppy made of dough."),
+         "Oranguru":("SAGE",3,"Oranguru is the Sage Pokémon -- a wise orangutan that gives orders to other Pokémon with its fan.")})

@@ -1,95 +1,5 @@
 [
  {
-  "date": "2026-11-21",
-  "pool": "gen1",
-  "clues": [
-   {
-    "word": "KEEN-EYE",
-    "n": 3,
-    "cat": 5,
-    "m": [
-     "Farfetch'd",
-     "Pidgeot",
-     "Fearow"
-    ]
-   },
-   {
-    "word": "RIVAL",
-    "n": 4,
-    "cat": 3,
-    "m": [
-     "Pidgeot",
-     "Rhydon",
-     "Arcanine",
-     "Gyarados"
-    ]
-   },
-   {
-    "word": "ECHINODERM",
-    "n": 1,
-    "cat": 4,
-    "m": [
-     "Staryu"
-    ]
-   },
-   {
-    "word": "INNER-FOCUS",
-    "n": 3,
-    "cat": 5,
-    "m": [
-     "Farfetch'd",
-     "Golbat",
-     "Kangaskhan"
-    ]
-   }
-  ]
- },
- {
-  "date": "2026-11-21",
-  "pool": "mixed",
-  "clues": [
-   {
-    "word": "ROUGH-SKIN",
-    "n": 3,
-    "cat": 5,
-    "m": [
-     "Sharpedo",
-     "Garchomp",
-     "Druddigon"
-    ]
-   },
-   {
-    "word": "SUPER-LUCK",
-    "n": 2,
-    "cat": 5,
-    "m": [
-     "Absol",
-     "Murkrow"
-    ]
-   },
-   {
-    "word": "CYNTHIA",
-    "n": 3,
-    "cat": 3,
-    "m": [
-     "Gastrodon",
-     "Garchomp",
-     "Roserade"
-    ]
-   },
-   {
-    "word": "DRASNA",
-    "n": 3,
-    "cat": 4,
-    "m": [
-     "Altaria",
-     "Noivern",
-     "Druddigon"
-    ]
-   }
-  ]
- },
- {
   "date": "2026-11-22",
   "pool": "gen1",
   "clues": [
@@ -4944,6 +4854,114 @@
      "Munkidori",
      "Okidogi",
      "Fezandipiti"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2027-01-10",
+  "pool": "gen1",
+  "clues": [
+   {
+    "word": "REGROW",
+    "n": 2,
+    "cat": 4,
+    "m": [
+     "Staryu",
+     "Slowpoke"
+    ]
+   },
+   {
+    "word": "DEFENSE",
+    "n": 3,
+    "cat": 5,
+    "m": [
+     "Sandslash",
+     "Shellder",
+     "Graveler"
+    ]
+   },
+   {
+    "word": "OBLIVIOUS",
+    "n": 3,
+    "cat": 5,
+    "m": [
+     "Jynx",
+     "Lickitung",
+     "Slowpoke"
+    ]
+   },
+   {
+    "word": "MOUNTAIN",
+    "n": 2,
+    "cat": 3,
+    "m": [
+     "Magmar",
+     "Graveler"
+    ]
+   },
+   {
+    "word": "PARENT",
+    "n": 3,
+    "cat": 5,
+    "m": [
+     "Jynx",
+     "Electabuzz",
+     "Magmar"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2027-01-10",
+  "pool": "mixed",
+  "clues": [
+   {
+    "word": "KNIGHT",
+    "n": 2,
+    "cat": 3,
+    "m": [
+     "Sirfetch'd",
+     "Escavalier"
+    ]
+   },
+   {
+    "word": "TELEPATHY",
+    "n": 2,
+    "cat": 5,
+    "m": [
+     "Beheeyem",
+     "Oranguru"
+    ]
+   },
+   {
+    "word": "SPACE",
+    "n": 3,
+    "cat": 4,
+    "m": [
+     "Beheeyem",
+     "Deoxys",
+     "Solrock"
+    ]
+   },
+   {
+    "word": "PUPPY",
+    "n": 3,
+    "cat": 4,
+    "m": [
+     "Rockruff",
+     "Yamper",
+     "Fidough"
+    ]
+   },
+   {
+    "word": "SLOW",
+    "n": 3,
+    "cat": 5,
+    "m": [
+     "Beheeyem",
+     "Yamper",
+     "Escavalier"
     ]
    }
   ]
