@@ -1,110 +1,5 @@
 [
  {
-  "date": "2026-11-22",
-  "pool": "gen1",
-  "clues": [
-   {
-    "word": "WEAK-ARMOR",
-    "n": 2,
-    "cat": 5,
-    "m": [
-     "Kabuto",
-     "Onix"
-    ]
-   },
-   {
-    "word": "CANINE",
-    "n": 2,
-    "cat": 3,
-    "m": [
-     "Growlithe",
-     "Vulpix"
-    ]
-   },
-   {
-    "word": "CNIDARIAN",
-    "n": 1,
-    "cat": 4,
-    "m": [
-     "Tentacool"
-    ]
-   },
-   {
-    "word": "SWIFT-SWIM",
-    "n": 3,
-    "cat": 5,
-    "m": [
-     "Poliwrath",
-     "Kabuto",
-     "Psyduck"
-    ]
-   },
-   {
-    "word": "STURDY",
-    "n": 3,
-    "cat": 5,
-    "m": [
-     "Magnemite",
-     "Geodude",
-     "Onix"
-    ]
-   }
-  ]
- },
- {
-  "date": "2026-11-22",
-  "pool": "mixed",
-  "clues": [
-   {
-    "word": "DESERT",
-    "n": 2,
-    "cat": 3,
-    "m": [
-     "Heliolisk",
-     "Maractus"
-    ]
-   },
-   {
-    "word": "SUN-STONE",
-    "n": 2,
-    "cat": 5,
-    "m": [
-     "Heliolisk",
-     "Bellossom"
-    ]
-   },
-   {
-    "word": "GASTROPOD",
-    "n": 2,
-    "cat": 4,
-    "m": [
-     "Shellos",
-     "Sliggoo"
-    ]
-   },
-   {
-    "word": "DANCER",
-    "n": 3,
-    "cat": 4,
-    "m": [
-     "Oricorio",
-     "Maractus",
-     "Bellossom"
-    ]
-   },
-   {
-    "word": "POISON-TOUCH",
-    "n": 3,
-    "cat": 5,
-    "m": [
-     "Grafaiai",
-     "Sneasler",
-     "Toxicroak"
-    ]
-   }
-  ]
- },
- {
   "date": "2026-11-23",
   "pool": "gen1",
   "clues": [
@@ -4962,6 +4857,94 @@
      "Beheeyem",
      "Yamper",
      "Escavalier"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2027-01-11",
+  "pool": "gen1",
+  "clues": [
+   {
+    "word": "FISH",
+    "n": 2,
+    "cat": 3,
+    "m": [
+     "Goldeen",
+     "Magikarp"
+    ]
+   },
+   {
+    "word": "BUG",
+    "n": 3,
+    "cat": 1,
+    "m": [
+     "Beedrill",
+     "Paras",
+     "Venomoth"
+    ]
+   },
+   {
+    "word": "FIGHTING",
+    "n": 1,
+    "cat": 1,
+    "m": [
+     "Primeape"
+    ]
+   },
+   {
+    "word": "ELECTRIC",
+    "n": 3,
+    "cat": 1,
+    "m": [
+     "Voltorb",
+     "Raichu",
+     "Jolteon"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2027-01-11",
+  "pool": "mixed",
+  "clues": [
+   {
+    "word": "FLYING",
+    "n": 3,
+    "cat": 1,
+    "m": [
+     "Altaria",
+     "Rookidee",
+     "Hoothoot"
+    ]
+   },
+   {
+    "word": "DRAGON",
+    "n": 3,
+    "cat": 1,
+    "m": [
+     "Altaria",
+     "Axew",
+     "Gible"
+    ]
+   },
+   {
+    "word": "MOON",
+    "n": 2,
+    "cat": 3,
+    "m": [
+     "Lunatone",
+     "Umbreon"
+    ]
+   },
+   {
+    "word": "DARK",
+    "n": 3,
+    "cat": 1,
+    "m": [
+     "Sneasel",
+     "Purrloin",
+     "Umbreon"
     ]
    }
   ]

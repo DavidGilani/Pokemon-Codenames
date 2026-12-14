@@ -2271,3 +2271,35 @@ board("2027-01-10","mixed","Evil",[
          "Yamper":("CORGI",3,"Yamper is a corgi-like pup that generates electricity from its tail as it runs."),
          "Fidough":("YEAST",3,"The yeast in Fidough's breath makes things ferment around it -- it's a puppy made of dough."),
          "Oranguru":("SAGE",3,"Oranguru is the Sage Pokémon -- a wise orangutan that gives orders to other Pokémon with its fan.")})
+
+# ===== 2027-01-11 Mon : EASY (nightly 2026-12-14) =====
+board("2027-01-11","gen1","Easy",[
+  ("ELECTRIC",1,"type:electric",["Raichu","Voltorb","Jolteon"],"Raichu, Voltorb and Jolteon are the board's Electric-types -- Pikachu's evolution with its lightning-bolt tail, the living Poké Ball that explodes at a touch, and Eevee's spiky Thunder Stone evolution."),
+  ("BUG",1,"type:bug",["Beedrill","Venomoth","Paras"],"Beedrill, Venomoth and Paras are the board's Bug-types -- a wasp with stingers on its arms, a moth that scatters poisonous scales, and a little bug carrying mushrooms on its back."),
+  ("FIGHTING",1,"type:fighting",["Primeape"],"Primeape is the board's only Fighting-type -- the Pig Monkey Pokémon, so short-tempered that it chases anyone who makes eye contact with it."),
+  ("FISH",3,"arch:fish",["Magikarp","Goldeen"],"Both are fish: Magikarp is based on a carp (famous for doing nothing but Splash), and Goldeen is based on a goldfish -- it's even nicknamed the 'water queen' for its elegant fins."),
+], exclude=["Seaking","Horsea","Seadra","Gyarados","Tentacool","Tentacruel","Golduck","Psyduck","Dewgong","Seel","Lapras"],
+  hints={"Raichu":("TAIL",2,"Raichu's long thin tail ends in a lightning-bolt tip that grounds its electricity."),
+         "Voltorb":("BALL",2,"Voltorb looks exactly like a red-and-white Poké Ball -- it was first seen at a Poké Ball factory."),
+         "Jolteon":("SPIKY",2,"Jolteon's fur bristles into sharp spikes when it's charged with electricity."),
+         "Beedrill":("STINGERS",2,"Beedrill has three huge poison stingers -- one on each forearm and one on its rear."),
+         "Venomoth":("WINGS",2,"Venomoth's wings are covered in dust-like scales that scatter poison when it flaps them."),
+         "Paras":("MUSHROOMS",2,"Paras has two red mushrooms called tochukaso growing on its back."),
+         "Primeape":("ANGRY",3,"Primeape is always furious -- it won't stop chasing an enemy until it catches it."),
+         "Magikarp":("WHISKERS",2,"Magikarp has long whiskers and a big gaping mouth -- it's famously weak and just splashes about."),
+         "Goldeen":("HORN",2,"Goldeen has a single sharp horn on its forehead that it uses to fight.")})
+board("2027-01-11","mixed","Easy",[
+  ("DRAGON",1,"type:dragon",["Gible","Axew","Altaria"],"Gible, Axew and Altaria are the board's Dragon-types -- a land-shark (Dragon/Ground) that lurks in warm caves, a little dragon with tusks like axe blades, and a cloud-winged songbird (Dragon/Flying)."),
+  ("FLYING",1,"type:flying",["Altaria","Hoothoot","Rookidee"],"Altaria, Hoothoot and Rookidee are the board's Flying-types -- the cotton-winged dragon bird, the owl that stands on one foot to keep time, and Galar's tiny, brave crow."),
+  ("DARK",1,"type:dark",["Umbreon","Sneasel","Purrloin"],"Umbreon, Sneasel and Purrloin are the board's Dark-types -- Eevee's moonlit evolution, a sly clawed Dark/Ice weasel, and the cat that steals things just for fun."),
+  ("MOON",3,"lore:moon",["Umbreon","Lunatone"],"Both are tied to the moon: Umbreon's Pokédex says 'when exposed to the moon's aura, the rings on its body glow faintly' (it evolves at night), and Lunatone is a crescent-moon-shaped rock that grows most active on the night of a full moon."),
+], exclude=["Clefairy","Clefable","Cleffa","Munna","Musharna","Lunala","Cosmog","Cosmoem","Cresselia","Solrock","Minior","Noctowl","Espeon","Darkrai","Jirachi","Deoxys","Staryu","Starmie"],
+  hints={"Gible":("JAWS",2,"Gible's mouth is enormous for its size -- it lunges out of cave holes to chomp on passing prey."),
+         "Axew":("TUSKS",2,"Axew has a pair of sharp tusks on its face; it bites into berries to keep them sharp."),
+         "Altaria":("CLOUDS",2,"Altaria's fluffy wings look like cotton clouds, and it hums beautifully as it flies."),
+         "Hoothoot":("OWL",3,"Hoothoot is an owl -- it stands on one foot and hoots at exactly the same time every day."),
+         "Rookidee":("CROW",3,"Rookidee is a tiny crow (it evolves into the huge raven Corviknight) and bravely picks fights with bigger foes."),
+         "Umbreon":("RINGS",2,"Umbreon is black with bright yellow rings that glow in the dark."),
+         "Sneasel":("CLAWS",2,"Sneasel has long hooked claws on its hands -- it uses them to climb trees and raid nests."),
+         "Purrloin":("THIEF",3,"Purrloin steals things from people just for fun, then acts cute so it gets forgiven."),
+         "Lunatone":("CRESCENT",2,"Lunatone is a floating rock shaped like a crescent moon with a single red eye.")})
