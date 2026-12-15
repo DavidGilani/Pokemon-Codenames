@@ -535,11 +535,12 @@
       </div>
 
       <nav class="qa-nav" aria-label="QA sections">
-        <button class="qa-nav-btn" data-target="qa-sec-boards">🧪 Test upcoming boards <span class="qa-nav-badge hidden" id="qa-badge-boards"></span></button>
-        <button class="qa-nav-btn" data-target="qa-comments">💬 Check comments <span class="qa-nav-badge hidden" id="qa-badge-comments"></span></button>
-        <button class="qa-nav-btn" data-target="qa-stats">📊 Usage stats</button>
+        <button class="qa-nav-btn" data-panel="boards">🧪 Test upcoming boards <span class="qa-nav-badge hidden" id="qa-badge-boards"></span></button>
+        <button class="qa-nav-btn" data-panel="comments">💬 Check comments <span class="qa-nav-badge hidden" id="qa-badge-comments"></span></button>
+        <button class="qa-nav-btn" data-panel="stats">📊 Usage stats</button>
       </nav>
 
+      <div class="qa-panel" id="qa-panel-boards">
       <div class="qa-sec-title" id="qa-sec-boards">Upcoming boards</div>
       <div class="qa-sub qa-sec-sub">Tap a blue box to start testing.</div>
       <div class="qa-legend">
@@ -547,12 +548,18 @@
         <span><i class="qa-key qa-green"></i> Tested – OK</span>
         <span><i class="qa-key qa-red"></i> Needs changes</span>
         <span><i class="qa-key qa-black"></i> Not created</span>
+        <span>🎉 Special occasion</span>
       </div>
       <div class="qa-grid" id="qa-grid"></div>
+      </div>
 
-      <div class="qa-comments" id="qa-comments"></div>
+      <div class="qa-panel hidden" id="qa-panel-comments">
+        <div class="qa-comments" id="qa-comments"></div>
+      </div>
 
-      <div class="qa-stats" id="qa-stats"></div>
+      <div class="qa-panel hidden" id="qa-panel-stats">
+        <div class="qa-stats" id="qa-stats"></div>
+      </div>
     </div>
   </section>
 

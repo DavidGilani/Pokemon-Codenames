@@ -1249,3 +1249,6 @@ a { color: var(--accent); }
 
 .dshare-nudge { margin: 12px 0 2px; padding: 10px 12px; border-radius: 10px; font-size: 14px; line-height: 1.4;
   background: rgba(127, 211, 255, .08); border: 1px solid rgba(127, 211, 255, .3); }
+
+.qa-nav-btn.active { border-color: #ffd34d; background: rgba(255, 211, 77, .12); }
+.qa-occasion { margin-left: 4px; }

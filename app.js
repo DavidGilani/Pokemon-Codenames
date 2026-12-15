@@ -1953,11 +1953,8 @@ function initDaily() {
   $("#coach-skip").addEventListener("click", () => { if (tutorial.active) logDailyEvent("tutorial_skip"); endCoach(); });
   const qaBack = $("#daily-qa-back");
   if (qaBack) qaBack.addEventListener("click", () => showQaOverview());
-  // QA dashboard nav: jump to each section.
-  $all(".qa-nav-btn").forEach((b) => b.addEventListener("click", () => {
-    const t = document.getElementById(b.dataset.target);
-    if (t) t.scrollIntoView({ behavior: "smooth", block: "start" });
-  }));
+  // QA dashboard tabs: one section at a time (remembered on this device).
+  $all(".qa-nav-btn").forEach((b) => b.addEventListener("click", () => _qaShowPanel(b.dataset.panel)));
   const qaHome = $("#qa-home-btn2");
   if (qaHome) qaHome.addEventListener("click", () => {
     daily.qa = false; daily.qaQueue = []; daily.qaIndex = 0;
@@ -2320,10 +2317,26 @@ async function showQaOverview() {
     rows = data || [];
   } catch (err) { console.error(err); toast("Couldn't load the QA overview."); }
   daily.qaOverview = rows;
+  try {
+    const { data } = await sb.rpc("list_daily_themes", { p_from: _todayStr(), p_to: _todayStr(QA_WINDOW_DAYS) });
+    _qaThemes = {}; (data || []).forEach((t) => (_qaThemes[t.theme_date] = t));
+  } catch (_) { _qaThemes = {}; }
   showScreen("qa");
+  let tab = "boards"; try { tab = localStorage.getItem("pc_qa_tab") || "boards"; } catch (_) {}
+  _qaShowPanel(tab);
   renderQaOverview();
   loadQaComments();
   loadQaStats();
+}
+
+let _qaThemes = {}; // date -> {name, emoji} for special-occasion boards
+
+function _qaShowPanel(name) {
+  if (!["boards", "comments", "stats"].includes(name)) name = "boards";
+  $all(".qa-panel").forEach((p) => p.classList.toggle("hidden", p.id !== `qa-panel-${name}`));
+  $all(".qa-nav-btn").forEach((b) => b.classList.toggle("active", b.dataset.panel === name));
+  try { localStorage.setItem("pc_qa_tab", name); } catch (_) {}
+  window.scrollTo(0, 0);
 }
 
 // Small count badge on a QA nav button (hidden when zero).
@@ -2561,7 +2574,9 @@ function _qaTutorialFunnel(evU) {
 
 function _qaDateLabel(d) {
   const dt = new Date(`${d}T00:00:00`);
-  return dt.toLocaleDateString(undefined, { weekday: "short", month: "short", day: "numeric" });
+  const label = dt.toLocaleDateString(undefined, { weekday: "short", month: "short", day: "numeric" });
+  const th = _qaThemes[d];
+  return th ? `${label} <span class="qa-occasion" title="${escapeHtml(th.name)}">${escapeHtml(th.emoji || "🎉")}</span>` : label;
 }
 
 function renderQaOverview() {
