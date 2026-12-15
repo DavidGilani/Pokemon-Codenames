@@ -2303,3 +2303,41 @@ board("2027-01-11","mixed","Easy",[
          "Sneasel":("CLAWS",2,"Sneasel has long hooked claws on its hands -- it uses them to climb trees and raid nests."),
          "Purrloin":("THIEF",3,"Purrloin steals things from people just for fun, then acts cute so it gets forgiven."),
          "Lunatone":("CRESCENT",2,"Lunatone is a floating rock shaped like a crescent moon with a single red eye.")})
+
+# ===== 2027-01-12 Tue : MEDIUM (nightly 2026-12-15) =====
+board("2027-01-12","gen1","Medium",[
+  ("NURSE",3,"job:nurse",["Chansey"],"Chansey is the classic nurse Pokémon -- it works alongside Nurse Joy in Pokémon Centers in the anime, and its Pokédex says it shares its nutritious eggs with injured people and Pokémon."),
+  ("FIRE",1,"type:fire",["Charmeleon","Rapidash"],"Charmeleon and Rapidash are the board's Fire-types -- Charmander's hot-headed evolution with a flaming tail, and the galloping horse with a mane of fire."),
+  ("MUSCLES",2,"sprite:muscles",["Machoke","Poliwrath"],"Both sprites are visibly ripped: Machoke's bulging muscles never tire (it wears a belt to keep its power in check), and Poliwrath has huge, muscular arms -- its Pokédex calls it a tireless swimmer with an extremely strong body."),
+  ("GRASS",1,"type:grass",["Venusaur","Weepinbell"],"Venusaur and Weepinbell are the board's Grass-types -- the giant flower-backed starter and the bell-shaped flycatcher plant (both are also Poison)."),
+  ("BEAK",2,"sprite:beak",["Farfetch'd","Doduo"],"Both have a big, obvious beak: Farfetch'd is a wild duck with a broad bill (and its trusty leek), and Doduo has two heads, each with its own long pointed beak."),
+], exclude=["Pidgey","Pidgeotto","Pidgeot","Spearow","Fearow","Dodrio","Psyduck","Golduck","Articuno","Zapdos","Moltres","Omanyte","Omastar","Aerodactyl",
+            "Machop","Machamp","Hitmonlee","Hitmonchan","Mankey","Primeape","Poliwag","Poliwhirl","Electabuzz","Magmar","Kangaskhan",
+            "Clefairy","Clefable","Jigglypuff","Wigglytuff","Grimer","Muk","Koffing","Weezing","Magneton"],
+  hints={"Chansey":("EGG",2,"Chansey carries a round egg in the pouch on its belly -- it's the Egg Pokémon."),
+         "Charmeleon":("CLAWS",2,"Charmeleon has sharp claws that it slashes foes with -- its Pokédex says it's merciless in battle."),
+         "Rapidash":("GALLOP",3,"Rapidash can gallop at up to 240 km/h, its fiery mane streaming behind it."),
+         "Machoke":("STRENGTH",3,"Machoke's strength is so great that it wears a power-save belt to hold it in check -- it can lift a dump truck."),
+         "Poliwrath":("SWIRL",2,"Poliwrath has a spiral pattern on its belly, just like Poliwag."),
+         "Venusaur":("BLOOM",2,"Venusaur carries a huge flower on its back that blooms when it soaks up sunlight."),
+         "Weepinbell":("HOOK",2,"Weepinbell has a hooked vine on its head that it uses to snag prey."),
+         "Farfetch'd":("LEEK",2,"Farfetch'd always carries a leek stalk, which it wields like a sword."),
+         "Doduo":("TWINS",3,"Doduo is two birds in one -- its two heads share a body, and they are said to think and feel slightly differently.")})
+board("2027-01-12","mixed","Medium",[
+  ("DANCER",3,"job:dancer",["Oricorio","Bellossom"],"Both dance: Oricorio is literally the Dancing Pokémon (its style changes with the nectar it drinks), and the Pokédex says Bellossom gather and dance together in a ritual said to summon the sun."),
+  ("PSYCHIC",1,"type:psychic",["Espurr","Hatenna","Bronzor"],"Espurr, Hatenna and Bronzor are the board's Psychic-types -- the blank-staring kitten that hides its psychic power, the tiny witch-hat that senses emotions, and the bronze mirror (Steel/Psychic)."),
+  ("STEEL",1,"type:steel",["Bronzor","Cufant","Ferroseed"],"Bronzor, Cufant and Ferroseed are the board's Steel-types -- a living bronze mirror, a copper-hided baby elephant, and a spiky iron seed (Grass/Steel)."),
+  ("TRUNK",2,"sprite:trunk",["Cufant","Phanpy"],"Both are little elephants with an obvious trunk: Cufant uses its trunk to dig up copper, and Phanpy sprays water with its long nose to play with friends."),
+  ("PEARL",2,"object:pearl",["Clamperl"],"Clamperl is a clam with a big round pearl inside its shell -- its Pokédex says it makes just one pearl in its whole life, and the pearl is said to boost psychic power."),
+], exclude=["Donphan","Copperajah","Sudowoodo","Bonsly","Trevenant","Phantump","Tropius","Torterra","Grotle","Snorlax",
+            "Hitmontop","Lilligant","Petilil","Ludicolo","Lombre","Spinda","Flamigo","Medicham","Meditite","Quaxwell","Quaquaval","Meloetta","Primarina","Kricketune",
+            "Spoink","Grumpig","Shellder","Cloyster","Huntail","Gorebyss","Persian","Carbink","Diancie","Oddish","Gloom","Vileplume"],
+  hints={"Oricorio":("NECTAR",3,"Oricorio changes style and type depending on which flower's nectar it drinks."),
+         "Bellossom":("SUNSHINE",3,"Bellossom's leaves spin when it soaks up plenty of sunlight, and it's said to dance to call the sun."),
+         "Espurr":("STARE",2,"Espurr has a blank, wide-eyed stare -- its ear flaps hide psychic power so strong it has to keep it sealed."),
+         "Hatenna":("EMOTIONS",3,"Hatenna senses the feelings of others with the feeler on its head, and avoids anyone with strong emotions."),
+         "Bronzor":("RELIC",3,"Bronzor is based on an ancient bronze mirror found buried in old tombs -- the pattern on its back was once believed to hold mysterious power."),
+         "Cufant":("HAULER",3,"Cufant can haul loads of up to five tonnes, and digs up metal with its trunk to strengthen its body."),
+         "Ferroseed":("THORNS",2,"Ferroseed is covered in sharp iron spikes and fires them at anything that comes near."),
+         "Phanpy":("EARS",2,"Phanpy has big, flapping ears, and it's tiny enough to carry on your back."),
+         "Clamperl":("BIVALVE",3,"Clamperl is a bivalve -- a two-part shell that snaps shut around its precious pearl.")})

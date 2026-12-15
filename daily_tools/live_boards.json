@@ -1,105 +1,5 @@
 [
  {
-  "date": "2026-11-23",
-  "pool": "gen1",
-  "clues": [
-   {
-    "word": "FOSSIL",
-    "n": 1,
-    "cat": 3,
-    "m": [
-     "Aerodactyl"
-    ]
-   },
-   {
-    "word": "NORMAL",
-    "n": 2,
-    "cat": 1,
-    "m": [
-     "Tauros",
-     "Ditto"
-    ]
-   },
-   {
-    "word": "ICE",
-    "n": 3,
-    "cat": 1,
-    "m": [
-     "Jynx",
-     "Lapras",
-     "Articuno"
-    ]
-   },
-   {
-    "word": "BEETLE",
-    "n": 1,
-    "cat": 3,
-    "m": [
-     "Pinsir"
-    ]
-   },
-   {
-    "word": "GHOST",
-    "n": 2,
-    "cat": 1,
-    "m": [
-     "Gastly",
-     "Haunter"
-    ]
-   }
-  ]
- },
- {
-  "date": "2026-11-23",
-  "pool": "mixed",
-  "clues": [
-   {
-    "word": "WOODPECKER",
-    "n": 1,
-    "cat": 3,
-    "m": [
-     "Pikipek"
-    ]
-   },
-   {
-    "word": "DOLPHIN",
-    "n": 1,
-    "cat": 3,
-    "m": [
-     "Finizen"
-    ]
-   },
-   {
-    "word": "BUG",
-    "n": 2,
-    "cat": 1,
-    "m": [
-     "Grubbin",
-     "Wurmple"
-    ]
-   },
-   {
-    "word": "STEEL",
-    "n": 3,
-    "cat": 1,
-    "m": [
-     "Klink",
-     "Beldum",
-     "Skarmory"
-    ]
-   },
-   {
-    "word": "GROUND",
-    "n": 2,
-    "cat": 1,
-    "m": [
-     "Phanpy",
-     "Hippopotas"
-    ]
-   }
-  ]
- },
- {
   "date": "2026-11-24",
   "pool": "gen1",
   "clues": [
@@ -4945,6 +4845,108 @@
      "Sneasel",
      "Purrloin",
      "Umbreon"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2027-01-12",
+  "pool": "gen1",
+  "clues": [
+   {
+    "word": "FIRE",
+    "n": 2,
+    "cat": 1,
+    "m": [
+     "Rapidash",
+     "Charmeleon"
+    ]
+   },
+   {
+    "word": "GRASS",
+    "n": 2,
+    "cat": 1,
+    "m": [
+     "Venusaur",
+     "Weepinbell"
+    ]
+   },
+   {
+    "word": "MUSCLES",
+    "n": 2,
+    "cat": 2,
+    "m": [
+     "Machoke",
+     "Poliwrath"
+    ]
+   },
+   {
+    "word": "BEAK",
+    "n": 2,
+    "cat": 2,
+    "m": [
+     "Doduo",
+     "Farfetch'd"
+    ]
+   },
+   {
+    "word": "NURSE",
+    "n": 1,
+    "cat": 3,
+    "m": [
+     "Chansey"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2027-01-12",
+  "pool": "mixed",
+  "clues": [
+   {
+    "word": "TRUNK",
+    "n": 2,
+    "cat": 2,
+    "m": [
+     "Cufant",
+     "Phanpy"
+    ]
+   },
+   {
+    "word": "STEEL",
+    "n": 3,
+    "cat": 1,
+    "m": [
+     "Bronzor",
+     "Ferroseed",
+     "Cufant"
+    ]
+   },
+   {
+    "word": "DANCER",
+    "n": 2,
+    "cat": 3,
+    "m": [
+     "Oricorio",
+     "Bellossom"
+    ]
+   },
+   {
+    "word": "PEARL",
+    "n": 1,
+    "cat": 2,
+    "m": [
+     "Clamperl"
+    ]
+   },
+   {
+    "word": "PSYCHIC",
+    "n": 3,
+    "cat": 1,
+    "m": [
+     "Bronzor",
+     "Espurr",
+     "Hatenna"
     ]
    }
   ]
