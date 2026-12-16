@@ -3719,7 +3719,7 @@
     "n": 2,
     "cat": 3,
     "m": [
-     "Minccino",
+     "Cinccino",
      "Swablu"
     ]
    },
@@ -4841,6 +4841,108 @@
      "Bronzor",
      "Espurr",
      "Hatenna"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2027-01-13",
+  "pool": "gen1",
+  "clues": [
+   {
+    "word": "SPEED",
+    "n": 2,
+    "cat": 5,
+    "m": [
+     "Scyther",
+     "Tauros"
+    ]
+   },
+   {
+    "word": "COCONUT",
+    "n": 1,
+    "cat": 3,
+    "m": [
+     "Exeggutor"
+    ]
+   },
+   {
+    "word": "POISON",
+    "n": 2,
+    "cat": 1,
+    "m": [
+     "Gastly",
+     "Tentacool"
+    ]
+   },
+   {
+    "word": "SPIRAL",
+    "n": 2,
+    "cat": 2,
+    "m": [
+     "Omanyte",
+     "Poliwhirl"
+    ]
+   },
+   {
+    "word": "MISTY",
+    "n": 3,
+    "cat": 3,
+    "m": [
+     "Psyduck",
+     "Horsea",
+     "Poliwhirl"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2027-01-13",
+  "pool": "mixed",
+  "clues": [
+   {
+    "word": "WITCH",
+    "n": 2,
+    "cat": 3,
+    "m": [
+     "Hatterene",
+     "Mismagius"
+    ]
+   },
+   {
+    "word": "TUSKS",
+    "n": 2,
+    "cat": 2,
+    "m": [
+     "Donphan",
+     "Walrein"
+    ]
+   },
+   {
+    "word": "MUSTELID",
+    "n": 2,
+    "cat": 4,
+    "m": [
+     "Furret",
+     "Buizel"
+    ]
+   },
+   {
+    "word": "SUSHI",
+    "n": 1,
+    "cat": 3,
+    "m": [
+     "Tatsugiri"
+    ]
+   },
+   {
+    "word": "ICE",
+    "n": 3,
+    "cat": 1,
+    "m": [
+     "Walrein",
+     "Snorunt",
+     "Eiscue"
     ]
    }
   ]

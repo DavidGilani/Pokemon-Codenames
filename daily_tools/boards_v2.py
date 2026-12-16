@@ -1787,16 +1787,16 @@ board("2027-01-01","gen1","Hard",[
 board("2027-01-01","mixed","Hard",[
   ("BABY",3,"role:baby",["Elekid","Bonsly","Mantyke","Munchlax"],"Happy New Year -- a fresh start! Elekid, Bonsly, Mantyke and Munchlax are all baby Pokémon, hatched from Eggs before evolving into Electabuzz, Sudowoodo, Mantine and Snorlax."),
   ("GLUTTONY",5,"ability:Gluttony",["Munchlax","Swalot"],"After the festive feasting: Munchlax and Swalot share the Ability Gluttony, which makes them eat their held Berry early, as soon as their HP drops to half."),
-  ("TIDY",3,"lore:tidy",["Minccino","Swablu"],"New Year's resolution: keep the house tidy! Minccino love a clean home and sweep away dust with their tails, and the Pokédex says Swablu loves to make things clean -- it polishes anything dirty with its cotton-like wings."),
+  ("TIDY",3,"lore:tidy",["Cinccino","Swablu"],"New Year's resolution: keep the house tidy! The Pokédex says Cinccino won't tolerate even a speck of dust (it coats its nest in oil to keep dust out), and Swablu loves to make things clean -- it polishes anything dirty with its cotton-like wings."),
   ("MUSCLES",2,"sprite:muscles",["Buzzwole","Conkeldurr"],"Look at the sprites: Buzzwole and Conkeldurr are both bulging with muscles -- the New Year's gym resolution, achieved."),
 ], exclude=sorted(set([n for n,r in FACTS.items() if r["baby"] or "baby" in r["role"]]+abil("Gluttony")+["Piplup","Prinplup","Empoleon","Lopunny","Mamoswine","Swinub","Piloswine","Togekiss","Togepi","Quilava","Cyndaquil","Ambipom","Aipom",
-    "Machop","Machoke","Machamp","Hariyama","Makuhita","Timburr","Gurdurr","Bewear","Throh","Sawk","Hawlucha","Hitmonchan","Primeape","Pheromosa","Electabuzz","Sudowoodo","Mantine","Snorlax","Morpeko","Crabominable","Crabrawler","Garbodor","Trubbish","Cinccino","Altaria"])-{"Elekid","Bonsly","Mantyke","Munchlax","Swalot"}),
+    "Machop","Machoke","Machamp","Hariyama","Makuhita","Timburr","Gurdurr","Bewear","Throh","Sawk","Hawlucha","Hitmonchan","Primeape","Pheromosa","Electabuzz","Sudowoodo","Mantine","Snorlax","Morpeko","Crabominable","Crabrawler","Garbodor","Trubbish","Minccino","Altaria"])-{"Elekid","Bonsly","Mantyke","Munchlax","Swalot","Cinccino","Swablu"}),
   hints={"Elekid":("PLUG",2,"Elekid has two plug-like horns on its head."),
          "Bonsly":("WEEPS",3,"Bonsly weeps to keep its body moist in dry places."),
          "Mantyke":("KITE",3,"Mantyke glides through the sea like a kite."),
          "Munchlax":("APPETITE",3,"Munchlax has a huge appetite and hides food in its fur."),
          "Swalot":("GULPS",3,"Swalot gulps things down whole with its huge mouth."),
-         "Minccino":("CHINCHILLA",3,"Minccino is a chinchilla-like Pokémon with a big, soft tail."),
+         "Cinccino":("OIL",3,"Cinccino's body is coated in a special oil that helps it deflect attacks."),
          "Swablu":("COTTON",2,"Swablu's wings are as light and fluffy as cotton clouds."),
          "Buzzwole":("MOSQUITO",3,"Buzzwole is like a giant, muscle-bound mosquito."),
          "Conkeldurr":("PILLARS",2,"Conkeldurr swings two concrete pillars like walking sticks.")})
@@ -2340,3 +2340,44 @@ board("2027-01-12","mixed","Medium",[
          "Ferroseed":("THORNS",2,"Ferroseed is covered in sharp iron spikes and fires them at anything that comes near."),
          "Phanpy":("EARS",2,"Phanpy has big, flapping ears, and it's tiny enough to carry on your back."),
          "Clamperl":("BIVALVE",3,"Clamperl is a bivalve -- a two-part shell that snaps shut around its precious pearl.")})
+
+# ===== 2027-01-13 Wed : CHALLENGING (nightly 2026-12-16) =====
+board("2027-01-13","gen1","Challenging",[
+  ("POISON",1,"type:poison",["Gastly","Tentacool"],"Gastly and Tentacool are the board's Poison-types -- a ball of toxic gas and a drifting jellyfish with stinging tentacles."),
+  ("SPIRAL",2,"sprite:spiral",["Omanyte","Poliwhirl"],"Look at the sprites: Omanyte lives inside a coiled spiral shell (it's an ancient ammonite), and Poliwhirl has a hypnotic spiral swirling across its belly."),
+  ("MISTY",3,"trainer:misty",["Psyduck","Horsea","Poliwhirl"],"All three belonged to Misty in the anime: her accident-prone Psyduck kept popping out of its Poké Ball, she raised a little Horsea, and her Poliwag evolved into Poliwhirl."),
+  ("SPEED",5,"stat:speed",["Tauros","Scyther"],"A stat clue: Tauros (base Speed 110) and Scyther (105) are the two fastest Pokémon on this board -- a charging bull and a mantis whose blades are a blur."),
+  ("COCONUT",3,"food:coconut",["Exeggutor"],"Exeggutor is a walking palm tree, and the three heads hanging from its top look just like coconuts."),
+], exclude=sorted(set([n for n,r in FACTS.items() if r["gen"]==1 and r["base"]["speed"]>=90]+
+    ["Poliwag","Poliwrath","Omastar","Kabuto","Kabutops","Staryu","Starmie","Goldeen","Seaking","Gyarados","Seadra","Exeggcute","Haunter","Gengar","Tentacruel",
+     "Magikarp","Psyduck","Golduck","Pinsir","Hypno","Drowzee","Rapidash","Ponyta","Kangaskhan"])-{"Tauros","Scyther","Psyduck"}),
+  hints={"Gastly":("HAZE",2,"Gastly is a black ball wrapped in a thin purple haze of poisonous gas."),
+         "Tentacool":("JELLYFISH",3,"Tentacool is a jellyfish whose body is almost entirely water."),
+         "Omanyte":("AMMONITE",3,"Omanyte is an ancient ammonite, brought back to life from a Helix Fossil."),
+         "Poliwhirl":("GLOVES",2,"Poliwhirl's hands look like a pair of big white gloves."),
+         "Psyduck":("HEADACHE",3,"Psyduck suffers from constant headaches -- when they get bad, it unleashes strange psychic powers."),
+         "Horsea":("INK",3,"If Horsea senses danger, it sprays a cloud of dense black ink from its mouth and escapes."),
+         "Tauros":("BULL",3,"Tauros is a wild bull that whips itself with its three tails to fire itself up."),
+         "Scyther":("BLADES",2,"Scyther's arms end in razor-sharp blades that it swings faster than the eye can follow."),
+         "Exeggutor":("PALM",2,"Exeggutor looks just like a walking palm tree.")})
+board("2027-01-13","mixed","Challenging",[
+  ("ICE",1,"type:ice",["Walrein","Eiscue","Snorunt"],"Walrein, Eiscue and Snorunt are the board's Ice-types -- a tusked polar walrus, a penguin with an ice-cube head, and a little snow child in a straw-like hood."),
+  ("TUSKS",2,"sprite:tusks",["Walrein","Donphan"],"Look at the sprites: Walrein has two enormous white tusks (strong enough to shatter icebergs), and Donphan sports a pair of tusks either side of its trunk."),
+  ("WITCH",3,"job:witch",["Mismagius","Hatterene"],"Two witches: Mismagius has a pointed witch's hat and its cries sound like magic incantations, and Hatterene's tall, pointed head of hair-like tendrils is modelled on a witch's hat."),
+  ("SUSHI",3,"food:sushi",["Tatsugiri"],"Tatsugiri looks just like a piece of nigiri sushi -- a little fish lying on a pad of rice -- and it uses that tasty look to lure in prey."),
+  ("MUSTELID",4,"arch:mustelid",["Buizel","Furret"],"A technical animal group: mustelids are the weasel family (weasels, ferrets, otters, badgers). Buizel is the Sea Weasel Pokémon, and Furret is based on a ferret."),
+], exclude=sorted(set([n for n,r in FACTS.items() if any(a in r["arch"] for a in ("mustelid","fish","octopus","squid","shellfish","crab","eel","weasel","otter","mongoose","ferret","pachyderm","elephant","walrus"))
+                       or any("tusk" in s for s in r["sprite"]) or any("witch" in s or "hat" in s for s in r["sprite"])]+
+    ["Floatzel","Sentret","Sneasel","Weavile","Mienfoo","Mienshao","Zangoose","Linoone","Zigzagoon","Obstagoon","Oshawott","Dewott","Samurott","Watchog","Patrat",
+     "Murkrow","Honchkrow","Misdreavus","Delphox","Braixen","Fennekin","Hatenna","Hattrem","Gothita","Gothorita","Gothitelle","Grimmsnarl","Pumpkaboo","Gourgeist",
+     "Dondozo","Mamoswine","Piloswine","Swinub","Spheal","Sealeo","Phanpy","Haxorus","Fraxure","Axew","Great Tusk","Copperajah","Cufant","Wailord","Wailmer","Remoraid","Octillery","Inkay","Malamar"])
+    -{"Buizel","Furret","Walrein","Donphan","Mismagius","Hatterene","Tatsugiri","Eiscue","Snorunt"}),
+  hints={"Eiscue":("PENGUIN",3,"Eiscue is a penguin that keeps its heat-sensitive head cool inside a block of ice."),
+         "Snorunt":("CLOAK",2,"Snorunt looks like a little child wrapped in a pointed, straw-like cloak."),
+         "Walrein":("BLUBBER",3,"Walrein's thick layer of blubber shrugs off attacks and keeps out the polar cold."),
+         "Donphan":("ROLLS",3,"Donphan curls itself into a ball and rolls at its foes at high speed."),
+         "Mismagius":("SPELLS",3,"Mismagius casts spells -- its cries sound like incantations that can bring on terrible headaches."),
+         "Hatterene":("SILENT",3,"Hatterene is the Silent Pokémon -- if you're too noisy around it, it attacks with the claws on its tendrils."),
+         "Tatsugiri":("BAIT",3,"Tatsugiri pretends to be a tasty snack to lure prey -- and it teams up with the huge Dondozo to hunt."),
+         "Buizel":("FLOAT",3,"Buizel inflates the flotation sac around its neck to keep its head above water."),
+         "Furret":("STRIPES",2,"Furret's long, slender body is ringed with cream-coloured stripes.")})
