@@ -1,105 +1,5 @@
 [
  {
-  "date": "2026-11-24",
-  "pool": "gen1",
-  "clues": [
-   {
-    "word": "EGG",
-    "n": 1,
-    "cat": 2,
-    "m": [
-     "Chansey"
-    ]
-   },
-   {
-    "word": "SPRINGS",
-    "n": 1,
-    "cat": 2,
-    "m": [
-     "Hitmonlee"
-    ]
-   },
-   {
-    "word": "SABRINA",
-    "n": 2,
-    "cat": 3,
-    "m": [
-     "Venomoth",
-     "Mr. Mime"
-    ]
-   },
-   {
-    "word": "FIRE",
-    "n": 2,
-    "cat": 1,
-    "m": [
-     "Charmeleon",
-     "Ponyta"
-    ]
-   },
-   {
-    "word": "WATER",
-    "n": 3,
-    "cat": 1,
-    "m": [
-     "Shellder",
-     "Krabby",
-     "Seadra"
-    ]
-   }
-  ]
- },
- {
-  "date": "2026-11-24",
-  "pool": "mixed",
-  "clues": [
-   {
-    "word": "PEARL",
-    "n": 1,
-    "cat": 2,
-    "m": [
-     "Clamperl"
-    ]
-   },
-   {
-    "word": "FAIRY",
-    "n": 2,
-    "cat": 1,
-    "m": [
-     "Spritzee",
-     "Swirlix"
-    ]
-   },
-   {
-    "word": "FIRE",
-    "n": 2,
-    "cat": 1,
-    "m": [
-     "Darumaka",
-     "Delphox"
-    ]
-   },
-   {
-    "word": "CROC",
-    "n": 2,
-    "cat": 3,
-    "m": [
-     "Totodile",
-     "Sandile"
-    ]
-   },
-   {
-    "word": "CLOUD",
-    "n": 2,
-    "cat": 2,
-    "m": [
-     "Landorus",
-     "Thundurus"
-    ]
-   }
-  ]
- },
- {
   "date": "2026-11-25",
   "pool": "gen1",
   "clues": [
@@ -2981,12 +2881,13 @@
    },
    {
     "word": "HORN",
-    "n": 3,
+    "n": 4,
     "cat": 2,
     "m": [
      "Seel",
      "Dewgong",
-     "Nidoking"
+     "Nidoking",
+     "Lapras"
     ]
    },
    {
@@ -3003,7 +2904,7 @@
     "n": 2,
     "cat": 4,
     "m": [
-     "Squirtle",
+     "Eevee",
      "Lapras"
     ]
    },
@@ -3123,13 +3024,12 @@
   "pool": "mixed",
   "clues": [
    {
-    "word": "FRISK",
-    "n": 3,
-    "cat": 5,
+    "word": "TREE",
+    "n": 2,
+    "cat": 3,
     "m": [
-     "Banette",
      "Trevenant",
-     "Gothita"
+     "Snover"
     ]
    },
    {
@@ -3143,10 +3043,11 @@
     ]
    },
    {
-    "word": "BEAR",
-    "n": 1,
+    "word": "TOYS",
+    "n": 2,
     "cat": 3,
     "m": [
+     "Banette",
      "Teddiursa"
     ]
    },
@@ -3782,9 +3683,10 @@
    },
    {
     "word": "FIRST",
-    "n": 2,
+    "n": 3,
     "cat": 4,
     "m": [
+     "Mew",
      "Bulbasaur",
      "Rhydon"
     ]
@@ -3795,14 +3697,6 @@
     "cat": 3,
     "m": [
      "Snorlax"
-    ]
-   },
-   {
-    "word": "GENIUS",
-    "n": 1,
-    "cat": 3,
-    "m": [
-     "Alakazam"
     ]
    },
    {
@@ -3821,12 +3715,12 @@
   "pool": "mixed",
   "clues": [
    {
-    "word": "DAWN",
+    "word": "TIDY",
     "n": 2,
-    "cat": 4,
+    "cat": 3,
     "m": [
-     "Buneary",
-     "Pachirisu"
+     "Minccino",
+     "Swablu"
     ]
    },
    {
