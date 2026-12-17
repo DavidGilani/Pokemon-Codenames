@@ -2381,3 +2381,46 @@ board("2027-01-13","mixed","Challenging",[
          "Tatsugiri":("BAIT",3,"Tatsugiri pretends to be a tasty snack to lure prey -- and it teams up with the huge Dondozo to hunt."),
          "Buizel":("FLOAT",3,"Buizel inflates the flotation sac around its neck to keep its head above water."),
          "Furret":("STRIPES",2,"Furret's long, slender body is ringed with cream-coloured stripes.")})
+
+# ===== 2027-01-14 Thu : HARD (nightly 2026-12-17) =====
+board("2027-01-14","gen1","Hard",[
+  ("SUPERSONIC",4,"move:supersonic",["Zubat","Tentacruel","Magnemite","Aerodactyl"],"A famous-move clue: in Pokémon Red & Blue, Zubat (level 10), Tentacruel (from the start), Magnemite (level 29) and Aerodactyl (level 33) all learn Supersonic by levelling up -- the ultrasonic screech that leaves the target confused. They're the only Pokémon on this board that do."),
+  ("LANCE",3,"trainer:lance",["Dragonair","Aerodactyl"],"Lance, the dragon master of the Kanto Elite Four, sends out two Dragonair and an Aerodactyl (plus Gyarados and Dragonite, who aren't on the board) when you challenge him in Pokémon Red & Blue."),
+  ("KOMAINU",5,"myth:komainu",["Arcanine"],"A myth clue: Arcanine is based on the komainu (and the Okinawan shisa) -- the lion-dog statues that guard the gates of Japanese shrines. Fittingly, its official Pokédex category is the 'Legendary Pokémon'."),
+  ("ZOMBIE",3,"lore:zombie",["Parasect"],"Parasect is a zombie bug: its Pokédex says the mushroom on its back has taken over the host bug and controls it -- a nod to the real cordyceps 'zombie fungus' that hijacks insects."),
+  ("WHISKERS",2,"sprite:whiskers",["Meowth","Rattata"],"Look at the sprites: Meowth has long cat whiskers either side of its face, and Rattata has a set of twitchy rat whiskers by its nose."),
+], exclude=["Golbat","Tentacool","Magneton","Goldeen","Seaking","Shellder","Cloyster","Butterfree","Venonat","Venomoth","Voltorb","Electrode",
+            "Lapras","Seel","Dewgong","Horsea","Seadra","Doduo","Dodrio","Krabby","Kingler","Pidgeot","Pidgeotto","Fearow",
+            "Gyarados","Dragonite","Dratini","Charizard","Growlithe","Vulpix","Ninetales","Drowzee","Hypno",
+            "Paras","Gastly","Haunter","Gengar","Cubone","Marowak","Grimer","Muk","Koffing","Weezing",
+            "Raticate","Persian","Abra","Kadabra","Alakazam","Magikarp","Golduck","Psyduck","Sandshrew","Sandslash","Kabuto","Kabutops","Omanyte","Omastar"],
+  hints={"Zubat":("EYELESS",2,"Zubat has no eyes at all -- it finds its way through pitch-dark caves by bouncing ultrasonic cries off its surroundings."),
+         "Tentacruel":("JELLYFISH",3,"Tentacruel is a giant jellyfish whose 80 tentacles can stretch and shrink at will to ensnare prey."),
+         "Magnemite":("SCREWS",2,"Magnemite is a floating metal ball with a single eye, a U-shaped magnet on each side and screws sticking out of its body."),
+         "Aerodactyl":("AMBER",3,"Aerodactyl was brought back to life from Old Amber -- ancient tree sap that preserved its genetic material."),
+         "Dragonair":("ORBS",2,"Dragonair has crystal orbs on its neck and tail, said to let it control the weather."),
+         "Arcanine":("MANE",2,"Arcanine has a shaggy cream-coloured mane and tail, and black stripes across its orange coat."),
+         "Parasect":("SPORES",3,"Parasect scatters toxic spores from the huge mushroom on its back -- the mushroom, not the bug, is in charge."),
+         "Meowth":("CHARM",2,"Meowth wears a gold coin charm on its forehead and loves collecting anything shiny."),
+         "Rattata":("FANGS",2,"Rattata's front fangs never stop growing, so it gnaws on anything hard to keep them short.")})
+board("2027-01-14","mixed","Hard",[
+  ("STRONG-JAW",5,"ability:Strong Jaw",["Tyrantrum","Boltund","Drednaw"],"Tyrantrum, Boltund and Drednaw share the Ability Strong Jaw, which powers up biting moves (Crunch, Fire Fang, Jaw Lock...) by 50% -- a T. rex, a sprinting dog and a snapping turtle, all with a serious bite."),
+  ("RUINOUS",4,"genus:ruinous",["Chi-Yu","Wo-Chien"],"A Pokédex-category clue: Chi-Yu and Wo-Chien are both officially the 'Ruinous Pokémon' -- two of Paldea's four Treasures of Ruin, born from cursed jade beads (Chi-Yu) and grudge-filled wooden tablets (Wo-Chien)."),
+  ("STEVEN",3,"trainer:steven",["Skarmory","Claydol","Armaldo"],"Steven Stone, the Hoenn Champion in Pokémon Ruby & Sapphire, battles with Skarmory, Claydol and Armaldo (alongside Aggron, Cradily and Metagross, who aren't on the board)."),
+  ("FOSSIL",3,"lore:fossil",["Tyrantrum","Armaldo","Tirtouga"],"All three are revived from fossils: Tyrantrum's line from the Jaw Fossil, Armaldo's line (Anorith) from the Claw Fossil, and Tirtouga from the Cover Fossil."),
+], exclude=sorted(set(abil("Strong Jaw")+genus("Paradox Pokémon")+["Tyrunt","Carvanha","Sharpedo","Mawile","Totodile","Croconaw","Feraligatr","Sandile","Krokorok","Krookodile","Snubbull","Granbull","Trapinch","Gyarados","Chewtle","Yamper",
+      "Ting-Lu","Chien-Pao","Spiritomb","Cofagrigus","Yamask","Runerigus","Unown","Bronzor","Bronzong","Baltoy","Sigilyph","Relicanth","Golett","Golurk","Regirock","Regice","Registeel","Sinistea","Polteageist",
+      "Aggron","Lairon","Aron","Cradily","Lileep","Metagross","Metang","Beldum","Carbink","Anorith",
+      "Omanyte","Omastar","Kabuto","Kabutops","Aerodactyl","Cranidos","Rampardos","Shieldon","Bastiodon","Carracosta","Archen","Archeops","Amaura","Aurorus","Dracozolt","Arctozolt","Dracovish","Arctovish","Genesect",
+      "Squirtle","Wartortle","Blastoise","Turtwig","Grotle","Torterra","Torkoal","Shuckle","Turtonator","Corviknight","Corvisquire",
+      "Barraskewda","Arrokuda","Basculin","Basculegion","Durant","Lapras","Whiscash","Dreepy","Drakloak","Dragapult","Miraidon","Koraidon","Hippopotas","Hippowdon","Gimmighoul","Gholdengo","Lycanroc","Rockruff","Parasect","Tentacruel","Fuecoco","Crocalor","Skeledirge","Pecharunt","Okidogi","Munkidori","Fezandipiti","Dondozo","Poochyena","Mightyena","Gible","Gabite","Garchomp","Larvitar","Pupitar","Tyranitar","Regidrago","Regieleki"])
+    -{"Tyrantrum","Boltund","Drednaw","Armaldo"}),
+  hints={"Tyrantrum":("REX",3,"Tyrantrum is based on Tyrannosaurus rex -- its Pokédex says it ruled the ancient world with jaws that could crunch a car."),
+         "Boltund":("NONSTOP",3,"Boltund channels electricity into its legs and can run nonstop for three full days."),
+         "Drednaw":("SNAPPING",3,"Drednaw is based on the alligator snapping turtle, and its jaws can snap through iron bars."),
+         "Chi-Yu":("LAVA",3,"Chi-Yu controls flames hotter than 3,000°C and swims casually through the sea of lava it makes by melting rock."),
+         "Wo-Chien":("TABLETS",3,"Wo-Chien was formed from the grudge of a person punished for writing the king's evil deeds on wooden tablets -- it wears them like a shell, clad in dead leaves."),
+         "Skarmory":("BLADES",2,"Skarmory's steel wings are razor-sharp -- people once made swords from the feathers it sheds."),
+         "Claydol":("FIGURINE",3,"Claydol is based on a dogū, an ancient Japanese clay figurine -- its Pokédex says it was made from mud by people long ago."),
+         "Armaldo":("PLATES",2,"Armaldo is the Plate Pokémon -- its body is covered in tough armour plates, and it snags prey with two long, hooked claws."),
+         "Tirtouga":("DIVER",3,"Tirtouga, restored from a fossil, could dive to depths beyond half a mile to hunt on the ancient seabed.")})

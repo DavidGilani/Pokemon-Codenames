@@ -1,105 +1,5 @@
 [
  {
-  "date": "2026-11-25",
-  "pool": "gen1",
-  "clues": [
-   {
-    "word": "RHINO",
-    "n": 1,
-    "cat": 3,
-    "m": [
-     "Rhyhorn"
-    ]
-   },
-   {
-    "word": "SERPENT",
-    "n": 2,
-    "cat": 3,
-    "m": [
-     "Dragonair",
-     "Ekans"
-    ]
-   },
-   {
-    "word": "BLADES",
-    "n": 1,
-    "cat": 2,
-    "m": [
-     "Scyther"
-    ]
-   },
-   {
-    "word": "PSYCHIC",
-    "n": 3,
-    "cat": 1,
-    "m": [
-     "Abra",
-     "Mewtwo",
-     "Hypno"
-    ]
-   },
-   {
-    "word": "BIRD",
-    "n": 2,
-    "cat": 3,
-    "m": [
-     "Spearow",
-     "Pidgey"
-    ]
-   }
-  ]
- },
- {
-  "date": "2026-11-25",
-  "pool": "mixed",
-  "clues": [
-   {
-    "word": "LION",
-    "n": 1,
-    "cat": 3,
-    "m": [
-     "Pyroar"
-    ]
-   },
-   {
-    "word": "SHARK",
-    "n": 2,
-    "cat": 3,
-    "m": [
-     "Frigibax",
-     "Gible"
-    ]
-   },
-   {
-    "word": "SPIDER",
-    "n": 3,
-    "cat": 3,
-    "m": [
-     "Joltik",
-     "Araquanid",
-     "Tarountula"
-    ]
-   },
-   {
-    "word": "DRUM",
-    "n": 1,
-    "cat": 2,
-    "m": [
-     "Rillaboom"
-    ]
-   },
-   {
-    "word": "FIGHTING",
-    "n": 2,
-    "cat": 1,
-    "m": [
-     "Kubfu",
-     "Falinks"
-    ]
-   }
-  ]
- },
- {
   "date": "2026-11-26",
   "pool": "gen1",
   "clues": [
@@ -4943,6 +4843,102 @@
      "Walrein",
      "Snorunt",
      "Eiscue"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2027-01-14",
+  "pool": "gen1",
+  "clues": [
+   {
+    "word": "SUPERSONIC",
+    "n": 4,
+    "cat": 4,
+    "m": [
+     "Zubat",
+     "Tentacruel",
+     "Magnemite",
+     "Aerodactyl"
+    ]
+   },
+   {
+    "word": "LANCE",
+    "n": 2,
+    "cat": 3,
+    "m": [
+     "Dragonair",
+     "Aerodactyl"
+    ]
+   },
+   {
+    "word": "WHISKERS",
+    "n": 2,
+    "cat": 2,
+    "m": [
+     "Rattata",
+     "Meowth"
+    ]
+   },
+   {
+    "word": "ZOMBIE",
+    "n": 1,
+    "cat": 3,
+    "m": [
+     "Parasect"
+    ]
+   },
+   {
+    "word": "KOMAINU",
+    "n": 1,
+    "cat": 5,
+    "m": [
+     "Arcanine"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2027-01-14",
+  "pool": "mixed",
+  "clues": [
+   {
+    "word": "STRONG-JAW",
+    "n": 3,
+    "cat": 5,
+    "m": [
+     "Tyrantrum",
+     "Boltund",
+     "Drednaw"
+    ]
+   },
+   {
+    "word": "FOSSIL",
+    "n": 3,
+    "cat": 3,
+    "m": [
+     "Tyrantrum",
+     "Armaldo",
+     "Tirtouga"
+    ]
+   },
+   {
+    "word": "STEVEN",
+    "n": 3,
+    "cat": 3,
+    "m": [
+     "Claydol",
+     "Armaldo",
+     "Skarmory"
+    ]
+   },
+   {
+    "word": "RUINOUS",
+    "n": 2,
+    "cat": 4,
+    "m": [
+     "Chi-Yu",
+     "Wo-Chien"
     ]
    }
   ]
