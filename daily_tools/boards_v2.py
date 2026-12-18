@@ -2424,3 +2424,49 @@ board("2027-01-14","mixed","Hard",[
          "Claydol":("FIGURINE",3,"Claydol is based on a dogū, an ancient Japanese clay figurine -- its Pokédex says it was made from mud by people long ago."),
          "Armaldo":("PLATES",2,"Armaldo is the Plate Pokémon -- its body is covered in tough armour plates, and it snags prey with two long, hooked claws."),
          "Tirtouga":("DIVER",3,"Tirtouga, restored from a fossil, could dive to depths beyond half a mile to hunt on the ancient seabed.")})
+
+# ===== 2027-01-15 Fri : HARD (nightly 2026-12-18) =====
+board("2027-01-15","gen1","Hard",[
+  ("ASH",3,"trainer:ash",["Charmander","Butterfree","Pidgeotto"],"All three travelled with Ash in the anime: the Charmander he rescued from a rainstorm after its trainer abandoned it, the Caterpie he caught in Viridian Forest that grew into Butterfree, and the Pidgeotto he caught in the very same episode."),
+  ("HEAVY",5,"stat:weight",["Golem","Gyarados","Dragonite"],"A stat clue: Golem (300 kg), Gyarados (235 kg) and Dragonite (210 kg) are the three heaviest Pokémon on this board -- everything else here weighs under 100 kg."),
+  ("PIPER",5,"myth:pied-piper",["Hypno"],"A folklore clue: Hypno echoes the Pied Piper of Hamelin, who lured a town's children away with his music. Hypno lures with a swinging pendulum instead -- its Pokédex even tells of an incident where it took away a child it had hypnotized."),
+  ("ANTENNAE",2,"sprite:antennae",["Butterfree","Venonat","Dragonite"],"Look at the sprites: Butterfree has two long, curled antennae, Venonat has a pair of antennae poking out of its fuzzy head, and Dragonite has two thin antennae sprouting from its forehead."),
+  ("TUNNEL",3,"lore:digger",["Diglett"],"Diglett (the Mole Pokémon) spends its whole life tunnelling just beneath the surface, only ever poking its head up out of the soil -- farmers love it, because the ground it tunnels through is left perfectly tilled."),
+], exclude=sorted(set(ex("trainer:Ash","sprite:antennae","arch:mole")+[n for n,r in FACTS.items() if r["gen"]==1 and r["weight"]>=1000]+
+    ["Pikachu","Raichu","Bulbasaur","Squirtle","Charmeleon","Charizard","Caterpie","Metapod","Pidgeot","Pidgey","Krabby","Kingler","Mankey","Primeape","Muk","Tauros","Lapras","Snorlax","Haunter",
+     "Weedle","Kakuna","Beedrill","Venomoth","Scyther","Electabuzz","Paras","Parasect","Pinsir","Dugtrio","Sandshrew","Sandslash",
+     "Rattata","Raticate","Drowzee","Jigglypuff","Wigglytuff","Mr. Mime","Jynx","Kadabra","Abra","Alakazam","Exeggcute","Clefairy","Clefable",
+     "Grimer","Koffing","Weezing","Magneton","Dratini","Dragonair","Magikarp","Ekans","Arbok"])-{"Charmander","Butterfree","Pidgeotto","Golem","Gyarados","Dragonite","Hypno","Venonat","Diglett"}),
+  hints={"Charmander":("LIZARD",2,"Charmander is a small orange lizard with a flame on the tip of its tail -- the flame shows how healthy it is."),
+         "Butterfree":("HONEY",3,"Butterfree gathers honey from flowers every day, carrying it home on the fine hairs of its legs."),
+         "Pidgeotto":("TALONS",2,"Pidgeotto snatches its prey with its sharp talons and carries it off, sometimes from miles away."),
+         "Golem":("MEGATON",3,"Golem is the Megaton Pokémon -- a living boulder so hard that dynamite blasts barely scratch it."),
+         "Gyarados":("RAMPAGE",3,"Gyarados is infamous for its rampages: once it starts, it won't stop until everything around it is destroyed."),
+         "Dragonite":("SAILORS",3,"Dragonite is said to guide shipwrecked sailors safely back to shore."),
+         "Hypno":("PENDULUM",2,"Hypno always carries a pendulum, which it swings to hypnotize anyone who looks at it."),
+         "Venonat":("FUZZ",2,"Venonat is covered in thick, fuzzy hair, with big red eyes that are really clusters of tiny eyes."),
+         "Diglett":("BURROW",2,"Diglett lives in burrows just under the ground, tilling the soil as it tunnels.")})
+board("2027-01-15","mixed","Hard",[
+  ("WRESTLER",3,"job:wrestler",["Hawlucha","Incineroar","Hariyama"],"All three are wrestlers: Hawlucha is a masked lucha libre high-flyer, Incineroar is modelled on a pro-wrestling villain (it's literally the Heel Pokémon), and Hariyama is a sumo wrestler whose open-palm slaps can send a truck flying."),
+  ("TRADE",5,"evo:trade",["Boldore","Phantump","Spritzee"],"An evolution-method clue: Boldore (into Gigalith), Phantump (into Trevenant) and Spritzee (into Aromatisse, while holding a Sachet) only evolve when they're traded to another player. Nothing else on this board does."),
+  ("CETACEAN",4,"arch:cetacean",["Wailord","Palafin"],"A technical animal group: cetaceans are the whales, dolphins and porpoises. Wailord is a colossal blue whale (the Float Whale Pokémon), and Palafin is a dolphin that turns into a superhero."),
+  ("MASK",2,"sprite:mask",["Hawlucha","Ogerpon"],"Both wear a mask: Hawlucha's face is a bright lucha libre wrestling mask, and Ogerpon wears one of four ogre masks (the Teal Mask by default) that change its type and power."),
+], exclude=sorted(set(ex("arch:cetacean","arch:whale","arch:dolphin")+
+    ["Kadabra","Machoke","Graveler","Haunter","Poliwhirl","Slowpoke","Onix","Scyther","Seadra","Porygon","Porygon2","Rhydon","Electabuzz","Magmar","Dusclops","Clamperl","Feebas",
+     "Gurdurr","Karrablast","Shelmet","Swirlix","Pumpkaboo","Roggenrola","Gigalith","Trevenant","Aromatisse","Timburr","Conkeldurr",
+     "Wailmer","Cetoddle","Cetitan","Finizen","Dondozo","Kyogre","Seel","Dewgong","Popplio","Brionne","Primarina","Spheal","Sealeo","Walrein","Lapras","Mantine","Mantyke","Lumineon","Finneon","Bruxish",
+     "Makuhita","Litten","Torracat","Machop","Machamp","Hitmonlee","Hitmonchan","Hitmontop","Tyrogue","Throh","Sawk","Mienfoo","Mienshao","Medicham","Meditite","Tepig","Pignite","Emboar",
+     "Crabrawler","Crabominable","Bewear","Stufful","Passimian","Hakamo-o","Kommo-o","Jangmo-o","Urshifu","Kubfu","Annihilape","Primeape","Mankey","Grapploct","Clobbopus","Toxicroak","Croagunk","Lucario","Riolu","Pangoro","Pancham","Quaquaval","Falinks","Sirfetch'd","Infernape","Monferno","Chimchar",
+     "Yamask","Cofagrigus","Runerigus","Sableye","Zigzagoon","Linoone","Obstagoon","Purrloin","Liepard","Nickit","Thievul","Sandile","Krokorok","Krookodile","Zorua","Zoroark","Masquerain","Surskit","Grimmsnarl","Morgrem","Impidimp",
+     "Mimikyu","Mr. Mime","Mime Jr.","Mr. Rime","Duskull","Dusknoir","Shuppet","Banette","Sigilyph","Meowstic","Grafaiai","Shroodle","Ninjask","Accelgor","Greninja","Frogadier","Froakie","Pikachu","Teddiursa","Spinda","Lokix","Inteleon",
+     "Grimer","Muk","Koffing","Weezing","Magneton","Gourgeist"])
+    -{"Hawlucha","Incineroar","Hariyama","Boldore","Phantump","Spritzee","Wailord","Palafin","Ogerpon"}),
+  hints={"Hawlucha":("ACROBAT",2,"Hawlucha leaps from high places and finishes foes with flashy aerial moves -- it's small, but it can keep up with far bigger bruisers."),
+         "Incineroar":("STRIPES",2,"Incineroar is a burly, two-legged tiger with black stripes and a belt of flames around its waist."),
+         "Hariyama":("SUMO",2,"Hariyama is a sumo wrestler -- its body looks soft, but it's a solid mass of muscle."),
+         "Boldore":("CRYSTALS",2,"Boldore has glowing orange crystals jutting from its body -- they shine when it overflows with power."),
+         "Phantump":("LOST",3,"Phantump are said to be the spirits of children who got lost in the forest, living inside old tree stumps."),
+         "Spritzee":("PERFUME",2,"Spritzee gives off a fragrance -- in the past, noblewomen kept them to scent the air instead of wearing perfume."),
+         "Wailord":("ENORMOUS",2,"Wailord is enormous -- at over 14 metres long it's one of the biggest Pokémon ever found."),
+         "Palafin":("TRANSFORM",3,"When a friend is in danger, Palafin transforms into its muscular Hero Form."),
+         "Ogerpon":("FESTIVAL",3,"Ogerpon is the masked ogre at the heart of Kitakami's Festival of Masks.")})

@@ -1,105 +1,5 @@
 [
  {
-  "date": "2026-11-26",
-  "pool": "gen1",
-  "clues": [
-   {
-    "word": "TAPIR",
-    "n": 1,
-    "cat": 3,
-    "m": [
-     "Drowzee"
-    ]
-   },
-   {
-    "word": "DAMP",
-    "n": 3,
-    "cat": 5,
-    "m": [
-     "Poliwhirl",
-     "Golduck",
-     "Poliwag"
-    ]
-   },
-   {
-    "word": "PACHYDERM",
-    "n": 2,
-    "cat": 4,
-    "m": [
-     "Nidoqueen",
-     "Nidoking"
-    ]
-   },
-   {
-    "word": "FOX",
-    "n": 2,
-    "cat": 3,
-    "m": [
-     "Ninetales",
-     "Eevee"
-    ]
-   },
-   {
-    "word": "CRAB",
-    "n": 1,
-    "cat": 3,
-    "m": [
-     "Kingler"
-    ]
-   }
-  ]
- },
- {
-  "date": "2026-11-26",
-  "pool": "mixed",
-  "clues": [
-   {
-    "word": "TRACE",
-    "n": 3,
-    "cat": 5,
-    "m": [
-     "Gardevoir",
-     "Porygon2",
-     "Ralts"
-    ]
-   },
-   {
-    "word": "RAPTOR",
-    "n": 2,
-    "cat": 4,
-    "m": [
-     "Staravia",
-     "Rufflet"
-    ]
-   },
-   {
-    "word": "SCORPION",
-    "n": 2,
-    "cat": 3,
-    "m": [
-     "Skorupi",
-     "Gligar"
-    ]
-   },
-   {
-    "word": "PENGUIN",
-    "n": 1,
-    "cat": 3,
-    "m": [
-     "Piplup"
-    ]
-   },
-   {
-    "word": "ZEBRA",
-    "n": 1,
-    "cat": 3,
-    "m": [
-     "Blitzle"
-    ]
-   }
-  ]
- },
- {
   "date": "2026-11-27",
   "pool": "gen1",
   "clues": [
@@ -4939,6 +4839,102 @@
     "m": [
      "Chi-Yu",
      "Wo-Chien"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2027-01-15",
+  "pool": "gen1",
+  "clues": [
+   {
+    "word": "ANTENNAE",
+    "n": 3,
+    "cat": 2,
+    "m": [
+     "Butterfree",
+     "Venonat",
+     "Dragonite"
+    ]
+   },
+   {
+    "word": "PIPER",
+    "n": 1,
+    "cat": 5,
+    "m": [
+     "Hypno"
+    ]
+   },
+   {
+    "word": "TUNNEL",
+    "n": 1,
+    "cat": 3,
+    "m": [
+     "Diglett"
+    ]
+   },
+   {
+    "word": "ASH",
+    "n": 3,
+    "cat": 3,
+    "m": [
+     "Charmander",
+     "Butterfree",
+     "Pidgeotto"
+    ]
+   },
+   {
+    "word": "HEAVY",
+    "n": 3,
+    "cat": 5,
+    "m": [
+     "Golem",
+     "Gyarados",
+     "Dragonite"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2027-01-15",
+  "pool": "mixed",
+  "clues": [
+   {
+    "word": "TRADE",
+    "n": 3,
+    "cat": 5,
+    "m": [
+     "Boldore",
+     "Spritzee",
+     "Phantump"
+    ]
+   },
+   {
+    "word": "CETACEAN",
+    "n": 2,
+    "cat": 4,
+    "m": [
+     "Palafin",
+     "Wailord"
+    ]
+   },
+   {
+    "word": "WRESTLER",
+    "n": 3,
+    "cat": 3,
+    "m": [
+     "Hariyama",
+     "Incineroar",
+     "Hawlucha"
+    ]
+   },
+   {
+    "word": "MASK",
+    "n": 2,
+    "cat": 2,
+    "m": [
+     "Ogerpon",
+     "Hawlucha"
     ]
    }
   ]

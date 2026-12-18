@@ -40,3 +40,4 @@
 {"date": "2026-12-15", "qa_addressed": 0, "boards_created": 2, "retest": [], "moved": [], "checked": [], "issues": [], "emailed": false}
 {"date": "2026-12-16", "qa_addressed": 1, "boards_created": 2, "retest": ["2026-12-24 Gen I: Eevee replaces Squirtle for GIFT, Lapras added to HORN, Onix swapped out", "2026-12-25 All-gens: FRISK and BEAR replaced by TREE (Trevenant, Snover) and TOYS (Teddiursa, Banette)", "2027-01-01 All-gens: DAWN replaced by TIDY (Cinccino, Swablu)"], "moved": [], "checked": ["2027-01-01 All-gens: Mantyke is a baby Pokémon (evolves into Mantine), so BABY stays"], "issues": [], "emailed": false}
 {"date": "2026-12-17", "qa_addressed": 0, "boards_created": 2, "retest": [], "moved": [], "checked": [], "issues": [], "emailed": false}
+{"date": "2026-12-18", "qa_addressed": 0, "boards_created": 2, "retest": [], "moved": [], "checked": [], "issues": [], "emailed": false}
