@@ -1,98 +1,5 @@
 [
  {
-  "date": "2026-11-27",
-  "pool": "gen1",
-  "clues": [
-   {
-    "word": "GRUB",
-    "n": 2,
-    "cat": 3,
-    "m": [
-     "Caterpie",
-     "Weedle"
-    ]
-   },
-   {
-    "word": "OWN-TEMPO",
-    "n": 2,
-    "cat": 5,
-    "m": [
-     "Slowpoke",
-     "Lickitung"
-    ]
-   },
-   {
-    "word": "ARMADILLO",
-    "n": 1,
-    "cat": 3,
-    "m": [
-     "Sandshrew"
-    ]
-   },
-   {
-    "word": "FELINE",
-    "n": 2,
-    "cat": 3,
-    "m": [
-     "Mew",
-     "Meowth"
-    ]
-   },
-   {
-    "word": "SIMIAN",
-    "n": 2,
-    "cat": 4,
-    "m": [
-     "Machop",
-     "Mankey"
-    ]
-   }
-  ]
- },
- {
-  "date": "2026-11-27",
-  "pool": "mixed",
-  "clues": [
-   {
-    "word": "CAVE",
-    "n": 3,
-    "cat": 4,
-    "m": [
-     "Sableye",
-     "Noibat",
-     "Carbink"
-    ]
-   },
-   {
-    "word": "IRON-FIST",
-    "n": 3,
-    "cat": 5,
-    "m": [
-     "Conkeldurr",
-     "Infernape",
-     "Golurk"
-    ]
-   },
-   {
-    "word": "DOLL",
-    "n": 2,
-    "cat": 3,
-    "m": [
-     "Baltoy",
-     "Banette"
-    ]
-   },
-   {
-    "word": "WEASEL",
-    "n": 1,
-    "cat": 3,
-    "m": [
-     "Buizel"
-    ]
-   }
-  ]
- },
- {
   "date": "2026-11-28",
   "pool": "gen1",
   "clues": [
@@ -4935,6 +4842,110 @@
     "m": [
      "Ogerpon",
      "Hawlucha"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2027-01-16",
+  "pool": "gen1",
+  "clues": [
+   {
+    "word": "FLOWER",
+    "n": 2,
+    "cat": 4,
+    "m": [
+     "Bellsprout",
+     "Vileplume"
+    ]
+   },
+   {
+    "word": "ERIKA",
+    "n": 2,
+    "cat": 3,
+    "m": [
+     "Tangela",
+     "Vileplume"
+    ]
+   },
+   {
+    "word": "UNDISCOVERED",
+    "n": 2,
+    "cat": 5,
+    "m": [
+     "Articuno",
+     "Nidorina"
+    ]
+   },
+   {
+    "word": "SEAFOAM",
+    "n": 2,
+    "cat": 4,
+    "m": [
+     "Articuno",
+     "Seel"
+    ]
+   },
+   {
+    "word": "ROCK",
+    "n": 3,
+    "cat": 1,
+    "m": [
+     "Rhydon",
+     "Kabutops",
+     "Omastar"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2027-01-16",
+  "pool": "mixed",
+  "clues": [
+   {
+    "word": "MOUNT",
+    "n": 2,
+    "cat": 4,
+    "m": [
+     "Gogoat",
+     "Cyclizar"
+    ]
+   },
+   {
+    "word": "KALOS",
+    "n": 2,
+    "cat": 3,
+    "m": [
+     "Aegislash",
+     "Gogoat"
+    ]
+   },
+   {
+    "word": "GOLEM",
+    "n": 3,
+    "cat": 5,
+    "m": [
+     "Regice",
+     "Registeel",
+     "Regirock"
+    ]
+   },
+   {
+    "word": "DROWSING",
+    "n": 2,
+    "cat": 4,
+    "m": [
+     "Musharna",
+     "Komala"
+    ]
+   },
+   {
+    "word": "GHOST",
+    "n": 2,
+    "cat": 1,
+    "m": [
+     "Aegislash",
+     "Dragapult"
     ]
    }
   ]

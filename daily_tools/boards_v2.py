@@ -2470,3 +2470,49 @@ board("2027-01-15","mixed","Hard",[
          "Wailord":("ENORMOUS",2,"Wailord is enormous -- at over 14 metres long it's one of the biggest Pokémon ever found."),
          "Palafin":("TRANSFORM",3,"When a friend is in danger, Palafin transforms into its muscular Hero Form."),
          "Ogerpon":("FESTIVAL",3,"Ogerpon is the masked ogre at the heart of Kitakami's Festival of Masks.")})
+
+# ===== 2027-01-16 Sat : BRUTAL (nightly 2026-12-19) =====
+board("2027-01-16","gen1","Brutal",[
+  ("UNDISCOVERED",5,"egg:undiscovered",["Nidorina","Articuno"],"A breeding clue: Nidorina and Articuno are in the Undiscovered Egg Group, so neither can ever produce an Egg. For the legendary bird Articuno that's expected, but Nidorina is a famous oddity -- its pre-evolution Nidoran♀ breeds happily, yet once it evolves it can't."),
+  ("FLOWER",4,"genus:flower",["Vileplume","Bellsprout"],"A Pokédex-category clue: Vileplume and Bellsprout are the only two Gen I Pokémon officially called the 'Flower Pokémon' -- though only Vileplume actually wears a giant bloom; Bellsprout's 'flower' is its bell-shaped head."),
+  ("ERIKA",3,"trainer:erika",["Vileplume","Tangela"],"Erika, the flower-loving Gym Leader of Celadon City, battles with Victreebel, Tangela and Vileplume in Red & Blue -- Tangela and Vileplume are the two on this board."),
+  ("SEAFOAM",4,"place:seafoam",["Articuno","Seel"],"A place clue: in Red & Blue the legendary Articuno waits in the icy depths of the Seafoam Islands, and Seel is one of the wild Pokémon that swims in their freezing caves."),
+  ("ROCK",1,"type:rock",["Omastar","Kabutops","Rhydon"],"Omastar, Kabutops and Rhydon are the board's only Rock-type Pokémon -- two fossils revived on Cinnabar Island and the Drill Pokémon."),
+], exclude=sorted(set(["Nidoqueen","Nidoran♀","Nidoran♂","Nidorino","Nidoking","Mewtwo","Mew","Zapdos","Moltres","Ditto",
+    "Oddish","Gloom","Weepinbell","Victreebel","Bulbasaur","Ivysaur","Venusaur","Exeggcute","Exeggutor","Paras","Parasect",
+    "Zubat","Golbat","Psyduck","Golduck","Slowpoke","Slowbro","Dewgong","Shellder","Cloyster","Horsea","Seadra","Krabby","Kingler",
+    "Staryu","Starmie","Goldeen","Seaking","Magikarp","Gyarados","Tentacool","Tentacruel","Poliwag","Poliwhirl","Poliwrath","Lapras","Jynx",
+    "Vaporeon","Omanyte","Kabuto","Squirtle","Wartortle","Blastoise","Rhyhorn","Aerodactyl",
+    "Grimer","Muk","Koffing","Weezing","Magneton"])
+    -{"Nidorina","Articuno","Vileplume","Bellsprout","Tangela","Seel","Omastar","Kabutops","Rhydon"}),
+  hints={"Nidorina":("BURROW",3,"When Nidorina rests deep in its burrow, its spines always retract -- proof that it's relaxed."),
+         "Articuno":("FREEZE",3,"Articuno is the Freeze Pokémon -- a legendary bird that freezes the moisture in the air to make snow as it flies."),
+         "Vileplume":("PETALS",2,"Vileplume has huge petals -- the bigger they are, the more toxic pollen they hold."),
+         "Bellsprout":("ROOTS",2,"Bellsprout soaks up moisture through its root-like feet, and snaps up bugs with its bell-shaped head."),
+         "Tangela":("VINES",2,"Tangela is hidden under a tangled mass of blue vines that never stop growing."),
+         "Seel":("FLIPPERS",2,"Seel is a white sea lion that loves icy water -- it swims with its flippers and bashes through ice with the hard horn on its head."),
+         "Omastar":("TENTACLES",2,"Omastar is an ancient Pokémon with a heavy spiral shell and grasping tentacles; its shell grew so big it could barely move."),
+         "Kabutops":("SCYTHES",2,"Kabutops is an ancient Pokémon that slashes its prey with the sharp, scythe-like blades of its arms."),
+         "Rhydon":("LAVA",3,"Protected by an armour-like hide, Rhydon is said to be able to live in molten lava of 3,600 degrees.")})
+board("2027-01-16","mixed","Brutal",[
+  ("GOLEM",5,"myth:golem",["Regirock","Regice","Registeel"],"Regirock, Regice and Registeel are modelled on the golem of Jewish folklore -- a body of clay or stone brought to life by sacred writing. Fittingly, their Hoenn chambers can only be opened by solving puzzles written in Braille."),
+  ("DROWSING",4,"genus:drowsing",["Musharna","Komala"],"A Pokédex-category clue: Musharna and Komala are both officially the 'Drowsing Pokémon' -- Musharna floats about half-asleep puffing out dream mist, and Komala spends its whole life asleep, hugging its log."),
+  ("MOUNT",4,"genus:mount",["Gogoat","Cyclizar"],"A Pokédex-category clue: Gogoat and Cyclizar are both the 'Mount Pokémon' -- people in Kalos ride Gogoat through the mountains, and Paldeans have ridden Cyclizar since ancient times. (Gogoat's pre-evolution Skiddo, also a Mount Pokémon, is kept off the board.)"),
+  ("GHOST",1,"type:ghost",["Dragapult","Aegislash"],"Dragapult (Dragon/Ghost) and Aegislash (Steel/Ghost) are the board's only Ghost-type Pokémon."),
+  ("KALOS",3,"region:kalos",["Gogoat","Aegislash"],"Gogoat and Aegislash both debuted in Pokémon X & Y, set in the France-inspired Kalos region -- they're the only Kalos Pokémon on this board."),
+], exclude=sorted(set([n for n,r in FACTS.items() if r["gen"]==6]+
+    ["Regigigas","Regieleki","Regidrago","Golett","Golurk","Claydol","Baltoy","Stonjourner","Bronzor","Bronzong","Nosepass","Probopass",
+     "Munna","Snorlax","Munchlax","Drowzee","Hypno","Slakoth","Vigoroth","Slaking","Darkrai","Cresselia","Spinda","Jigglypuff","Wigglytuff","Igglybuff","Slowpoke","Swalot",
+     "Lapras","Ponyta","Rapidash","Mudbray","Mudsdale","Tauros","Stoutland","Charizard","Machamp","Sharpedo","Mantine","Arcanine","Wyrdeer","Basculegion","Braviary",
+     "Koraidon","Miraidon","Dodrio","Rhyhorn","Rhydon","Mamoswine","Wailord","Gyarados","Ursaluna","Sneasler","Dragonite","Corviknight","Lugia",
+     "Haxorus","Seismitoad","Rhyperior","Dreepy","Drakloak","Calyrex","Glastrier","Spectrier","Grimer","Muk","Koffing","Weezing","Magneton","Gourgeist"])
+    -{"Regirock","Regice","Registeel","Musharna","Komala","Gogoat","Cyclizar","Dragapult","Aegislash"}),
+  hints={"Regirock":("STONES",2,"Regirock's body is made entirely of stones -- when it's damaged, it searches for rocks to repair itself."),
+         "Regice":("GLACIER",3,"Regice's body was made during an ice age -- its deep-frozen body can't be melted, even by fire."),
+         "Registeel":("METAL",2,"Registeel's body is made of a strange metal harder than anything on Earth, yet it can stretch and shrink."),
+         "Musharna":("DREAMS",3,"Musharna puffs dream mist from the mark on its forehead -- the mist changes colour depending on the dreams it ate."),
+         "Komala":("LOG",2,"Komala clings to a log its parents gave it, and never lets go -- even while it's fast asleep."),
+         "Gogoat":("HORNS",2,"Gogoat herds settle who leads them with clashing horns, and riders can sense its feelings through them."),
+         "Cyclizar":("MOTORBIKE",3,"Cyclizar folds its front legs and races along like a motorbike -- people have ridden it since ancient times."),
+         "Dragapult":("MISSILES",2,"Dragapult carries Dreepy in the holes in its horns and launches them like missiles at supersonic speed."),
+         "Aegislash":("SHIELD",2,"Aegislash is a ghostly sword that hides behind its shield, switching between Shield and Blade Forme in battle.")})
