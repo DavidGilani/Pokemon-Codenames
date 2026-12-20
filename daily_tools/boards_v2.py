@@ -2516,3 +2516,46 @@ board("2027-01-16","mixed","Brutal",[
          "Cyclizar":("MOTORBIKE",3,"Cyclizar folds its front legs and races along like a motorbike -- people have ridden it since ancient times."),
          "Dragapult":("MISSILES",2,"Dragapult carries Dreepy in the holes in its horns and launches them like missiles at supersonic speed."),
          "Aegislash":("SHIELD",2,"Aegislash is a ghostly sword that hides behind its shield, switching between Shield and Blade Forme in battle.")})
+
+# ===== 2027-01-17 Sun : EVIL (nightly 2026-12-20) =====
+board("2027-01-17","gen1","Evil",[
+  ("SABRINA",3,"trainer:sabrina",["Alakazam","Mr. Mime","Venomoth"],"In Red & Blue, Saffron City's psychic Gym Leader Sabrina battles with Kadabra, Mr. Mime, Venomoth and Alakazam. Kadabra is kept off this board, so it's the other three."),
+  ("MALE",5,"gender:male",["Hitmonchan","Nidoking"],"Hitmonchan and Nidoking are male-only species -- every one ever found is male. Nidoking is the male half of the split Nidoran line, and Hitmonchan comes from the all-male Tyrogue family."),
+  ("MOON-STONE",5,"evo:moon-stone",["Clefairy","Jigglypuff"],"Both evolve when touched by a Moon Stone -- the rare stone found deep inside Mt. Moon: Clefairy becomes Clefable and Jigglypuff becomes Wigglytuff."),
+  ("EXPLOSION",4,"move:explosion",["Electrode","Geodude"],"The classic self-destructers: Electrode is the Pokémon most famous for Explosion (it blows up at the slightest shock), and wild Geodude in Mt. Moon and Rock Tunnel are notorious for blowing themselves up with Self-Destruct and Explosion."),
+  ("SOUNDPROOF",5,"ability:Soundproof",["Mr. Mime","Electrode"],"Mr. Mime and Electrode share the Ability Soundproof, which makes them immune to sound-based moves like Sing, Growl, Roar and Hyper Voice."),
+], exclude=sorted(set(abil("Soundproof")+[n for n in GEN1 if FACTS[n]["gender"]=="male-only"]+
+    ["Abra","Kadabra","Haunter","Gastly","Gengar","Hypno","Drowzee","Voltorb","Graveler","Golem","Onix","Koffing","Weezing","Mew","Snorlax",
+     "Shellder","Cloyster","Exeggcute","Exeggutor","Nidorina","Nidoqueen","Nidorino","Clefable","Wigglytuff","Nidoran♀","Nidoran♂","Chansey","Lapras"])
+    -{"Alakazam","Mr. Mime","Venomoth","Hitmonchan","Nidoking","Clefairy","Jigglypuff","Electrode","Geodude"}),
+  hints={"Alakazam":("SPOONS",2,"Alakazam holds a bent spoon in each hand to focus its psychic power."),
+         "Mr. Mime":("BARRIER",3,"Mr. Mime is the Barrier Pokémon -- it mimes invisible walls into existence with its fingertips."),
+         "Venomoth":("DUSTY",2,"Venomoth's wings are covered in dust-like scales that scatter poison when it flutters."),
+         "Hitmonchan":("GLOVES",2,"Hitmonchan wears what look like red boxing gloves and punches faster than the eye can follow."),
+         "Nidoking":("HORN",2,"Nidoking has a huge, poisonous horn on its forehead."),
+         "Clefairy":("CURL",2,"Clefairy has a little curl of hair on its forehead."),
+         "Jigglypuff":("LULLABY",3,"Jigglypuff sings a lullaby that sends everyone who hears it to sleep."),
+         "Electrode":("POKEBALL",2,"Electrode looks like a giant upside-down Poké Ball."),
+         "Geodude":("BOULDER",2,"Geodude is a round boulder with two muscly arms.")})
+board("2027-01-17","mixed","Evil",[
+  ("PHOENIX",5,"myth:phoenix",["Ho-Oh","Moltres"],"Both are modelled on the phoenix, the mythical fire bird reborn from its own ashes: Ho-Oh is based on the fenghuang (the Chinese phoenix) and famously revived the three Burned Tower beasts, while Moltres is the classic Western phoenix with wings of flame."),
+  ("RABBIT",3,"arch:rabbit",["Azumarill","Diggersby","Lopunny"],"All three are rabbits: Azumarill is officially the 'Aqua Rabbit Pokémon', Lopunny is the 'Rabbit Pokémon', and Diggersby is a burly rabbit that digs with its huge ears."),
+  ("MAGICIAN",5,"ability:Magician",["Hoopa","Klefki"],"Hoopa and Klefki share the Ability Magician, which steals the target's held item when their move hits. It's Hoopa's only Ability -- fitting for the genie-like Mischief Pokémon -- and Klefki's hidden one."),
+  ("HOARD",4,"lore:hoard",["Klefki","Greedent","Gimmighoul"],"All three hoard treasure: Klefki collects keys and never lets go of one it likes, Greedent crams berries into its tail and cheeks (the Pokédex calls it the Greedy Pokémon), and Gimmighoul guards a treasure chest and gathers coins."),
+  ("HP",5,"stat:hp",["Greedent","Ho-Oh","Azumarill"],"The three highest HP stats on this board: Greedent (120), Ho-Oh (106) and Azumarill (100). Every other tile has a base HP of 90 or less."),
+], exclude=sorted(set([n for n,r in FACTS.items() if r["base"]["hp"]>=86]+abil("Magician")+genus("Rabbit Pokémon","Aqua Rabbit Pokémon")+abil("Cheek Pouch")+
+    ["Buneary","Scorbunny","Raboot","Cinderace","Bunnelby","Marill","Azurill","Nidoran♀","Nidoran♂","Nidorina","Nidorino","Wigglytuff","Pikachu",
+     "Talonflame","Fletchinder","Fletchling","Articuno","Zapdos","Lugia","Volcarona","Larvesta","Oricorio","Pidgeot","Charizard","Torchic","Combusken","Blaziken",
+     "Entei","Raikou","Suicune","Alakazam","Kadabra","Abra","Mismagius","Misdreavus","Meowscarada","Floragato","Sprigatito","Mr. Mime","Mime Jr.","Mr. Rime",
+     "Hatterene","Hattrem","Hatenna","Zoroark","Zorua","Delphox","Braixen","Fennekin","Gholdengo","Skwovet","Meowth","Persian","Perrserker","Murkrow","Honchkrow",
+     "Sableye","Teddiursa","Ursaring","Combee","Vespiquen","Carbink","Diancie","Pachirisu","Sneasel","Weavile","Kecleon","Stantler"])
+    -{"Ho-Oh","Moltres","Azumarill","Diggersby","Lopunny","Hoopa","Klefki","Greedent","Gimmighoul"}),
+  hints={"Ho-Oh":("RAINBOW",3,"Ho-Oh is the Rainbow Pokémon -- its feathers shine in seven colours and a rainbow forms in its wake."),
+         "Moltres":("FLAMES",2,"Moltres' wings and tail are made of blazing flames."),
+         "Azumarill":("TAIL",2,"Azumarill has a round, bouncy, ball-shaped tail that floats."),
+         "Diggersby":("SHOVELS",3,"Diggersby's huge ears work like shovels -- strong enough to lift a boulder."),
+         "Lopunny":("FLUFF",2,"Lopunny has thick, fluffy cream-coloured fur on its ears and legs."),
+         "Hoopa":("RINGS",2,"Hoopa carries golden rings that can warp space and summon things through them."),
+         "Klefki":("KEYS",3,"Klefki is the Key Ring Pokémon -- it jingles its collection of keys at attackers."),
+         "Greedent":("SQUIRREL",3,"Greedent is a big, greedy squirrel."),
+         "Gimmighoul":("CHEST",3,"Gimmighoul hides inside a treasure chest -- or roams about carrying a single coin.")})

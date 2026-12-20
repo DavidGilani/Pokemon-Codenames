@@ -1,105 +1,5 @@
 [
  {
-  "date": "2026-11-28",
-  "pool": "gen1",
-  "clues": [
-   {
-    "word": "TRADE",
-    "n": 3,
-    "cat": 5,
-    "m": [
-     "Machoke",
-     "Kadabra",
-     "Graveler"
-    ]
-   },
-   {
-    "word": "POISON",
-    "n": 3,
-    "cat": 1,
-    "m": [
-     "Weepinbell",
-     "Vileplume",
-     "Venonat"
-    ]
-   },
-   {
-    "word": "STONE",
-    "n": 3,
-    "cat": 5,
-    "m": [
-     "Vileplume",
-     "Arcanine",
-     "Poliwrath"
-    ]
-   },
-   {
-    "word": "ERIKA",
-    "n": 3,
-    "cat": 3,
-    "m": [
-     "Weepinbell",
-     "Tangela",
-     "Vileplume"
-    ]
-   }
-  ]
- },
- {
-  "date": "2026-11-28",
-  "pool": "mixed",
-  "clues": [
-   {
-    "word": "KNIGHT",
-    "n": 3,
-    "cat": 3,
-    "m": [
-     "Sirfetch'd",
-     "Escavalier",
-     "Gallade"
-    ]
-   },
-   {
-    "word": "SWAP",
-    "n": 2,
-    "cat": 5,
-    "m": [
-     "Escavalier",
-     "Accelgor"
-    ]
-   },
-   {
-    "word": "TONGUE",
-    "n": 2,
-    "cat": 2,
-    "m": [
-     "Heatmor",
-     "Greninja"
-    ]
-   },
-   {
-    "word": "SHINOBI",
-    "n": 3,
-    "cat": 4,
-    "m": [
-     "Accelgor",
-     "Ninjask",
-     "Greninja"
-    ]
-   },
-   {
-    "word": "SHARPNESS",
-    "n": 3,
-    "cat": 5,
-    "m": [
-     "Kleavor",
-     "Gallade",
-     "Veluza"
-    ]
-   }
-  ]
- },
- {
   "date": "2026-11-29",
   "pool": "gen1",
   "clues": [
@@ -4946,6 +4846,112 @@
     "m": [
      "Aegislash",
      "Dragapult"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2027-01-17",
+  "pool": "gen1",
+  "clues": [
+   {
+    "word": "EXPLOSION",
+    "n": 2,
+    "cat": 4,
+    "m": [
+     "Electrode",
+     "Geodude"
+    ]
+   },
+   {
+    "word": "MOON-STONE",
+    "n": 2,
+    "cat": 5,
+    "m": [
+     "Jigglypuff",
+     "Clefairy"
+    ]
+   },
+   {
+    "word": "SOUNDPROOF",
+    "n": 2,
+    "cat": 5,
+    "m": [
+     "Mr. Mime",
+     "Electrode"
+    ]
+   },
+   {
+    "word": "SABRINA",
+    "n": 3,
+    "cat": 3,
+    "m": [
+     "Alakazam",
+     "Mr. Mime",
+     "Venomoth"
+    ]
+   },
+   {
+    "word": "MALE",
+    "n": 2,
+    "cat": 5,
+    "m": [
+     "Hitmonchan",
+     "Nidoking"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2027-01-17",
+  "pool": "mixed",
+  "clues": [
+   {
+    "word": "HP",
+    "n": 3,
+    "cat": 5,
+    "m": [
+     "Greedent",
+     "Azumarill",
+     "Ho-Oh"
+    ]
+   },
+   {
+    "word": "PHOENIX",
+    "n": 2,
+    "cat": 5,
+    "m": [
+     "Ho-Oh",
+     "Moltres"
+    ]
+   },
+   {
+    "word": "MAGICIAN",
+    "n": 2,
+    "cat": 5,
+    "m": [
+     "Klefki",
+     "Hoopa"
+    ]
+   },
+   {
+    "word": "HOARD",
+    "n": 3,
+    "cat": 4,
+    "m": [
+     "Gimmighoul",
+     "Greedent",
+     "Klefki"
+    ]
+   },
+   {
+    "word": "RABBIT",
+    "n": 3,
+    "cat": 3,
+    "m": [
+     "Lopunny",
+     "Diggersby",
+     "Azumarill"
     ]
    }
   ]
