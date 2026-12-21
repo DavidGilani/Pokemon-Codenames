@@ -1,112 +1,5 @@
 [
  {
-  "date": "2026-11-29",
-  "pool": "gen1",
-  "clues": [
-   {
-    "word": "ASH",
-    "n": 2,
-    "cat": 3,
-    "m": [
-     "Snorlax",
-     "Bulbasaur"
-    ]
-   },
-   {
-    "word": "HP",
-    "n": 3,
-    "cat": 5,
-    "m": [
-     "Vaporeon",
-     "Wigglytuff",
-     "Snorlax"
-    ]
-   },
-   {
-    "word": "TRI-ATTACK",
-    "n": 2,
-    "cat": 4,
-    "m": [
-     "Porygon",
-     "Dodrio"
-    ]
-   },
-   {
-    "word": "BRUNO",
-    "n": 2,
-    "cat": 4,
-    "m": [
-     "Hitmonchan",
-     "Machamp"
-    ]
-   },
-   {
-    "word": "FIRST",
-    "n": 3,
-    "cat": 4,
-    "m": [
-     "Porygon",
-     "Rhydon",
-     "Bulbasaur"
-    ]
-   }
-  ]
- },
- {
-  "date": "2026-11-29",
-  "pool": "mixed",
-  "clues": [
-   {
-    "word": "TECHNICIAN",
-    "n": 3,
-    "cat": 5,
-    "m": [
-     "Cinccino",
-     "Fezandipiti",
-     "Kricketune"
-    ]
-   },
-   {
-    "word": "FRISK",
-    "n": 2,
-    "cat": 5,
-    "m": [
-     "Munkidori",
-     "Furret"
-    ]
-   },
-   {
-    "word": "MOMOTARO",
-    "n": 3,
-    "cat": 4,
-    "m": [
-     "Munkidori",
-     "Fezandipiti",
-     "Okidogi"
-    ]
-   },
-   {
-    "word": "MUSICIAN",
-    "n": 3,
-    "cat": 3,
-    "m": [
-     "Meloetta",
-     "Kricketune",
-     "Primarina"
-    ]
-   },
-   {
-    "word": "GENDERLESS",
-    "n": 2,
-    "cat": 5,
-    "m": [
-     "Meloetta",
-     "Golett"
-    ]
-   }
-  ]
- },
- {
   "date": "2026-11-30",
   "pool": "gen1",
   "clues": [
@@ -4952,6 +4845,92 @@
      "Lopunny",
      "Diggersby",
      "Azumarill"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2027-01-18",
+  "pool": "gen1",
+  "clues": [
+   {
+    "word": "NORMAL",
+    "n": 2,
+    "cat": 1,
+    "m": [
+     "Fearow",
+     "Pidgey"
+    ]
+   },
+   {
+    "word": "MASCOT",
+    "n": 1,
+    "cat": 3,
+    "m": [
+     "Pikachu"
+    ]
+   },
+   {
+    "word": "WATER",
+    "n": 3,
+    "cat": 1,
+    "m": [
+     "Squirtle",
+     "Seaking",
+     "Krabby"
+    ]
+   },
+   {
+    "word": "GROUND",
+    "n": 3,
+    "cat": 1,
+    "m": [
+     "Sandshrew",
+     "Cubone",
+     "Dugtrio"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2027-01-18",
+  "pool": "mixed",
+  "clues": [
+   {
+    "word": "LEGENDARY",
+    "n": 2,
+    "cat": 1,
+    "m": [
+     "Groudon",
+     "Lugia"
+    ]
+   },
+   {
+    "word": "CANDLE",
+    "n": 1,
+    "cat": 2,
+    "m": [
+     "Litwick"
+    ]
+   },
+   {
+    "word": "FAIRY",
+    "n": 3,
+    "cat": 1,
+    "m": [
+     "Mimikyu",
+     "Dedenne",
+     "Sylveon"
+    ]
+   },
+   {
+    "word": "STARTER",
+    "n": 3,
+    "cat": 1,
+    "m": [
+     "Fuecoco",
+     "Chikorita",
+     "Piplup"
     ]
    }
   ]

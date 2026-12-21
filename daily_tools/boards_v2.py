@@ -2559,3 +2559,38 @@ board("2027-01-17","mixed","Evil",[
          "Klefki":("KEYS",3,"Klefki is the Key Ring Pokémon -- it jingles its collection of keys at attackers."),
          "Greedent":("SQUIRREL",3,"Greedent is a big, greedy squirrel."),
          "Gimmighoul":("CHEST",3,"Gimmighoul hides inside a treasure chest -- or roams about carrying a single coin.")})
+
+# ===== 2027-01-18 Mon : EASY (nightly 2026-12-21) =====
+board("2027-01-18","gen1","Easy",[
+  ("WATER",1,"type:water",["Squirtle","Krabby","Seaking"],"Squirtle, Krabby and Seaking are the board's Water-types -- the tiny turtle starter that squirts water from its mouth, the river crab with big pincers, and the horned goldfish that swims upstream in autumn."),
+  ("GROUND",1,"type:ground",["Sandshrew","Cubone","Dugtrio"],"Sandshrew, Cubone and Dugtrio are the board's Ground-types -- the desert mouse that curls into a ball, the lonely Pokémon that wears its mother's skull, and the three-headed mole that burrows underground."),
+  ("NORMAL",1,"type:normal",["Pidgey","Fearow"],"Pidgey and Fearow are the board's Normal-types (both Normal/Flying) -- the gentle little bird that kicks up sand to hide, and Spearow's big evolution with its long, sharp beak."),
+  ("MASCOT",3,"lore:mascot",["Pikachu"],"Pikachu is the face of the whole Pokémon franchise -- Ash's partner in the anime and the series' official mascot since the 1990s."),
+], exclude=["Raichu","Clefairy","Clefable","Jigglypuff","Eevee","Meowth","Psyduck","Togepi","Nidoran♀","Nidoran♂","Diglett","Marowak","Sandslash","Rattata","Raticate","Snorlax","Spearow","Rhyhorn","Rhydon","Onix","Geodude","Graveler","Golem","Kingler","Goldeen","Blastoise","Wartortle","Munchlax","Nidorino","Nidoking","Paras","Parasect","Rapidash","Ponyta","Metapod","Kakuna","Shellder","Cloyster"],
+  hints={"Squirtle":("SHELL",2,"Squirtle has a round brown shell -- it withdraws into it, then sprays water back at its foe."),
+         "Krabby":("PINCERS",2,"Krabby has two big red pincers it uses to grip and balance."),
+         "Seaking":("HORN",2,"Seaking has a sharp horn on its forehead -- it uses it to bore nests into river stones."),
+         "Sandshrew":("BALL",2,"Sandshrew curls itself up into a tight, spiny ball to protect itself."),
+         "Cubone":("SKULL",2,"Cubone wears the skull of its late mother as a helmet."),
+         "Dugtrio":("MOLE",3,"Dugtrio is a mole-like Pokémon -- three heads that pop up out of the ground together."),
+         "Pidgey":("GUST",3,"Pidgey flaps its wings to kick up a gust of sand, blinding its foe -- Gust is one of the first moves it learns."),
+         "Fearow":("BILL",2,"Fearow has a very long, thin, pointed bill that it uses to pluck prey out of water and soil."),
+         "Pikachu":("CHEEKS",2,"Pikachu stores electricity in the red pouches on its cheeks.")})
+board("2027-01-18","mixed","Easy",[
+  ("FAIRY",1,"type:fairy",["Sylveon","Dedenne","Mimikyu"],"Sylveon, Dedenne and Mimikyu are the board's Fairy-types -- Eevee's ribbon-feelered evolution, the antenna-whiskered electric rodent (Electric/Fairy), and the lonely ghost hiding under a Pikachu costume (Ghost/Fairy)."),
+  ("STARTER",1,"role:starter",["Chikorita","Piplup","Fuecoco"],"All three are first-partner (starter) Pokémon you choose at the start of an adventure: Chikorita in Johto (Gold & Silver), Piplup in Sinnoh (Diamond & Pearl), and Fuecoco in Paldea (Scarlet & Violet)."),
+  ("LEGENDARY",1,"role:legendary",["Groudon","Lugia"],"Groudon and Lugia are both Legendary Pokémon -- Groudon, said to have raised the continents, was the cover star of Ruby, and Lugia, the guardian of the seas, was the cover star of Silver."),
+  ("CANDLE",2,"object:candle",["Litwick"],"Litwick looks just like a little wax candle, with a purple flame burning on top of its head -- the Pokédex warns it lures people in, pretending to be a guiding light."),
+], exclude=sorted(set([n for n,r in FACTS.items() if r["legendary"] or r["mythical"] or any(x.startswith("starter") for x in r.get("role",[]))]+
+    ["Lampent","Chandelure","Sizzlipede","Centiskorch","Charcadet","Ceruledge","Armarouge","Volcarona","Larvesta","Magcargo","Slugma","Ponyta","Rapidash","Cyndaquil","Numel",
+     "Pikachu","Pichu","Mimikyu","Grubbin","Togepi","Togetic","Togekiss","Bayleef","Meganium","Prinplup","Empoleon","Crocalor","Skeledirge","Turtonator","Binacle","Barbaracle","Arctovish","Dracovish","Sharpedo","Carvanha","Walrein","Spheal","Sealeo","Pyukumuku","Wailmer","Wailord","Mantine","Kyogre","Corsola","Lanturn","Chinchou","Tentacruel","Lapras","Dhelmise","Relicanth","Huntail","Gorebyss","Clamperl","Hoppip","Skiploom","Jumpluff","Seedot","Nuzleaf","Shiftry","Leavanny","Sewaddle","Swadloon","Naganadel","Poipole","Nihilego","Buzzwole","Pheromosa","Xurkitree","Celesteela","Kartana","Guzzlord","Stakataka","Blacephalon","Eelektrik","Eelektross","Tynamo"])
+    -{"Chikorita","Piplup","Fuecoco","Groudon","Lugia"}),
+  hints={"Sylveon":("RIBBONS",2,"Sylveon has ribbon-like feelers that it wraps around its Trainer's arm to soothe them."),
+         "Dedenne":("WHISKERS",2,"Dedenne uses its long antenna-like whiskers to send and receive electrical signals."),
+         "Mimikyu":("DISGUISE",3,"Mimikyu hides under a homemade Pikachu disguise -- nobody knows what it looks like underneath."),
+         "Chikorita":("LEAF",2,"Chikorita has a big leaf on top of its head that gives off a sweet aroma."),
+         "Piplup":("PENGUIN",3,"Piplup is a little penguin -- very proud, and it hates accepting food from people."),
+         "Fuecoco":("REPTILE",3,"Fuecoco is a laid-back fire crocodile with a tiny flame on its head."),
+         "Groudon":("CONTINENTS",3,"Groudon's Pokédex says it expanded the land by raising up continents."),
+         "Lugia":("SEAS",3,"Lugia is the 'guardian of the seas', said to sleep in a deep-sea trench."),
+         "Litwick":("WAX",2,"Litwick's body is made of wax, and its flame burns brighter as it absorbs life energy.")})
