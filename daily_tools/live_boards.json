@@ -4841,5 +4841,98 @@
     ]
    }
   ]
+ },
+ {
+  "date": "2027-01-19",
+  "pool": "gen1",
+  "clues": [
+   {
+    "word": "FERRY",
+    "n": 1,
+    "cat": 3,
+    "m": [
+     "Lapras"
+    ]
+   },
+   {
+    "word": "FIGHTING",
+    "n": 2,
+    "cat": 1,
+    "m": [
+     "Mankey",
+     "Machop"
+    ]
+   },
+   {
+    "word": "TONGUE",
+    "n": 2,
+    "cat": 2,
+    "m": [
+     "Haunter",
+     "Lickitung"
+    ]
+   },
+   {
+    "word": "DIGITAL",
+    "n": 1,
+    "cat": 3,
+    "m": [
+     "Porygon"
+    ]
+   },
+   {
+    "word": "BUG",
+    "n": 3,
+    "cat": 1,
+    "m": [
+     "Weedle",
+     "Pinsir",
+     "Caterpie"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2027-01-19",
+  "pool": "mixed",
+  "clues": [
+   {
+    "word": "ELECTRIC",
+    "n": 2,
+    "cat": 1,
+    "m": [
+     "Blitzle",
+     "Emolga"
+    ]
+   },
+   {
+    "word": "HONEY",
+    "n": 2,
+    "cat": 3,
+    "m": [
+     "Teddiursa",
+     "Combee"
+    ]
+   },
+   {
+    "word": "COTTON",
+    "n": 3,
+    "cat": 2,
+    "m": [
+     "Eldegoss",
+     "Swablu",
+     "Jumpluff"
+    ]
+   },
+   {
+    "word": "DRAGON",
+    "n": 2,
+    "cat": 1,
+    "m": [
+     "Noibat",
+     "Frigibax"
+    ]
+   }
+  ]
  }
 ]
