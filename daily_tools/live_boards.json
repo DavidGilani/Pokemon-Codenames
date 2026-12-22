@@ -1,98 +1,5 @@
 [
  {
-  "date": "2026-11-30",
-  "pool": "gen1",
-  "clues": [
-   {
-    "word": "GEM",
-    "n": 2,
-    "cat": 2,
-    "m": [
-     "Persian",
-     "Starmie"
-    ]
-   },
-   {
-    "word": "ROCK",
-    "n": 2,
-    "cat": 1,
-    "m": [
-     "Omanyte",
-     "Geodude"
-    ]
-   },
-   {
-    "word": "GRASS",
-    "n": 3,
-    "cat": 1,
-    "m": [
-     "Exeggcute",
-     "Bellsprout",
-     "Ivysaur"
-    ]
-   },
-   {
-    "word": "ELECTRIC",
-    "n": 2,
-    "cat": 1,
-    "m": [
-     "Pikachu",
-     "Jolteon"
-    ]
-   }
-  ]
- },
- {
-  "date": "2026-11-30",
-  "pool": "mixed",
-  "clues": [
-   {
-    "word": "CANDLE",
-    "n": 1,
-    "cat": 2,
-    "m": [
-     "Litwick"
-    ]
-   },
-   {
-    "word": "FLYING",
-    "n": 2,
-    "cat": 1,
-    "m": [
-     "Hoppip",
-     "Swablu"
-    ]
-   },
-   {
-    "word": "ICE-CREAM",
-    "n": 1,
-    "cat": 2,
-    "m": [
-     "Vanillite"
-    ]
-   },
-   {
-    "word": "DARK",
-    "n": 3,
-    "cat": 1,
-    "m": [
-     "Umbreon",
-     "Sneasel",
-     "Nickit"
-    ]
-   },
-   {
-    "word": "DRAGON",
-    "n": 2,
-    "cat": 1,
-    "m": [
-     "Axew",
-     "Dreepy"
-    ]
-   }
-  ]
- },
- {
   "date": "2026-12-01",
   "pool": "gen1",
   "clues": [
@@ -2547,7 +2454,7 @@
     "n": 2,
     "cat": 3,
     "m": [
-     "Banette",
+     "Stufful",
      "Teddiursa"
     ]
    },

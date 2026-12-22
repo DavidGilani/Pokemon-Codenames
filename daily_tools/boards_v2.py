@@ -1647,14 +1647,14 @@ board("2026-12-25","gen1","Hard",[
 board("2026-12-25","mixed","Hard",[
   ("ROBIN",4,"genus:tiny-robin",["Fletchling"],"Happy Christmas! Like the robin on a Christmas card, Fletchling is officially the 'Tiny Robin Pokémon' -- a cheerful red-breasted bird that sings beautifully."),
   ("TREE",3,"genus:tree",["Trevenant","Snover"],"O Christmas tree! Trevenant is officially the Elder Tree Pokémon (a haunted old tree that controls the forest with its roots), and Snover is the Frosted Tree Pokémon -- a little snow-covered fir that comes down from the mountains in winter."),
-  ("TOYS",3,"lore:toys",["Teddiursa","Banette"],"Toys under the tree: Teddiursa is literally a teddy bear (the Little Bear Pokémon), and the Pokédex says Banette was originally a plush doll that was thrown away -- now it hunts for the child who abandoned it."),
+  ("TOYS",3,"lore:toys",["Teddiursa","Stufful"],"Toys under the tree: Teddiursa is a little teddy bear come to life (its name even starts with 'teddy'), and Stufful looks just like a pink plush bear, with a name that comes from 'stuffed' toy. Careful, though -- the Pokédex says Stufful's flailing arms and legs could knock a pro wrestler sprawling."),
   ("WREATH",2,"sprite:wreath",["Comfey"],"Look at the sprite: Comfey carries a ring of flowers it has woven together -- a little Christmas wreath."),
   ("DESSERT",3,"food:dessert",["Alcremie","Appletun","Swirlix"],"Christmas pudding time: Alcremie is a swirl of whipped cream, Appletun is like a sweet apple pie with a nectar coating, and Swirlix is a ball of fluffy candyfloss."),
-], exclude=sorted(set(abil("Frisk")+["Fletchinder","Talonflame","Pikipek","Starly","Rookidee","Corviknight","Ursaring","Ursaluna","Cubchoo","Beartic","Pancham","Pangoro","Bewear","Stufful","Snorlax","Munchlax","Komala",
-    "Florges","Floette","Flabébé","Shaymin","Lilligant","Bellossom","Slurpuff","Milcery","Dipplin","Hydrapple","Flapple","Applin","Tsareena","Bounsweet","Steenee","Dachsbun","Fidough","Smoliv","Dolliv","Arboliva","Cherubi","Cherrim","Vanillite","Vanillish","Vanilluxe","Polteageist","Sinistea","Sudowoodo","Abomasnow","Phantump","Spoink","Mimikyu","Gothita"])-{"Trevenant","Banette","Snover"}),
+], exclude=sorted(set(abil("Frisk")+["Fletchinder","Talonflame","Pikipek","Starly","Rookidee","Corviknight","Ursaring","Ursaluna","Cubchoo","Beartic","Pancham","Pangoro","Bewear","Banette","Snorlax","Munchlax","Komala",
+    "Florges","Floette","Flabébé","Shaymin","Lilligant","Bellossom","Slurpuff","Milcery","Dipplin","Hydrapple","Flapple","Applin","Tsareena","Bounsweet","Steenee","Dachsbun","Fidough","Smoliv","Dolliv","Arboliva","Cherubi","Cherrim","Vanillite","Vanillish","Vanilluxe","Polteageist","Sinistea","Sudowoodo","Abomasnow","Phantump","Spoink","Mimikyu","Gothita"])-{"Trevenant","Snover"}),
   hints={"Fletchling":("CHIRPS",3,"Fletchling sings a beautiful song but turns fierce if anything enters its territory."),
          "Trevenant":("ROOTS",2,"Trevenant controls other trees using its roots like nerves."),
-         "Banette":("ZIPPER",2,"Banette's mouth is a zipper that keeps its cursed energy sealed in."),
+         "Stufful":("PLUSH",2,"Stufful looks like a soft pink plush bear -- but it hates being cuddled by strangers."),
          "Snover":("SNOWY",3,"Snover lives on snowy mountains and comes down to lower ground when winter arrives."),
          "Teddiursa":("HONEY",3,"Teddiursa licks its paws, which are soaked in honey."),
          "Comfey":("FLOWERS",2,"Comfey picks flowers and weaves them into a garland."),
@@ -2594,3 +2594,40 @@ board("2027-01-18","mixed","Easy",[
          "Groudon":("CONTINENTS",3,"Groudon's Pokédex says it expanded the land by raising up continents."),
          "Lugia":("SEAS",3,"Lugia is the 'guardian of the seas', said to sleep in a deep-sea trench."),
          "Litwick":("WAX",2,"Litwick's body is made of wax, and its flame burns brighter as it absorbs life energy.")})
+
+# ===== 2027-01-19 Tue : MEDIUM (nightly 2026-12-22) =====
+board("2027-01-19","gen1","Medium",[
+  ("BUG",1,"type:bug",["Caterpie","Weedle","Pinsir"],"Caterpie, Weedle and Pinsir are the board's Bug-types -- the little green caterpillar, the hairy grub with a poison stinger on its head, and the stag beetle with huge spiky horns."),
+  ("FIGHTING",1,"type:fighting",["Machop","Mankey"],"Machop and Mankey are the board's Fighting-types -- Machop trains by lifting Gravelers like weights, and Mankey flies into a rage at the slightest thing."),
+  ("TONGUE",2,"sprite:tongue",["Lickitung","Haunter"],"Look at the mouths: Lickitung's sticky tongue is around twice as long as its body, and Haunter's hangs out of its grin -- the Pokédex says being licked by it leaves you shaking until you faint."),
+  ("FERRY",3,"lore:ferry",["Lapras"],"Lapras is Pokémon's living ferry: it's the Transport Pokémon, a gentle soul that loves carrying people across the water on its back."),
+  ("DIGITAL",3,"lore:digital",["Porygon"],"Porygon is the Virtual Pokémon -- the first made entirely out of programming code, so it can slip into a computer and move around in cyberspace."),
+], exclude=["Gastly","Gengar","Ekans","Arbok","Growlithe","Arcanine","Slowpoke","Slowbro","Shellder","Cloyster","Dragonite","Dragonair","Victreebel","Weepinbell","Bellsprout","Blastoise","Wartortle","Squirtle","Gyarados","Pidgeot","Tentacruel","Magnemite","Magneton","Voltorb","Electrode","Mewtwo","Ditto","Hitmonlee","Hitmonchan","Machoke","Machamp","Primeape","Poliwrath","Kabutops","Kabuto","Meowth","Charizard","Dodrio","Rapidash","Tauros"],
+  hints={"Caterpie":("LEAVES",3,"Caterpie has a huge appetite -- it munches through leaves bigger than its own body."),
+         "Weedle":("STINGER",2,"Weedle has a sharp, poisonous stinger on top of its head."),
+         "Pinsir":("BEETLE",3,"Pinsir is a big stag beetle that grips its prey between its two spiky horns."),
+         "Machop":("GYM",3,"Machop never stops working out -- it lifts Gravelers to build up its muscles."),
+         "Mankey":("TANTRUM",3,"Mankey is a furry little ape that can throw a violent tantrum at any moment."),
+         "Lickitung":("SLOBBER",3,"Lickitung licks everything it meets, leaving it covered in sticky slobber."),
+         "Haunter":("SPOOKY",3,"Haunter is a ghost that can slip through walls and lurks in the dark."),
+         "Lapras":("PLESIOSAUR",3,"Lapras looks like a plesiosaur, the long-necked sea reptile, with a shell on its back."),
+         "Porygon":("BLOCKY",2,"Porygon's body is built from flat, blocky polygons, like an early 3D computer model.")})
+board("2027-01-19","mixed","Medium",[
+  ("ELECTRIC",1,"type:electric",["Blitzle","Emolga"],"Blitzle and Emolga are the board's Electric-types -- the zebra foal whose mane flashes with stored lightning, and the flying squirrel that glides from tree to tree, zapping as it goes."),
+  ("DRAGON",1,"type:dragon",["Frigibax","Noibat"],"Frigibax and Noibat are the board's Dragon-types -- Frigibax is a chilly little Dragon/Ice Pokémon with an icy fin on its back, and Noibat is a Flying/Dragon bat with speaker-like ears."),
+  ("COTTON",2,"sprite:cotton",["Swablu","Jumpluff","Eldegoss"],"Look for the white fluff: Swablu (the Cotton Bird Pokémon) has wings like cotton clouds, Jumpluff (the Cottonweed Pokémon) drifts on the wind with its cotton puffs, and Eldegoss (the Cotton Bloom Pokémon) has a big cotton hairdo full of seeds."),
+  ("HONEY",3,"lore:honey",["Teddiursa","Combee"],"Both are mad about honey: Combee spends all day gathering it for its hive, and Teddiursa's paws are always soaked in honey, which it loves to lick."),
+], exclude=sorted(set([n for n,r in FACTS.items() if any(w in json.dumps(r).lower() for w in("honey","cotton","fluffy","dragon"))]+
+    ["Vespiquen","Ursaring","Ursaluna","Heracross","Beedrill","Burmy","Wormadam","Mothim","Beautifly","Dustox","Butterfree","Cutiefly","Ribombee","Cherubi","Cherrim","Munchlax","Snorlax","Pachirisu","Aipom","Ambipom",
+     "Mareep","Flaaffy","Ampharos","Wooloo","Dubwool","Altaria","Whimsicott","Cottonee","Gossifleur","Hoppip","Skiploom","Castform","Cinccino","Swirlix","Slurpuff","Snom","Frosmoth","Volcarona","Furfrou","Alcremie","Shaymin","Sylveon","Cubchoo","Beartic","Pancham","Pangoro",
+     "Gyarados","Charizard","Charmeleon","Aerodactyl","Bagon","Shelgon","Lugia","Tropius","Arctozolt","Dracozolt","Feebas","Milotic","Archeops","Archen","Avalugg","Bergmite","Sceptile","Meganium","Bayleef","Togekiss","Lunatone","Solrock"])
+    -{"Swablu","Jumpluff","Eldegoss","Teddiursa","Combee","Blitzle","Emolga","Frigibax","Noibat"}),
+  hints={"Blitzle":("ZEBRA",3,"Blitzle is a young zebra with a lightning-bolt mane."),
+         "Emolga":("GLIDER",3,"Emolga is a flying squirrel -- it glides on the cape-like membranes under its arms."),
+         "Frigibax":("CHILLY",3,"Frigibax soaks up heat through its dorsal fin and turns it into ice energy."),
+         "Noibat":("EARS",2,"Noibat has enormous round ears that give off ultrasonic waves."),
+         "Swablu":("CLOUDS",2,"Swablu's wings look like two fluffy white clouds."),
+         "Jumpluff":("BREEZE",3,"Jumpluff rides the seasonal winds around the world, scattering its cotton spores."),
+         "Eldegoss":("SEEDS",3,"Eldegoss's cotton fluff is full of nutritious seeds that it spreads on the wind."),
+         "Teddiursa":("CRESCENT",2,"Teddiursa has a crescent-moon marking on its forehead."),
+         "Combee":("HIVE",3,"Combee works in a big colony, bringing everything back to its hive for its queen.")})
