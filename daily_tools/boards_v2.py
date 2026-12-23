@@ -2631,3 +2631,48 @@ board("2027-01-19","mixed","Medium",[
          "Eldegoss":("SEEDS",3,"Eldegoss's cotton fluff is full of nutritious seeds that it spreads on the wind."),
          "Teddiursa":("CRESCENT",2,"Teddiursa has a crescent-moon marking on its forehead."),
          "Combee":("HIVE",3,"Combee works in a big colony, bringing everything back to its hive for its queen.")})
+
+# ===== 2027-01-20 Wed : CHALLENGING (nightly 2026-12-23) =====
+board("2027-01-20","gen1","Challenging",[
+  ("PSYCHIC",1,"type:psychic",["Kadabra","Slowbro","Starmie"],"Kadabra, Slowbro and Starmie are the board's Psychic-types -- Kadabra focuses its powers through a spoon, while Slowbro and Starmie are both part Water and part Psychic."),
+  ("JEWEL",2,"sprite:jewel",["Starmie","Golduck"],"Look for the red gem: Golduck wears one on its forehead, and Starmie has a big, many-sided one -- its core -- right in the middle of its body."),
+  ("TEAM-ROCKET",3,"trainer:team-rocket",["Arbok","Victreebel"],"Prepare for trouble! In the anime, Arbok is Jessie's loyal cobra, and Victreebel is the plant that keeps chomping on James's head."),
+  ("RACE",3,"lore:race",["Ponyta","Dodrio"],"Two of Kanto's great runners. They go head-to-head in the anime's big Pokémon race, where Ash rides a Ponyta against a rival on a Dodrio -- and Ponyta evolves just in time to win."),
+  ("MERMAID",3,"lore:mermaid",["Vaporeon"],"Vaporeon has a fish-like tail and fins, and its Pokédex entry says its long tail is often mistaken for a mermaid's."),
+], exclude=sorted(set([n for n in GEN1 if any(("Rocket" in t or "Giovanni" in t) for t in FACTS[n]["trainer"])]+
+    ["Pikachu","Meowth","Koffing","Weezing","Ekans","Weepinbell","Bellsprout","Lickitung","Growlithe","Arcanine","Magikarp","Gyarados","Nidoking","Nidoqueen","Nidorina","Nidorino",
+     "Rhydon","Rhyhorn","Kangaskhan","Golem","Raticate","Rattata","Zubat","Golbat","Grimer","Muk","Machop","Machamp","Machoke","Kingler","Cloyster","Dugtrio","Diglett","Onix","Pinsir",
+     "Persian","Staryu","Tentacool","Tentacruel","Dragonair","Dratini","Clefairy","Porygon","Psyduck","Ditto","Hitmonlee",
+     "Rapidash","Doduo","Tauros","Jolteon","Electrode","Voltorb","Scyther","Sandslash","Eevee","Pidgeot",
+     "Seel","Dewgong","Lapras","Goldeen","Seaking","Horsea","Seadra"])),
+  hints={"Kadabra":("SPOON",2,"Kadabra holds a silver spoon, which boosts its psychic powers."),
+         "Slowbro":("SHELL",2,"Slowbro has a big spiral shell clamped onto its tail."),
+         "Starmie":("POINTS",2,"Starmie is a purple star with ten points -- two five-armed stars stacked together."),
+         "Golduck":("WEBBED",2,"Golduck has webbed hands and feet, which make it a superb swimmer."),
+         "Arbok":("HOOD",2,"Arbok is a cobra with a scary face pattern on its wide hood."),
+         "Victreebel":("PITCHER",3,"Victreebel is a giant pitcher plant that lures prey into its mouth with a sweet scent."),
+         "Ponyta":("HOOVES",2,"Ponyta's hooves are said to be harder than diamond."),
+         "Dodrio":("HEADS",2,"Dodrio has three heads -- while one sleeps, the others can keep watch."),
+         "Vaporeon":("EEVEELUTION",3,"Vaporeon is one of Eevee's evolutions -- the one you get with a Water Stone.")})
+board("2027-01-20","mixed","Challenging",[
+  ("GRASS",1,"type:grass",["Rillaboom","Lilligant"],"Rillaboom and Lilligant are the board's Grass-types -- Galar's big gorilla with a leafy mane, and the elegant Flowering Pokémon with a bloom on its head."),
+  ("MOHAWK",2,"sprite:mohawk",["Toxtricity","Scrafty"],"Check out the hair: Toxtricity has a spiky punk mohawk, and Scrafty has a tall red one -- its Pokédex entry says the one with the biggest crest gets to lead the gang."),
+  ("BAND",3,"lore:band",["Rillaboom","Toxtricity","Kricketune"],"Put them together and you've got a band: Rillaboom pounds a tree-stump drum, Toxtricity strums its chest like an electric guitar, and Kricketune plays its knife-like arms like a violin."),
+  ("LUSAMINE",3,"trainer:lusamine",["Lilligant","Bewear","Clefable"],"All three are on the team of Lusamine, the Ultra Beast-obsessed president of the Aether Foundation in Pokémon Sun and Moon -- her love of all things pretty and cuddly shows in her choices."),
+  ("SPIDER",3,"arch:spider",["Galvantula","Araquanid"],"Both are based on spiders: Galvantula is a furry electric tarantula, and Araquanid is a diving bell spider, which really does carry a bubble of air underwater."),
+], exclude=sorted(set([n for n,r in FACTS.items() if "spider" in r["arch"] or any("mohawk" in s for s in r["sprite"])]+
+    ["Milotic","Mismagius","Nihilego","Absol",
+     "Spinarak","Ariados","Joltik","Dewpider","Tarountula","Spidops","Surskit","Masquerain","Orbeetle",
+     "Scraggy","Toxel","Loudred","Grimmsnarl","Blitzle","Zebstrika","Flamigo","Quaquaval","Pawmot","Staraptor","Blaziken","Hawlucha","Pawniard","Bisharp","Kingambit","Infernape","Salandit",
+     "Thwackey","Grookey","Kricketot","Exploud","Whismur","Noivern","Noibat","Chimecho","Chingling","Bronzong","Chatot","Meloetta","Jigglypuff","Wigglytuff","Igglybuff",
+     "Primarina","Popplio","Brionne","Obstagoon","Skeledirge","Volbeat","Illumise","Oricorio","Lapras","Altaria","Poliwrath","Hitmontop","Zeraora","Marowak","Perrserker","Politoed","Poliwhirl","Sylveon","Tatsugiri",
+     "Clefairy","Vibrava","Flygon","Squawkabilly","Kommo-o","Hakamo-o","Jangmo-o","Stufful","Swalot","Mabosstiff"])-{"Toxtricity","Scrafty","Galvantula","Araquanid"}),
+  hints={"Rillaboom":("DRUMMER",3,"Rillaboom drums on its tree stump to control the power of its roots."),
+         "Lilligant":("PETALS",2,"Lilligant has a big red-orange flower on top of its head."),
+         "Toxtricity":("PUNK",3,"Toxtricity is the Punk Pokémon -- bad attitude and all."),
+         "Scrafty":("HOODLUM",3,"Scrafty is the Hoodlum Pokémon -- it hangs around in a gang and headbutts trespassers."),
+         "Kricketune":("MOUSTACHE",2,"Kricketune looks as if it has a long, curly moustache."),
+         "Bewear":("HUG",3,"Bewear loves to hug its friends -- with enough strength to crush their bones."),
+         "Clefable":("LUNAR",3,"Clefable is a shy fairy, said to come out to quiet lakes on moonlit nights."),
+         "Galvantula":("WEBS",3,"Galvantula traps its prey in electrically charged webs."),
+         "Araquanid":("HELMET",2,"Araquanid wears a big bubble of water over its head like a diver's helmet.")})

@@ -1,98 +1,5 @@
 [
  {
-  "date": "2026-12-01",
-  "pool": "gen1",
-  "clues": [
-   {
-    "word": "BRUNO",
-    "n": 1,
-    "cat": 3,
-    "m": [
-     "Hitmonlee"
-    ]
-   },
-   {
-    "word": "HORN",
-    "n": 3,
-    "cat": 2,
-    "m": [
-     "Seaking",
-     "Rapidash",
-     "Nidoking"
-    ]
-   },
-   {
-    "word": "SELF-DESTRUCT",
-    "n": 2,
-    "cat": 4,
-    "m": [
-     "Electrode",
-     "Graveler"
-    ]
-   },
-   {
-    "word": "SABRINA",
-    "n": 2,
-    "cat": 3,
-    "m": [
-     "Mr. Mime",
-     "Alakazam"
-    ]
-   },
-   {
-    "word": "KITSUNE",
-    "n": 1,
-    "cat": 5,
-    "m": [
-     "Ninetales"
-    ]
-   }
-  ]
- },
- {
-  "date": "2026-12-01",
-  "pool": "mixed",
-  "clues": [
-   {
-    "word": "POKEBALL",
-    "n": 2,
-    "cat": 2,
-    "m": [
-     "Amoonguss",
-     "Foongus"
-    ]
-   },
-   {
-    "word": "NURSE",
-    "n": 2,
-    "cat": 3,
-    "m": [
-     "Audino",
-     "Blissey"
-    ]
-   },
-   {
-    "word": "STEEL",
-    "n": 3,
-    "cat": 1,
-    "m": [
-     "Varoom",
-     "Klefki",
-     "Tinkatink"
-    ]
-   },
-   {
-    "word": "BUG",
-    "n": 2,
-    "cat": 1,
-    "m": [
-     "Nymble",
-     "Dewpider"
-    ]
-   }
-  ]
- },
- {
   "date": "2026-12-02",
   "pool": "gen1",
   "clues": [
@@ -4931,6 +4838,110 @@
     "m": [
      "Noibat",
      "Frigibax"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2027-01-20",
+  "pool": "gen1",
+  "clues": [
+   {
+    "word": "TEAM-ROCKET",
+    "n": 2,
+    "cat": 3,
+    "m": [
+     "Victreebel",
+     "Arbok"
+    ]
+   },
+   {
+    "word": "PSYCHIC",
+    "n": 3,
+    "cat": 1,
+    "m": [
+     "Kadabra",
+     "Starmie",
+     "Slowbro"
+    ]
+   },
+   {
+    "word": "JEWEL",
+    "n": 2,
+    "cat": 2,
+    "m": [
+     "Golduck",
+     "Starmie"
+    ]
+   },
+   {
+    "word": "MERMAID",
+    "n": 1,
+    "cat": 3,
+    "m": [
+     "Vaporeon"
+    ]
+   },
+   {
+    "word": "RACE",
+    "n": 2,
+    "cat": 3,
+    "m": [
+     "Ponyta",
+     "Dodrio"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2027-01-20",
+  "pool": "mixed",
+  "clues": [
+   {
+    "word": "LUSAMINE",
+    "n": 3,
+    "cat": 3,
+    "m": [
+     "Bewear",
+     "Lilligant",
+     "Clefable"
+    ]
+   },
+   {
+    "word": "GRASS",
+    "n": 2,
+    "cat": 1,
+    "m": [
+     "Rillaboom",
+     "Lilligant"
+    ]
+   },
+   {
+    "word": "BAND",
+    "n": 3,
+    "cat": 3,
+    "m": [
+     "Rillaboom",
+     "Kricketune",
+     "Toxtricity"
+    ]
+   },
+   {
+    "word": "MOHAWK",
+    "n": 2,
+    "cat": 2,
+    "m": [
+     "Toxtricity",
+     "Scrafty"
+    ]
+   },
+   {
+    "word": "SPIDER",
+    "n": 2,
+    "cat": 3,
+    "m": [
+     "Araquanid",
+     "Galvantula"
     ]
    }
   ]
