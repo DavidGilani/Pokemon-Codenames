@@ -68,7 +68,7 @@ const $all = (sel, root = document) => Array.from(root.querySelectorAll(sel));
 function showScreen(name) {
   $all(".screen").forEach((el) => el.classList.remove("active"));
   $(`#screen-${name}`).classList.add("active");
-  if (name === "landing") { renderLandingStreaks(); _refreshPokedexCount(); _maybeShowSavePrompt(); }
+  if (name === "landing") { renderLandingStreaks(); _refreshPokedexCount(); _maybeShowSavePrompt(); _refreshEvilCta(); }
   _applySeasonalEffect();
 }
 
@@ -1797,14 +1797,16 @@ function dailyDifficulty(clues) {
 // Deep-link suffix for each daily pool, so a finished puzzle can be shared:
 // ?daily=1 (Gen I) and ?daily=all (mixed / all generations).
 function dailyParam(pool) { return pool === "gen1" ? "1" : "all"; }
+function _isEvil() { return daily.pool === "evil"; }
 function poolFromParam(v) { return v === "1" ? "gen1" : v === "all" ? "mixed" : null; }
 function dailyUrl(pool) {
   // Share via the /d/ path (served by api/share.js) so the link unfurls with a
   // per-day preview card; it redirects real browsers into the SPA at ?daily=…
+  if (pool === "evil") return `${window.location.origin}/?evil=1`;
   return `${window.location.origin}/d/${dailyParam(pool)}`;
 }
 function setDailyUrl(pool) {
-  try { history.replaceState(null, "", `${window.location.pathname}?daily=${dailyParam(pool)}`); } catch {}
+  try { history.replaceState(null, "", `${window.location.pathname}?${pool === "evil" ? "evil=1" : `daily=${dailyParam(pool)}`}`); } catch {}
 }
 function clearDailyUrl() {
   try { history.replaceState(null, "", window.location.pathname); } catch {}
@@ -1864,7 +1866,7 @@ async function _seedStreaksFromServer() {
 }
 
 function _updateDailyStreak() {
-  if (daily.practice || daily.qa || !daily.date || !daily.pool) return; // tutorial/QA never count
+  if (daily.practice || daily.qa || _isEvil() || !daily.date || !daily.pool) return; // tutorial/QA/bonus boards never count
   const s = _getStreak(daily.pool);
   if (s.lastDate === daily.date) return; // this date already counted (e.g. re-finish)
   const won = daily.outcome === "win";
@@ -1914,7 +1916,7 @@ function _pruneDailyProgress() {
   try {
     for (let i = localStorage.length - 1; i >= 0; i--) {
       const k = localStorage.key(i);
-      if (k && k.startsWith(DAILY_KEY_PREFIX)) {
+      if (k && k.startsWith(DAILY_KEY_PREFIX) && !k.endsWith(":evil")) { // bonus boards are kept
         const d = k.slice(DAILY_KEY_PREFIX.length).split(":")[0];
         if (d && daily.date && d < daily.date) localStorage.removeItem(k);
       }
@@ -1939,9 +1941,11 @@ function dailyResumeTimer() {
 }
 
 function initDaily() {
+  $("#go-evil-btn").addEventListener("click", openEvil);
+  $("#evil-back-btn").addEventListener("click", () => { clearDailyUrl(); showScreen("landing"); });
   $("#daily-gen1-btn").addEventListener("click", () => startDaily("gen1"));
   $("#daily-mixed-btn").addEventListener("click", () => startDaily("mixed"));
-  $("#daily-exit-btn").addEventListener("click", () => { _closeNotePalette(); if (tutorial.active) logDailyEvent("tutorial_exit"); endCoach(); dailyPauseTimer(); daily.qa = false; daily.qaQueue = []; daily.qaIndex = 0; clearDailyUrl(); showScreen("landing"); });
+  $("#daily-exit-btn").addEventListener("click", () => { _closeNotePalette(); if (tutorial.active) logDailyEvent("tutorial_exit"); endCoach(); dailyPauseTimer(); daily.qa = false; daily.qaQueue = []; daily.qaIndex = 0; if (_isEvil() && !daily.practice) { openEvil(); return; } clearDailyUrl(); showScreen("landing"); });
   $("#daily-hint-btn").addEventListener("click", dailyRequestHint);
   $("#daily-tutorial-btn").addEventListener("click", () => startPractice(daily.pool));
   // Daily welcome pop-up
@@ -1965,7 +1969,7 @@ function initDaily() {
   $("#dshare-text").addEventListener("click", dailyShareText);
   $("#dshare-other").addEventListener("click", () => {
     closeDailyShareModal();
-    startDaily(daily.pool === "gen1" ? "mixed" : "gen1");
+    if (_isEvil()) openEvil(); else startDaily(daily.pool === "gen1" ? "mixed" : "gen1");
   });
   $("#dshare-close").addEventListener("click", closeDailyShareModal);
   $("#dshare-pokedex").addEventListener("click", () => { closeDailyShareModal(); openPokedex(daily.pool === "gen1" ? "gen1" : "all"); });
@@ -1976,7 +1980,7 @@ function initDaily() {
 
 function _dailyReset() {
   daily.theme = null; daily._themeKey = null;
-  daily.tiles = []; daily.clues = []; daily.revealedHints = []; daily.newCatches = null;
+  daily.tiles = []; daily.clues = []; daily.revealedHints = []; daily.newCatches = null; daily.evilGems = null;
   daily.revealed = {}; daily.bluesFound = 0; daily.mistakes = 0; daily.hintsUsed = 0;
   daily.shownHintIdx = []; daily.noMoreHints = false;
   daily.startedAt = null; daily.finished = false; daily.outcome = null;
@@ -2060,7 +2064,7 @@ function showDailyWelcome(pool, begin) {
   if (!modal) { begin(); return; } // safety: no modal → just start
   const diff = dailyDifficulty(daily.clues);
   const poolLabel = pool === "gen1" ? "Gen I" : "All-gens";
-  $("#dwelcome-date").textContent = `${poolLabel} daily · ${_dailyDateTitle()}`;
+  $("#dwelcome-date").textContent = _isEvil() ? `😈 ${_evilTitle()} · up to ${EVIL_GEMS_CLEAN} 💎` : `${poolLabel} daily · ${_dailyDateTitle()}`;
   $("#dwelcome-diff").innerHTML = `Difficulty: <span class="daily-diff diff-${diff.cls}">${diff.label}</span>`;
   _renderWelcomeTheme();
   modal.classList.remove("hidden");
@@ -2179,13 +2183,16 @@ function tutorialOnReveal(colour) {
 }
 
 async function startDaily(pool, opts = {}) {
+  const evil = pool === "evil";
   try {
     closeDailyWelcome(); endCoach();
     try { await ensureAuth(); } catch (e) { console.error(e); } // may fail offline; carry on
     let date = null, tiles = null, sealed = null, cluesOnline = null;
     // Preferred path: get the whole puzzle "sealed" so it can be played offline.
     try {
-      const { data, error } = await sb.rpc("get_daily_full", { p_pool: pool });
+      const { data, error } = evil
+        ? await sb.rpc("get_evil_puzzle", { p_date: opts.date })
+        : await sb.rpc("get_daily_full", { p_pool: pool });
       if (error) throw error;
       const row = data && data[0];
       if (row) {
@@ -2195,7 +2202,7 @@ async function startDaily(pool, opts = {}) {
       }
     } catch (e) { console.error(e); }
     // Fallback: older DB without get_daily_full → colour-hidden online mode.
-    if (!date) {
+    if (!date && !evil) {
       try {
         const { data, error } = await sb.rpc("get_daily_puzzle", { p_pool: pool });
         if (error) throw error;
@@ -2210,10 +2217,10 @@ async function startDaily(pool, opts = {}) {
     // Last resort: fully offline at load – resume the most recent saved puzzle
     // for this pool if we cached its sealed blob earlier.
     if (!date) {
-      const s = _latestSavedForPool(pool);
+      const s = evil ? _loadDailyProgress(opts.date, pool) : _latestSavedForPool(pool);
       if (s) { date = s.date; sealed = s.sealed; }
     }
-    if (!date) { toast("No daily puzzle available yet – check back soon."); return; }
+    if (!date) { toast(evil ? "Couldn't load that board – check your connection." : "No daily puzzle available yet – check back soon."); return; }
 
     _dailyReset();
     daily.pool = pool;
@@ -2264,7 +2271,7 @@ async function startDaily(pool, opts = {}) {
     }
 
     // Missed yesterday (or lost it) with a streak worth saving? Offer gems first.
-    if (!opts.skipStreakOffer) await _maybeOfferStreakSave(pool);
+    if (!opts.skipStreakOffer && !evil) await _maybeOfferStreakSave(pool);
 
     // Fresh start. Actually beginning the attempt (timer + logging) is deferred
     // to begin() so we can first show the welcome pop-up (Start / tutorial).
@@ -2321,6 +2328,7 @@ async function showQaOverview() {
     const { data } = await sb.rpc("list_daily_themes", { p_from: _todayStr(), p_to: _todayStr(QA_WINDOW_DAYS) });
     _qaThemes = {}; (data || []).forEach((t) => (_qaThemes[t.theme_date] = t));
   } catch (_) { _qaThemes = {}; }
+  loadQaEvil();
   showScreen("qa");
   let tab = "boards"; try { tab = localStorage.getItem("pc_qa_tab") || "boards"; } catch (_) {}
   _qaShowPanel(tab);
@@ -2371,7 +2379,7 @@ async function loadQaComments() {
   const olderCount = rows.filter((r) => !isRecent(r)).length;
   const shown = _qaShowOlderComments ? rows : rows.filter(isRecent);
   const items = shown.map((r) => `<div class="qa-cmt ${r.status === "hidden" ? "qa-cmt-hidden" : ""}">
-      <div class="qa-cmt-meta">${escapeHtml(r.puzzle_date)} · ${r.pool === "gen1" ? "Gen I" : "All-gens"} ·
+      <div class="qa-cmt-meta">${r.pool === "evil" ? _evilTitle(r.puzzle_date) : `${escapeHtml(r.puzzle_date)} · ${r.pool === "gen1" ? "Gen I" : "All-gens"}`} ·
         <strong>${escapeHtml(r.username)}</strong> · ${_cmtAgo(r.created_at)}
         ${r.status === "hidden" ? `<span class="qa-cmt-flag">Hidden${r.report_count ? ` · ${r.report_count} report${r.report_count === 1 ? "" : "s"}` : ""}</span>` : ""}
       </div>
@@ -2512,7 +2520,7 @@ function renderQaStats(s, comp, feat) {
   }).join("");
 
   const poolRows = pools.map((p) => `<tr>
-      <td>${p.pool === "gen1" ? "Gen I" : "All-gens"}</td><td>${p.users}</td>
+      <td>${p.pool === "evil" ? "Evil Dozen" : p.pool === "gen1" ? "Gen I" : "All-gens"}</td><td>${p.users}</td>
       <td>${p.completed}</td><td>${_pct(p.wins, p.completed)}%</td>
     </tr>`).join("");
 
@@ -2657,6 +2665,11 @@ async function startQaSequence(date, pool) {
     .map((r) => ({ date: r.puzzle_date, pool: r.pool }));
   let idx = blues.findIndex((b) => b.date === date && b.pool === pool);
   if (idx < 0) { blues.unshift({ date, pool }); idx = 0; }
+  if (pool === "evil") { // run through the untested evil boards instead
+    blues.length = 0;
+    _qaEvil.filter((b) => b.status === "blue").forEach((b) => blues.push({ date: b.date, pool }));
+    idx = Math.max(0, blues.findIndex((b) => b.date === date));
+  }
   daily.qaQueue = blues;
   daily.qaIndex = idx;
   await qaLoadCurrent();
@@ -2778,7 +2791,7 @@ function renderDaily() {
   _ensureDailyTheme();
   _renderDailyThemeBanner();
   _applySeasonalEffect();
-  const poolLabel = daily.pool === "gen1" ? "Gen I" : "All generations";
+  const poolLabel = _isEvil() ? _evilTitle() : daily.pool === "gen1" ? "Gen I" : "All generations";
   const diff = dailyDifficulty(daily.clues);
   // Un-hide the play elements in case a prior view hid them.
   ["#daily-statbar", "#daily-clues", "#daily-board"].forEach((sel) => {
@@ -2790,16 +2803,16 @@ function renderDaily() {
   if (daily.qaView) {
     $("#daily-play-title").innerHTML =
       `Viewing · ${poolLabel} <span class="daily-diff diff-${diff.cls}">${diff.label}</span>`;
-    $("#daily-play-sub").textContent = `${daily.date} – read-only preview.`;
+    $("#daily-play-sub").textContent = `${_isEvil() ? "" : `${daily.date} – `}read-only preview.`;
   } else if (daily.qa) {
     $("#daily-play-title").innerHTML =
       `QA ${daily.qaIndex + 1}/${daily.qaQueue.length} · ${poolLabel} `
       + `<span class="daily-diff diff-${diff.cls}">${diff.label}</span>`;
-    $("#daily-play-sub").textContent = `${daily.date} – play it, then rate it.`;
+    $("#daily-play-sub").textContent = `${_isEvil() ? "" : `${daily.date} – `}play it, then rate it.`;
   } else {
     $("#daily-play-title").innerHTML = daily.practice
       ? `Test game <span class="daily-diff diff-example">Example</span>`
-      : `Daily puzzle – ${poolLabel} <span class="daily-diff diff-${diff.cls}">${diff.label}</span>`;
+      : `${_isEvil() ? "😈" : "Daily puzzle –"} ${poolLabel} <span class="daily-diff diff-${diff.cls}">${diff.label}</span>`;
     $("#daily-play-sub").textContent = daily.practice
       ? `A quick example to learn the ropes – nothing here is saved or shared.`
       : (daily.date ? `Find all 9 blue Pokémon. 5 strikes and you're out.` : "");
@@ -3198,7 +3211,8 @@ async function dailyFinish(outcome) {
         _pokedexCache = null;
       } catch (err) { console.error(err); }
     }
-    if (!daily.practice && !daily.qa) _creditReferrer();
+    if (outcome === "win" && _isEvil() && !daily.qa) daily.evilGems = await _claimEvil(daily.attemptId);
+    if (!daily.practice && !daily.qa && !_isEvil()) _creditReferrer();
   }
   _updateDailyStreak();  // bump this pool's day streak (once per date)
   _saveDailyProgress();  // remember completion on this device
@@ -3263,7 +3277,7 @@ function renderDailyResult() {
   if (daily.qaView) {
     el.innerHTML = `
       <div class="daily-result-title">Board preview</div>
-      <div class="daily-result-line">${daily.pool === "gen1" ? "Gen I" : "All-gens"} · ${daily.date}</div>
+      <div class="daily-result-line">${_isEvil() ? _evilTitle() : `${daily.pool === "gen1" ? "Gen I" : "All-gens"} · ${daily.date}`}</div>
       ${answersHtml}
       <div class="daily-result-btns">
         <button class="btn btn-primary" id="qa-back-btn">← Back to QA overview</button>
@@ -3336,7 +3350,10 @@ function renderDailyResult() {
   const st = _getStreak(daily.pool);
   const poolName = daily.pool === "gen1" ? "Gen I" : "All-gens";
   let streakHtml = "";
-  if (st.current >= 1) {
+  if (_isEvil()) {
+    const g = _evilGemText();
+    streakHtml = g ? `<div class="daily-streak">${g}</div>` : "";
+  } else if (st.current >= 1) {
     // Solved today – show the running win streak.
     streakHtml = `<div class="daily-streak">🔥 ${poolName} win streak: <strong>${st.current}</strong>`
       + `${st.best > st.current ? ` <span class="ds-best">· best ${st.best}</span>` : ""}`
@@ -3359,7 +3376,7 @@ function renderDailyResult() {
     ${daily.rating ? _dailyRateFollow(daily.rating) : ""}
     <div class="daily-result-btns">
       <button class="btn btn-share" id="daily-share-btn">${escapeHtml(_shareNudge().button)}</button>
-      <button class="btn btn-ghost" id="daily-other-btn">Play the ${daily.pool === "gen1" ? "All-gens" : "Gen I"} puzzle</button>
+      <button class="btn btn-ghost" id="daily-other-btn">${_isEvil() ? "😈 More evil boards" : `Play the ${daily.pool === "gen1" ? "All-gens" : "Gen I"} puzzle`}</button>
       <button class="btn btn-ghost" id="daily-home-btn">Home</button>
     </div>
     <div class="daily-comments" id="daily-comments"></div>`;
@@ -3369,7 +3386,7 @@ function renderDailyResult() {
     const sh = $("#daily-share-btn"); if (sh) sh.classList.add("share-pulse");
   }
   $("#daily-share-btn").addEventListener("click", dailyShare);
-  $("#daily-other-btn").addEventListener("click", () => startDaily(daily.pool === "gen1" ? "mixed" : "gen1"));
+  $("#daily-other-btn").addEventListener("click", () => _isEvil() ? openEvil() : startDaily(daily.pool === "gen1" ? "mixed" : "gen1"));
   $("#daily-home-btn").addEventListener("click", () => { clearDailyUrl(); showScreen("landing"); });
   $all(".daily-rate", el).forEach((b) => b.addEventListener("click", () => dailyRate(b.dataset.rate)));
 }
@@ -3396,7 +3413,7 @@ function _themeBannerHtml(t) {
 }
 // Fetch this board's theme once per (date, pool); re-render when it arrives.
 function _ensureDailyTheme() {
-  if (daily.practice || !daily.date || daily.date === "practice" || !daily.pool) {
+  if (daily.practice || _isEvil() || !daily.date || daily.date === "practice" || !daily.pool) {
     daily.theme = null; daily._themeKey = null; return;
   }
   const key = `${daily.date}:${daily.pool}`;
@@ -3496,7 +3513,7 @@ async function renderDailyComments() {
     ? `<div class="dc-note">Thanks for sharing your thoughts! ✨</div>`
     : `<div class="dc-form">
         <input type="text" id="dc-name" maxlength="20" placeholder="Name (optional – blank = anonymous)" value="${escapeHtml(savedName)}" />
-        <textarea id="dc-body" maxlength="280" rows="3" placeholder="How did you find today's board? Be kind – only finishers can see these."></textarea>
+        <textarea id="dc-body" maxlength="280" rows="3" placeholder="How did you find ${_isEvil() ? "this" : "today's"} board? Be kind – only finishers can see these."></textarea>
         <div class="dc-form-row">
           <span class="dc-count" id="dc-count">0/280</span>
           <button class="btn btn-primary btn-mini" id="dc-post">Post comment</button>
@@ -3563,7 +3580,10 @@ function _dailyRateFollow(rating) {
   const easy = rating === "way_too_easy" || rating === "slightly_easy";
   const hard = rating === "way_too_hard" || rating === "slightly_hard";
   let msg;
-  if (easy && isSunday) {
+  if (_isEvil()) {
+    msg = easy ? "Too easy?! 😳 Then the rest of the Evil Dozen is waiting for you."
+      : hard ? "They're meant to hurt! 😈 Know a real Pokémon expert? Send it their way 👇" : "Thanks for the feedback! 🙌";
+  } else if (easy && isSunday) {
     msg = "That was Sunday's <strong>Evil</strong> puzzle – the toughest of the week. Nicely done! 💪";
   } else if (easy) {
     msg = "Too easy? 📈 The dailies get tougher as the week goes on – come back tomorrow for a harder one.";
@@ -3610,6 +3630,7 @@ function _dailyDateTitle() {
 // time, hints, streak) and adds the emoji trail as a spoiler-free visual line.
 function _dailyShareText(includeUrl) {
   const time = fmtClock(dailyElapsedSecs());
+  const evil = _isEvil();
   const poolLabel = daily.pool === "gen1" ? "Gen I" : "All gens";
   const diff = dailyDifficulty(daily.clues);
   const WD = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];
@@ -3629,13 +3650,13 @@ function _dailyShareText(includeUrl) {
     ? `💡 ${daily.hintsUsed} hint${daily.hintsUsed === 1 ? "" : "s"}`
     : `🚫 no hints`;
   const lines = [
-    daily.theme ? `${daily.theme.emoji} Pokémon Codenames – ${daily.theme.name} Daily 🧩` : `Pokémon Codenames – Daily 🧩`,
-    `${poolLabel} · ${diff.label}${dateLabel ? ` · ${dateLabel}` : ""}`,
+    evil ? `Pokémon Codenames – ${_evilTitle()} 😈` : daily.theme ? `${daily.theme.emoji} Pokémon Codenames – ${daily.theme.name} Daily 🧩` : `Pokémon Codenames – Daily 🧩`,
+    ...(evil ? [] : [`${poolLabel} · ${diff.label}${dateLabel ? ` · ${dateLabel}` : ""}`]),
     ...(trail ? [trail + (hitAssassin ? "💀" : "")] : []),
     outcome,
     `⏱ ${time}`,
     hintsLine,
-    ...(st.current >= 1 ? [`🔥 ${st.current}-day win streak`] : []),
+    ...(st.current >= 1 && !evil ? [`🔥 ${st.current}-day win streak`] : []),
     `Can you beat it? 👇`,
   ];
   if (includeUrl) lines.push(_withRef(dailyUrl(daily.pool)));
@@ -3655,12 +3676,12 @@ function openDailyShareModal() {
   if (!modal) return;
   const time = fmtClock(dailyElapsedSecs());
   const diff = dailyDifficulty(daily.clues);
-  $("#dshare-title").textContent = `${daily.theme ? daily.theme.emoji + " " : ""}${_dailyDateTitle()} (${diff.label})`;
+  $("#dshare-title").textContent = `${daily.theme ? daily.theme.emoji + " " : ""}${_isEvil() ? `😈 ${_evilTitle()}` : `${_dailyDateTitle()} (${diff.label})`}`;
   _renderTrailDom($("#dshare-visual"));
 
   const poolName = daily.pool === "gen1" ? "Gen I" : "All-gens";
   if (daily.outcome === "win") {
-    $("#dshare-caption").textContent = daily.mistakes === 0 ? "Perfect solve!" : `${poolName} solved`;
+    $("#dshare-caption").textContent = daily.mistakes === 0 ? "Perfect solve!" : _isEvil() ? "Evil board solved!" : `${poolName} solved`;
     $("#dshare-headline").textContent = `Solved in ${time}`;
     $("#dshare-sub").textContent =
       `${daily.mistakes === 0 ? "No mistakes" : `${daily.mistakes} mistake${daily.mistakes === 1 ? "" : "s"}`}`
@@ -3690,17 +3711,20 @@ function openDailyShareModal() {
       catchEl.textContent = parts.join(" · ");
       catchEl.hidden = false;
     } else if (daily.outcome === "win" && Array.isArray(daily.newCatches)) {
-      catchEl.textContent = "📕 Today's Pokémon all got away – extra clues pointed to each of them.";
+      catchEl.textContent = "📕 These Pokémon all got away – extra clues pointed to each of them.";
       catchEl.hidden = false;
     } else if (daily.outcome !== "win") {
-      catchEl.textContent = "📕 Today's Pokémon got away – win tomorrow to catch them!";
+      catchEl.textContent = _isEvil() ? "📕 These Pokémon got away." : "📕 Today's Pokémon got away – win tomorrow to catch them!";
       catchEl.hidden = false;
     } else catchEl.hidden = true;
   }
 
   const st = _getStreak(daily.pool);
   const streakEl = $("#dshare-streak");
-  if (st.current >= 1) {
+  if (_isEvil()) {
+    streakEl.innerHTML = _evilGemText();
+    streakEl.hidden = !streakEl.innerHTML;
+  } else if (st.current >= 1) {
     streakEl.innerHTML = `🔥 ${poolName} win streak: <strong>${st.current}</strong>`
       + (st.best > st.current ? ` · best ${st.best}` : "");
     streakEl.hidden = false;
@@ -3713,7 +3737,7 @@ function openDailyShareModal() {
   // "Play the other puzzle" – jump straight to the opposite pool.
   const other = daily.pool === "gen1" ? "mixed" : "gen1";
   const otherBtn = $("#dshare-other");
-  if (otherBtn) otherBtn.textContent = `Play the ${other === "gen1" ? "Gen I" : "All-gens"} puzzle`;
+  if (otherBtn) otherBtn.textContent = _isEvil() ? "😈 More evil boards" : `Play the ${other === "gen1" ? "Gen I" : "All-gens"} puzzle`;
   modal.classList.remove("hidden");
 }
 
@@ -3734,9 +3758,134 @@ async function _fillDailyRank() {
     else if (frac <= 0.25) html = "🥈 Your time is in the <strong>top 25%</strong> today";
     else if (frac <= 0.50) html = "👏 Your time is in the <strong>top half</strong> today";
     if (!html) return;
+    if (_isEvil()) html = html.replace(" so far today", " so far on this board").replace(" today", " on this board");
     el.innerHTML = html;
     el.hidden = false;
   } catch (_) { /* offline – just leave it out */ }
+}
+
+// ============================================================================
+// The Evil Dozen – 12 bonus boards, playable any time until the event closes
+// (app_config.evil_ends). They run on the daily engine as pool "evil"; `date` is
+// a stand-in (2020-01-01..12) whose day is the board number. One go per board,
+// gems for each solve (paid once, server-side). They never touch streaks.
+// ============================================================================
+const EVIL_GEMS = 15, EVIL_GEMS_CLEAN = 25, EVIL_GEMS_ALL = 100;
+let _evil = null, _qaEvil = [];
+function _evilNo(date) { return Number(String(date || daily.date || "").slice(-2)) || "?"; }
+function _evilTitle(date) { return `Evil Dozen #${_evilNo(date)}`; }
+
+async function _loadEvil() {
+  try {
+    const { data, error } = await sb.rpc("list_evil");
+    if (error) throw error;
+    _evil = data && (data.boards || []).length ? data : null;
+  } catch (err) { console.error(err); }
+  return _evil;
+}
+async function _claimEvil(attemptId) {
+  if (!attemptId) return null;
+  try {
+    const { data, error } = await sb.rpc("claim_evil_gems", { p_id: attemptId });
+    if (error) throw error;
+    if (data && _gemStatus) _gemStatus.balance = data.balance;
+    return data || null;
+  } catch (err) { console.error(err); return null; }
+}
+function _evilGemText() {
+  if (daily.outcome !== "win" || !daily.evilGems || !daily.evilGems.gems) return "";
+  return `💎 <strong>+${daily.evilGems.gems} gems</strong>${daily.evilGems.bonus ? ` and <strong>+${daily.evilGems.bonus}</strong> for solving all 12! 👑` : ""}`;
+}
+// A board solved here while offline: send the result now, then claim its gems.
+async function _evilSendUnsaved() {
+  let sent = false;
+  for (const b of (_evil && _evil.boards) || []) {
+    const s = b.outcome ? null : _loadDailyProgress(b.date, "evil");
+    if (!s || !s.finished || !s.outcome) continue;
+    try {
+      let id = s.attemptId;
+      if (!id) {
+        const { data } = await sb.rpc("daily_start_attempt", { p_date: b.date, p_pool: "evil" });
+        id = data;
+      }
+      if (!id) continue;
+      const { error } = await sb.rpc("daily_finish_attempt", {
+        p_id: id, p_outcome: s.outcome, p_blues: s.bluesFound, p_mistakes: s.mistakes,
+        p_hints: s.hintsUsed, p_duration: s.elapsedMs, p_taps: s.taps,
+      });
+      if (error) continue;
+      s.attemptId = id;
+      try { localStorage.setItem(_dailyKey(b.date, "evil"), JSON.stringify(s)); } catch {}
+      if (s.outcome === "win") await _claimEvil(id);
+      sent = true;
+    } catch (_) { /* still offline */ }
+  }
+  if (sent) await _loadEvil();
+}
+
+// Homepage card: only there while the event is on.
+async function _refreshEvilCta() {
+  const el = $("#evil-cta"); if (!el) return;
+  await _loadEvil();
+  const on = !!(_evil && _evil.open);
+  el.classList.toggle("hidden", !on);
+  if (!on) return;
+  const solved = _evil.boards.filter((b) => b.outcome === "win").length;
+  const days = Math.ceil((new Date(_evil.ends) - Date.now()) / 864e5);
+  $("#evil-cta-count").textContent = `${solved}/${_evil.boards.length} solved`
+    + `${_evil.gems ? ` · ${_evil.gems} 💎 won` : ""} · ${days <= 1 ? "last day!" : `${days} days left`}`;
+}
+
+async function openEvil() {
+  showScreen("evil");
+  window.scrollTo(0, 0);
+  try { history.replaceState(null, "", `${window.location.pathname}?evil=1`); } catch {}
+  const grid = $("#evil-grid"), sum = $("#evil-summary");
+  if (!_evil) grid.innerHTML = `<div class="qa-stats-loading">Loading…</div>`;
+  await _loadEvil();
+  if (_evil && _evil.open) await _evilSendUnsaved();
+  if (!_evil || !_evil.open) {
+    grid.innerHTML = "";
+    sum.textContent = _evil ? "The Evil Dozen has finished – thanks for playing!" : "Couldn't load the boards – check your connection and try again.";
+    return;
+  }
+  const solved = _evil.boards.filter((b) => b.outcome === "win").length;
+  sum.innerHTML = `<strong>${solved}/${_evil.boards.length}</strong> solved · <strong>${_evil.gems}</strong> 💎 won`;
+  grid.innerHTML = _evil.boards.map((b) => {
+    const local = _loadDailyProgress(b.date, "evil");
+    const out = b.outcome || (local && local.finished ? local.outcome : null);
+    const cls = out === "win" ? "won" : out ? "lost" : local ? "going" : "";
+    const line = out === "win" ? `Solved${b.gems ? ` · +${b.gems} 💎` : ""}` : out ? "Got away" : local ? "Carry on" : "Play";
+    const who = b.solvers ? `${b.solvers} solved it` : "Nobody's solved it yet";
+    return `<button class="evil-cell ${cls}" data-date="${escapeHtml(b.date)}">
+      <span class="evil-n">${out === "win" ? "✓ " : ""}#${b.n}</span><span class="evil-state">${line}</span><span class="evil-who">${who}</span></button>`;
+  }).join("");
+  $all(".evil-cell", grid).forEach((c) => c.addEventListener("click", async () => {
+    const b = _evil.boards.find((x) => x.date === c.dataset.date);
+    // Finished on another device: nothing saved here to re-open, and a replay wouldn't count.
+    if (b && b.outcome && !_loadDailyProgress(b.date, "evil")) { toast("You've already played this one on another device."); return; }
+    startDaily("evil", { date: c.dataset.date });
+  }));
+}
+
+// QA page: test or view the evil boards, and see how players are doing on them.
+async function loadQaEvil() {
+  const el = $("#qa-evil"); if (!el) return;
+  try {
+    const { data, error } = await sb.rpc("evil_stats");
+    if (error) throw error;
+    _qaEvil = data || [];
+  } catch (err) { console.error(err); _qaEvil = []; }
+  if (!_qaEvil.length) { el.innerHTML = ""; return; }
+  el.innerHTML = `<div class="qa-sec-title">😈 The Evil Dozen</div>
+    <div class="qa-sub">Live now for players. Tap to test (blue) or view. Each box shows players who solved it out of those who finished it.</div>
+    <div class="qa-evil-grid">${_qaEvil.map((b) => `<div class="qa-cell qa-${b.status}" data-date="${escapeHtml(b.date)}" role="button" tabindex="0">
+      <span class="qa-cell-pool">#${b.n}</span><span class="qa-cell-diff">${b.wins}/${b.players}</span></div>`).join("")}</div>`;
+  $all(".qa-cell", el).forEach((c) => {
+    const go = () => c.classList.contains("qa-blue") ? startQaSequence(c.dataset.date, "evil") : viewQaBoard(c.dataset.date, "evil");
+    c.addEventListener("click", go);
+    c.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); go(); } });
+  });
 }
 
 // ---- Pokédex ---------------------------------------------------------------
@@ -3886,7 +4035,7 @@ async function _loadMyRefCode() {
     if (data) { _myRefCode = data; try { localStorage.setItem("pc_refcode", data); } catch (_) {} }
   } catch (_) {}
 }
-function _withRef(url) { return _myRefCode ? `${url}?r=${encodeURIComponent(_myRefCode)}` : url; }
+function _withRef(url) { return _myRefCode ? `${url}${url.includes("?") ? "&" : "?"}r=${encodeURIComponent(_myRefCode)}` : url; }
 
 // Remember a friend's share code for the day we arrived (credited on finish).
 function _captureRefParam() {
@@ -3970,7 +4119,7 @@ async function _renderShareSaveBtn() {
   const el = $("#dshare-save");
   if (!el) return;
   el.hidden = true;
-  if (daily.outcome === "win" || daily.practice || daily.qa) return;
+  if (daily.outcome === "win" || daily.practice || daily.qa || _isEvil()) return;
   const offer = _streakSaveOffer(daily.pool);
   if (!offer || offer.kind !== "lost") return;
   const st = await _loadGemStatus(true);
@@ -4017,7 +4166,7 @@ async function renderGemPanel() {
   const can = st.balance >= ROLL_COST;
   el.innerHTML = `
     <div class="gem-bal">💎 <strong>${st.balance}</strong> gems</div>
-    <div class="qa-stats-note">Earn gems by sharing your result: when a friend opens your link and finishes that day's puzzle, you get <strong>+10 💎</strong> (or <strong>+20 💎</strong> if they're new to the site) – up to 3 friends a day. Spend them on 🛡️ streak saves (25) or 🎲 random Pokémon (75).</div>
+    <div class="qa-stats-note">Earn gems by sharing your result: when a friend opens your link and finishes that day's puzzle, you get <strong>+10 💎</strong> (or <strong>+20 💎</strong> if they're new to the site) – up to 3 friends a day.${_evil && _evil.open ? " You can also win gems on the 😈 Evil Dozen until the end of the year." : ""} Spend them on 🛡️ streak saves (25) or 🎲 random Pokémon (75).</div>
     <div class="gem-actions">
       <button class="btn btn-ghost btn-mini" data-roll="gen1" ${can ? "" : "disabled"}>🎲 Roll a Gen I Pokémon – ${ROLL_COST} 💎</button>
       <button class="btn btn-ghost btn-mini" data-roll="all" ${can ? "" : "disabled"}>🎲 Roll any Pokémon – ${ROLL_COST} 💎</button>
@@ -4250,7 +4399,7 @@ function closeDailyShareModal() {
 // (e.g. offline) are swallowed. Server whitelists the event vocabulary.
 function logDailyEvent(event) {
   try {
-    const pool = (daily.pool === "gen1" || daily.pool === "mixed") ? daily.pool : null;
+    const pool = ["gen1", "mixed", "evil"].includes(daily.pool) ? daily.pool : null;
     const date = (daily.date && daily.date !== "practice") ? daily.date : null;
     sb.rpc("log_daily_event", { p_event: event, p_pool: pool, p_date: date }).then(() => {}, () => {});
   } catch (_) { /* ignore */ }
@@ -4271,6 +4420,7 @@ const SHARE_NUDGES = {
 };
 function _nudgeKey() { return `pc_nudge:${daily.date}:${daily.pool}`; }
 function _shareNudge() {
+  if (_isEvil()) return { id: null, button: "↗ Share result", line: () => "" }; // not part of the test
   const ids = Object.keys(SHARE_NUDGES);
   let id = null;
   try { id = localStorage.getItem(_nudgeKey()); } catch (_) {}
@@ -4282,6 +4432,7 @@ function _shareNudge() {
 }
 function _nudgeLog(kind) { // kind: "seen" | "share" – once per puzzle per device
   if (daily.practice || daily.qa || daily.qaView || !daily.date || !daily.finished) return;
+  if (_isEvil()) return;
   const n = _shareNudge(), flag = `${_nudgeKey()}:${kind}`;
   try { if (localStorage.getItem(flag)) return; localStorage.setItem(flag, "1"); } catch (_) {}
   logDailyEvent(`nudge_${kind}_${n.id}`);
@@ -4298,7 +4449,7 @@ function _renderShareNudge() {
 function dailyShareText() {
   _nudgeLog("share");
   logDailyEvent("share");
-  nativeShare({ title: "Pokémon Codenames – Daily", text: _dailyShareText(true) });
+  nativeShare({ title: `Pokémon Codenames – ${_isEvil() ? _evilTitle() : "Daily"}`, text: _dailyShareText(true) });
 }
 
 async function dailyCopyText() {
@@ -4418,6 +4569,8 @@ async function boot() {
     await startDaily(dailyDeep);
     return;
   }
+
+  if (new URLSearchParams(window.location.search).has("evil")) { await openEvil(); return; }
 
   const inviteCode = new URLSearchParams(window.location.search).get("code");
   if (inviteCode) {

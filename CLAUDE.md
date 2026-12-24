@@ -168,6 +168,20 @@ Chosen on the landing page when creating a room. `mode` values:
   **The deep spec — clue-correctness rule and the 1–5 clue-difficulty
   categories — lives in `daily_puzzle_notes.md`; read it before authoring.**
 
+- **The Evil Dozen** (bonus event, Dec 2026): 12 extra-hard solo boards on the
+  homepage, playable any time until `app_config.evil_ends` (end of 2026; change
+  that row to extend it – the homepage card hides itself afterwards). They run on
+  the daily engine as **pool `evil`** in `daily_puzzles`, on **stand-in dates
+  2020-01-01..12 (day = board number)**, so the nightly snapshot, gap check and
+  verifier never see them. One go per board, no streaks, no themes. Gems: 15 per
+  solve, 25 with no extra clues, +100 for all 12, paid once per board by
+  `claim_evil_gems` (`56_updates.sql`). Boards are authored in
+  `daily_tools/evil_boards.py` + `evil_neutrals.json`; running it verifies them
+  and writes `evil_upserts.sql` (git-ignored). Test/view them from the QA page.
+  **Trusted QA feedback with pool `evil`** is handled like any other, but fix
+  `evil_boards.py` (not `boards_v2.py`), re-run it, apply the changed board, and
+  never move one to another date.
+
 ### Role / turn model
 - Internally roles are stored as `role = 'spymaster'` (clue giver) and
   `role = 'operative'` (clue receiver). **User-facing text always says

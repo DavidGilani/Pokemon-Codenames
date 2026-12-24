@@ -113,6 +113,15 @@
       </div>
     </div>
 
+    <div class="friends-cta evil-cta hidden" id="evil-cta">
+      <div class="friends-cta-text">
+        <h2>😈 The Evil Dozen</h2>
+        <div class="sub">12 bonus boards for true Pokémon experts – the hardest we've ever made. Win gems for each one you solve. Here until the end of 2026.</div>
+        <div class="pokedex-cta-count" id="evil-cta-count"></div>
+      </div>
+      <button class="btn btn-evil" id="go-evil-btn">Take them on →</button>
+    </div>
+
     <div class="friends-cta">
       <div class="friends-cta-text">
         <h2>👥 Play with friends</h2>
@@ -218,6 +227,26 @@
   <!-- ==================================================================
        POKÉDEX SCREEN
        ================================================================== -->
+  <section class="screen" id="screen-evil">
+    <div class="pokedex-wrap">
+      <div class="daily-play-header">
+        <div>
+          <div class="daily-play-title">😈 The Evil Dozen</div>
+          <div class="daily-play-sub">12 bonus boards, open until the end of 2026. Expect stats, Abilities, Pokédex numbers and worse.</div>
+        </div>
+        <div class="daily-header-btns"><button class="btn btn-ghost btn-mini" id="evil-back-btn">← Back</button></div>
+      </div>
+      <div class="evil-rules">
+        <div>💎 <strong>15 gems</strong> for each board you solve</div>
+        <div>🧠 <strong>25 gems</strong> if you don't use any extra clues</div>
+        <div>👑 <strong>100 bonus gems</strong> for solving all 12</div>
+        <div>☝️ <strong>One go</strong> at each board – 5 strikes and it's gone. Your win streaks aren't affected.</div>
+      </div>
+      <div class="evil-summary" id="evil-summary"></div>
+      <div class="evil-grid" id="evil-grid"></div>
+    </div>
+  </section>
+
   <section class="screen" id="screen-pokedex">
     <div class="pokedex-wrap">
       <div class="daily-play-header">
@@ -516,7 +545,7 @@
       <div class="daily-hint-row">
         <button class="btn btn-ghost" id="daily-hint-btn">💡 Reveal an extra clue</button>
       </div>
-      <div class="daily-catch-note hidden" id="daily-catch-note">📕 Win to catch today's Pokémon for your Pokédex – any an extra clue points to will get away!</div>
+      <div class="daily-catch-note hidden" id="daily-catch-note">📕 Win to catch these Pokémon for your Pokédex – any an extra clue points to will get away!</div>
 
       <div class="board" id="daily-board"></div>
 
@@ -550,6 +579,7 @@
         <span><i class="qa-key qa-black"></i> Not created</span>
         <span>🎉 Special occasion</span>
       </div>
+      <div class="qa-evil" id="qa-evil"></div>
       <div class="qa-grid" id="qa-grid"></div>
       </div>
 

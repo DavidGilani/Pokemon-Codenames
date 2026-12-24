@@ -1252,3 +1252,28 @@ a { color: var(--accent); }
 
 .qa-nav-btn.active { border-color: #ffd34d; background: rgba(255, 211, 77, .12); }
 .qa-occasion { margin-left: 4px; }
+
+/* ---- The Evil Dozen (bonus boards) ---- */
+.evil-cta { border-left: 3px solid #9a4fd6; margin-bottom: 14px; }
+.evil-cta .pokedex-cta-count { color: #c99bf0; }
+.btn-evil { background: #7d2fb8; color: #fff; border: 1px solid #9a4fd6; }
+.btn-evil:hover { background: #8d3bcb; }
+.evil-rules {
+  background: var(--panel); border: 1px solid var(--panel-border); border-left: 3px solid #9a4fd6;
+  border-radius: var(--radius); padding: 14px 16px; margin: 14px 0; font-size: 14px; display: grid; gap: 6px;
+}
+.evil-summary { text-align: center; margin: 4px 0 12px; font-size: 15px; }
+.evil-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 10px; }
+.evil-cell {
+  display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 14px 8px; cursor: pointer;
+  background: var(--panel); border: 1px solid #7d2fb8; border-radius: var(--radius); color: var(--text); font: inherit;
+}
+.evil-cell:hover { background: rgba(125, 47, 184, 0.18); }
+.evil-cell.won { background: rgba(46, 158, 91, 0.2); border-color: #2e9e5b; }
+.evil-cell.lost { opacity: 0.65; border-color: var(--panel-border); }
+.evil-cell.going { border-style: dashed; }
+.evil-n { font-size: 20px; font-weight: 700; }
+.evil-state { font-size: 13px; font-weight: 600; }
+.evil-who { font-size: 11.5px; color: var(--text-dim); }
+.qa-evil { margin-bottom: 18px; }
+.qa-evil-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(72px, 1fr)); gap: 6px; margin-top: 8px; }
