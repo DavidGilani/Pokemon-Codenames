@@ -2676,3 +2676,42 @@ board("2027-01-20","mixed","Challenging",[
          "Clefable":("LUNAR",3,"Clefable is a shy fairy, said to come out to quiet lakes on moonlit nights."),
          "Galvantula":("WEBS",3,"Galvantula traps its prey in electrically charged webs."),
          "Araquanid":("HELMET",2,"Araquanid wears a big bubble of water over its head like a diver's helmet.")})
+
+# ===== 2027-01-21 Thu : HARD (nightly 2026-12-24) =====
+board("2027-01-21","gen1","Hard",[
+  ("COCOON",2,"sprite:cocoon",["Metapod","Kakuna"],"Two bugs mid-transformation: Metapod is a hard green chrysalis on its way to becoming Butterfree, and Kakuna is a yellow one on its way to Beedrill. The Pokédex calls both of them the Cocoon Pokémon."),
+  ("VEGGIE",3,"food:vegetable",["Oddish","Farfetch'd"],"Salad time: Oddish looks like a radish or turnip with its leafy top poking out of the soil, and Farfetch'd never goes anywhere without its leek."),
+  ("SHADOW",3,"lore:shadow",["Gengar"],"Gengar is the Shadow Pokémon. Its Pokédex entry says that under a full moon it likes to mimic people's shadows and laugh at their fright."),
+  ("CASINO",4,"place:casino",["Abra","Dratini"],"Both are prizes at Celadon City's Rocket Game Corner in Pokémon Red and Blue -- win enough coins on the slot machines and you can swap them for an Abra or a Dratini."),
+  ("ATTACK",5,"stat:attack",["Flareon","Hitmonlee"],"These two have the highest Attack stats on the board: a surprising 130 for fluffy little Flareon, and 120 for the Kicking Pokémon, Hitmonlee."),
+], exclude=sorted(set([n for n in GEN1 if FACTS[n]["base"]["attack"]>=95]+
+    ["Gastly","Haunter","Clefairy","Clefable","Nidorina","Nidorino","Porygon","Vulpix","Wigglytuff","Jigglypuff","Meowth","Persian","Voltorb","Electrode","Kadabra","Alakazam","Dragonair",
+     "Bulbasaur","Ivysaur","Venusaur","Gloom","Vileplume","Bellsprout","Weepinbell","Tangela","Paras","Parasect","Exeggcute","Exeggutor",
+     "Koffing","Weezing","Grimer","Muk","Ditto","Caterpie","Weedle","Butterfree","Beedrill","Hitmonchan","Jolteon","Vaporeon","Eevee","Onix","Ekans","Arbok"])),
+  hints={"Metapod":("CHRYSALIS",3,"Metapod is a butterfly chrysalis -- soft inside its shell while it waits to evolve."),
+         "Kakuna":("PUPA",3,"Kakuna is a wasp pupa that can barely move while it gets ready to evolve."),
+         "Oddish":("TURNIP",2,"Oddish looks like a round blue turnip with leaves sprouting from its head."),
+         "Farfetch'd":("ONION",2,"Farfetch'd carries a leek, also known as a spring onion, which it uses as a weapon -- and an emergency snack."),
+         "Gengar":("GRIN",2,"Gengar always has a huge, toothy grin."),
+         "Abra":("TELEPORT",3,"Abra senses danger even while asleep and teleports away -- which makes it very hard to catch."),
+         "Dratini":("SERPENT",3,"Dratini is a small sea serpent that keeps shedding its skin as it grows."),
+         "Flareon":("EEVEELUTION",3,"Flareon is what Eevee becomes when you use a Fire Stone."),
+         "Hitmonlee":("KICKER",3,"Hitmonlee's springy legs stretch out to deliver powerful kicks.")})
+board("2027-01-21","mixed","Hard",[
+  ("DRINK",3,"object:drink",["Sinistea","Poltchageist"],"Fancy a cuppa? Sinistea is a ghost living in a cup of cold black tea, and Poltchageist is a ghostly matcha green tea that lives in a tea caddy."),
+  ("JASMINE",3,"trainer:jasmine",["Ampharos","Steelix"],"Both belong with Jasmine, Olivine City's gym leader: Steelix is her star partner, and Ampharos is Amphy, the sick lighthouse Pokémon she refuses to leave until you bring its medicine."),
+  ("TOTEM",4,"place:totem",["Wishiwashi","Lurantis","Salazzle"],"All three are Totem Pokémon, the giant bosses of Alola's island trials in Pokémon Sun and Moon: Wishiwashi in Lana's, Salazzle in Kiawe's and Lurantis in Mallow's."),
+  ("WEAKEST",5,"stat:lowest-total",["Wishiwashi","Sunkern","Blipbug"],"Add up all their base stats and these are the three lowest totals of any Pokémon: Wishiwashi has 175 in its Solo Form, with Sunkern and Blipbug just above on 180."),
+], exclude=sorted(set([n for n,r in FACTS.items() if sum(r["base"].values())<330 or "steel" in r["types"] or r["baby"] or any("jasmine" in t.lower() for t in r["trainer"])]+
+    ["Raticate","Gumshoos","Marowak","Araquanid","Vikavolt","Togedemaru","Mimikyu","Ribombee","Kommo-o","Natu","Xatu","Sigilyph","Trevenant","Torterra",
+     "Polteageist","Sinistcha","Miltank","Ludicolo","Spinda","Alcremie","Milcery","Shuckle","Golbat","Crobat","Tsareena","Steenee","Bounsweet","Vanillite","Vanillish","Vanilluxe","Appletun","Flapple","Dipplin","Hydrapple",
+     "Magnemite","Magneton","Flaaffy","Mareep","Onix","Magikarp","Feebas","Sunflora","Unown","Ditto","Smeargle","Luvdisc","Delibird","Lanturn","Raikou","Decidueye","Bulbasaur","Ivysaur","Venusaur"])),
+  hints={"Sinistea":("CUP",2,"Sinistea lives inside a chipped teacup."),
+         "Poltchageist":("CADDY",3,"Poltchageist lives in a tea caddy, and its body is made of matcha, the powdered green tea."),
+         "Ampharos":("LIGHTHOUSE",3,"Ampharos's tail shines so brightly that it can guide ships home."),
+         "Steelix":("GIRDERS",2,"Steelix is a colossal metal snake, its body like a chain of steel segments."),
+         "Wishiwashi":("SCHOOL",3,"Wishiwashi gather in a huge school that takes the shape of one giant fish."),
+         "Lurantis":("ORCHID",2,"Lurantis is a flower that looks just like a pink orchid mantis."),
+         "Salazzle":("LIZARD",3,"Salazzle is a sleek black lizard that gives off toxic gas."),
+         "Sunkern":("SEED",2,"Sunkern is a sunflower seed with two little leaves on top."),
+         "Blipbug":("LARVA",3,"Blipbug is a tiny larva that grows up to become the ladybird Orbeetle.")})

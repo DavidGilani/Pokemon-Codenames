@@ -1,85 +1,5 @@
 [
  {
-  "date": "2026-12-02",
-  "pool": "gen1",
-  "clues": [
-   {
-    "word": "PUNCH",
-    "n": 3,
-    "cat": 4,
-    "m": [
-     "Electabuzz",
-     "Magmar",
-     "Jynx"
-    ]
-   },
-   {
-    "word": "FAIRY",
-    "n": 2,
-    "cat": 1,
-    "m": [
-     "Mr. Mime",
-     "Clefable"
-    ]
-   },
-   {
-    "word": "SHELL",
-    "n": 4,
-    "cat": 2,
-    "m": [
-     "Blastoise",
-     "Kabuto",
-     "Omastar",
-     "Cloyster"
-    ]
-   }
-  ]
- },
- {
-  "date": "2026-12-02",
-  "pool": "mixed",
-  "clues": [
-   {
-    "word": "FOOD",
-    "n": 3,
-    "cat": 3,
-    "m": [
-     "Applin",
-     "Smoliv",
-     "Dachsbun"
-    ]
-   },
-   {
-    "word": "GHOST",
-    "n": 3,
-    "cat": 1,
-    "m": [
-     "Phantump",
-     "Dhelmise",
-     "Mimikyu"
-    ]
-   },
-   {
-    "word": "TREE",
-    "n": 2,
-    "cat": 2,
-    "m": [
-     "Sudowoodo",
-     "Phantump"
-    ]
-   },
-   {
-    "word": "COURIER",
-    "n": 2,
-    "cat": 3,
-    "m": [
-     "Delibird",
-     "Pelipper"
-    ]
-   }
-  ]
- },
- {
   "date": "2026-12-03",
   "pool": "gen1",
   "clues": [
@@ -4942,6 +4862,100 @@
     "m": [
      "Araquanid",
      "Galvantula"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2027-01-21",
+  "pool": "gen1",
+  "clues": [
+   {
+    "word": "CASINO",
+    "n": 2,
+    "cat": 4,
+    "m": [
+     "Dratini",
+     "Abra"
+    ]
+   },
+   {
+    "word": "ATTACK",
+    "n": 2,
+    "cat": 5,
+    "m": [
+     "Flareon",
+     "Hitmonlee"
+    ]
+   },
+   {
+    "word": "COCOON",
+    "n": 2,
+    "cat": 2,
+    "m": [
+     "Kakuna",
+     "Metapod"
+    ]
+   },
+   {
+    "word": "SHADOW",
+    "n": 1,
+    "cat": 3,
+    "m": [
+     "Gengar"
+    ]
+   },
+   {
+    "word": "VEGGIE",
+    "n": 2,
+    "cat": 3,
+    "m": [
+     "Farfetch'd",
+     "Oddish"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2027-01-21",
+  "pool": "mixed",
+  "clues": [
+   {
+    "word": "WEAKEST",
+    "n": 3,
+    "cat": 5,
+    "m": [
+     "Wishiwashi",
+     "Sunkern",
+     "Blipbug"
+    ]
+   },
+   {
+    "word": "TOTEM",
+    "n": 3,
+    "cat": 4,
+    "m": [
+     "Lurantis",
+     "Wishiwashi",
+     "Salazzle"
+    ]
+   },
+   {
+    "word": "JASMINE",
+    "n": 2,
+    "cat": 3,
+    "m": [
+     "Steelix",
+     "Ampharos"
+    ]
+   },
+   {
+    "word": "DRINK",
+    "n": 2,
+    "cat": 3,
+    "m": [
+     "Poltchageist",
+     "Sinistea"
     ]
    }
   ]
