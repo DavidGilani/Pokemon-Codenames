@@ -3772,14 +3772,19 @@ async function _fillDailyRank() {
 // ============================================================================
 const EVIL_GEMS = 15, EVIL_GEMS_CLEAN = 25, EVIL_GEMS_ALL = 100;
 let _evil = null, _qaEvil = [];
-function _evilNo(date) { return Number(String(date || daily.date || "").slice(-2)) || "?"; }
+// The number players see. It's the day of the stand-in date, except that boards 1
+// and 2 are shown swapped (the easier one first). Only the label moves: results,
+// gems and comments stay tied to the date.
+const EVIL_NO = { 1: 2, 2: 1 };
+function _evilNo(date) { const d = Number(String(date || daily.date || "").slice(-2)); return EVIL_NO[d] || d || "?"; }
+function _evilSort(list) { return list.map((b) => ({ ...b, n: _evilNo(b.date) })).sort((a, b) => a.n - b.n); }
 function _evilTitle(date) { return `Evil Dozen #${_evilNo(date)}`; }
 
 async function _loadEvil() {
   try {
     const { data, error } = await sb.rpc("list_evil");
     if (error) throw error;
-    _evil = data && (data.boards || []).length ? data : null;
+    _evil = data && (data.boards || []).length ? { ...data, boards: _evilSort(data.boards) } : null;
   } catch (err) { console.error(err); }
   return _evil;
 }
@@ -3874,7 +3879,7 @@ async function loadQaEvil() {
   try {
     const { data, error } = await sb.rpc("evil_stats");
     if (error) throw error;
-    _qaEvil = data || [];
+    _qaEvil = _evilSort(data || []);
   } catch (err) { console.error(err); _qaEvil = []; }
   if (!_qaEvil.length) { el.innerHTML = ""; return; }
   el.innerHTML = `<div class="qa-sec-title">😈 The Evil Dozen</div>

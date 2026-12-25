@@ -172,7 +172,8 @@ Chosen on the landing page when creating a room. `mode` values:
   homepage, playable any time until `app_config.evil_ends` (end of 2026; change
   that row to extend it – the homepage card hides itself afterwards). They run on
   the daily engine as **pool `evil`** in `daily_puzzles`, on **stand-in dates
-  2020-01-01..12 (day = board number)**, so the nightly snapshot, gap check and
+  2020-01-01..12 (day = board number)** (except boards 1 and 2,
+  which are shown swapped: #1 is 01-02 and #2 is 01-01, see `EVIL_NO` in `app.js`), so the nightly snapshot, gap check and
   verifier never see them. One go per board, no streaks, no themes. Gems: 15 per
   solve, 25 with no extra clues, +100 for all 12, paid once per board by
   `claim_evil_gems` (`56_updates.sql`). Boards are authored in
