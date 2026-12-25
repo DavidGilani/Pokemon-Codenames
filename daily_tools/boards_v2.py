@@ -2715,3 +2715,45 @@ board("2027-01-21","mixed","Hard",[
          "Salazzle":("LIZARD",3,"Salazzle is a sleek black lizard that gives off toxic gas."),
          "Sunkern":("SEED",2,"Sunkern is a sunflower seed with two little leaves on top."),
          "Blipbug":("LARVA",3,"Blipbug is a tiny larva that grows up to become the ladybird Orbeetle.")})
+
+# ===== 2027-01-22 Fri : HARD (nightly 2026-12-25) =====
+board("2027-01-22","gen1","Hard",[
+  ("STRIPES",2,"sprite:stripes",["Electabuzz","Arcanine"],"Both wear bold black stripes: Electabuzz has jagged, lightning-like ones across its yellow fur, and Arcanine has tiger-style ones on its orange coat."),
+  ("GALAR",3,"region:galar",["Zapdos","Meowth"],"Both were reinvented for the Galar region in Sword and Shield: Galarian Zapdos is a flightless, fast-running Fighting-type, and Galarian Meowth is a scruffy, bearded Steel-type that evolves into Perrserker."),
+  ("FLUTE",3,"object:flute",["Snorlax"],"In Pokémon Red and Blue a sleeping Snorlax blocks the road, and the only way to wake it is to play the Poké Flute."),
+  ("SAFARI",4,"place:safari",["Scyther","Rhyhorn","Kangaskhan"],"All three can be found in Fuchsia City's Safari Zone in Pokémon Red -- where you can't battle, only throw bait, rocks and Safari Balls and hope they don't run away."),
+  ("FIRE-STONE",5,"evo:fire-stone",["Arcanine","Ninetales"],"Both only exist thanks to a Fire Stone: use one on Growlithe to get Arcanine, or on Vulpix to get Ninetales."),
+], exclude=sorted(set([n for n in GEN1 if "fire" in FACTS[n]["types"]]+
+    ["Nidoran♀","Nidoran♂","Nidorina","Nidorino","Nidoqueen","Nidoking","Exeggcute","Exeggutor","Paras","Parasect","Venonat","Venomoth","Doduo","Dodrio","Pinsir","Chansey","Tauros",
+     "Magikarp","Goldeen","Seaking","Poliwag","Poliwhirl","Poliwrath","Psyduck","Golduck","Slowpoke","Slowbro","Krabby","Kingler","Dratini","Dragonair","Dragonite","Cubone","Marowak","Lickitung","Tangela","Eevee","Gyarados",
+     "Farfetch'd","Weezing","Koffing","Mr. Mime","Articuno","Moltres","Persian","Pikachu","Raichu","Beedrill","Weedle","Ekans","Arbok","Raticate","Rattata","Sandslash","Sandshrew","Tentacruel","Butterfree","Wartortle",
+     "Jigglypuff","Wigglytuff","Clefairy","Clefable","Caterpie","Omanyte","Kabuto","Diglett","Dugtrio"])),
+  hints={"Electabuzz":("PYLON",3,"Electabuzz loves strong electricity and often turns up near power plants, where it can cause blackouts."),
+         "Arcanine":("HOUND",3,"Arcanine is a huge, majestic hound, said to run 10,000 km in a single day and night."),
+         "Zapdos":("THUNDERBIRD",3,"Zapdos is a legendary thunderbird that drops lightning bolts from the storm clouds."),
+         "Meowth":("COIN",2,"Meowth has a gold coin on its forehead, and it loves collecting shiny things."),
+         "Snorlax":("NAP",3,"Snorlax does little except eat and sleep -- it isn't satisfied until it has eaten around 400 kg of food."),
+         "Scyther":("MANTIS",3,"Scyther is based on a praying mantis, with huge blades for arms."),
+         "Rhyhorn":("CHARGE",3,"Once Rhyhorn starts charging it can't easily stop -- it just smashes through whatever's in the way."),
+         "Kangaskhan":("POUCH",2,"Kangaskhan carries its baby in the pouch on its belly."),
+         "Ninetales":("FOX",3,"Ninetales is a graceful golden fox with nine long tails.")})
+board("2027-01-22","mixed","Hard",[
+  ("MOUSTACHE",2,"sprite:moustache",["Stoutland","Probopass"],"Two of the finest moustaches in the Pokédex: Stoutland's is long, cream and droopy, while Probopass's bushy black one is made of iron filings stuck on by magnetism."),
+  ("SEASONING",3,"food:seasoning",["Garganacl","Scovillain"],"Salt and pepper! Garganacl is the Rock Salt Pokémon, which sprinkles healing salt on injured Pokémon, and Scovillain is the Spicy Pepper Pokémon, named after the Scoville scale that measures how hot a chilli is."),
+  ("SPLASH",4,"move:splash",["Feebas","Spoink","Cosmog"],"All three can learn Splash, the famously useless move where the user just bounces about and nothing happens -- a good match for a floppy fish, a pig on a spring and a helpless little cloud of gas."),
+  ("PRANKSTER",5,"ability:Prankster",["Sableye","Whimsicott"],"Both can have the Prankster Ability, which gives their status moves extra priority -- so they usually get their mischief in before the opponent can move."),
+], exclude=sorted(set([n for n,r in FACTS.items() if "Prankster" in r["abilities"] or "water" in r["types"] or r["family"] in("Clefairy","Hoppip","Wobbuffet","Buneary","Bounsweet")
+     or any(k in s for s in r["sprite"] for k in("mustache","whisker","beard"))]+
+    ["Grumpig","Mimikyu","Delibird","Nacli","Naclstack","Capsakid","Smoliv","Dolliv","Arboliva","Farfetch'd","Sirfetch'd","Tropius","Maractus","Roserade","Bellossom","Parasect","Foongus","Amoonguss",
+     "Alakazam","Mr. Rime","Mr. Mime","Hariyama","Volcanion","Pyukumuku","Mightyena","Squawkabilly","Gholdengo","Granbull","Snubbull","Braviary","Bouffalant","Herdier","Lillipup","Magnezone","Nosepass","Regirock",
+     "Cosmoem","Solgaleo","Lunala","Zorua","Zoroark","Hoopa","Gengar","Haunter","Impidimp","Orthworm","Drampa","Camerupt","Numel","Abomasnow","Mabosstiff","Conkeldurr","Hippowdon","Cyclizar","Appletun","Applin","Flapple","Dipplin","Honchkrow","Revavroom"])
+    -{"Stoutland","Probopass","Garganacl","Scovillain","Feebas","Spoink","Cosmog","Sableye","Whimsicott"}),
+  hints={"Stoutland":("TERRIER",3,"Stoutland is a big shaggy terrier that rescues people stranded in mountains and at sea."),
+         "Probopass":("MAGNET",3,"Probopass is the Compass Pokémon: its body gives off a powerful magnetic field."),
+         "Garganacl":("BLOCKS",2,"Garganacl is a hulking figure stacked up from chunky blocks of rock salt."),
+         "Scovillain":("SPICE",3,"Scovillain is a two-headed chilli plant -- the red head breathes fire."),
+         "Feebas":("SHABBY",3,"Feebas is a shabby-looking fish that most people ignore, until it evolves into the beautiful Milotic."),
+         "Spoink":("BOUNCE",3,"Spoink bounces on its springy tail all day long -- the shock of each bounce keeps its heart beating."),
+         "Cosmog":("NEBULA",3,"Cosmog is a baby cloud of gas that looks like a tiny starry nebula, and Lillie carries it about in her bag."),
+         "Sableye":("CAVES",3,"Sableye lives deep in caves, where it eats rocks and gemstones -- which is how its eyes turned into gems."),
+         "Whimsicott":("WIND",3,"Whimsicott rides on whirlwinds and slips into houses to make mischief, leaving fluff behind.")})

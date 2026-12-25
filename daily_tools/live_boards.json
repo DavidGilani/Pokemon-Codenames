@@ -1,112 +1,5 @@
 [
  {
-  "date": "2026-12-03",
-  "pool": "gen1",
-  "clues": [
-   {
-    "word": "GIOVANNI",
-    "n": 2,
-    "cat": 3,
-    "m": [
-     "Kangaskhan",
-     "Dugtrio"
-    ]
-   },
-   {
-    "word": "ALOLA",
-    "n": 3,
-    "cat": 4,
-    "m": [
-     "Exeggutor",
-     "Marowak",
-     "Dugtrio"
-    ]
-   },
-   {
-    "word": "BIRD",
-    "n": 4,
-    "cat": 3,
-    "m": [
-     "Fearow",
-     "Moltres",
-     "Pidgeotto",
-     "Zapdos"
-    ]
-   },
-   {
-    "word": "THREE",
-    "n": 3,
-    "cat": 2,
-    "m": [
-     "Exeggutor",
-     "Magneton",
-     "Dugtrio"
-    ]
-   },
-   {
-    "word": "MOTHER",
-    "n": 2,
-    "cat": 4,
-    "m": [
-     "Kangaskhan",
-     "Marowak"
-    ]
-   }
-  ]
- },
- {
-  "date": "2026-12-03",
-  "pool": "mixed",
-  "clues": [
-   {
-    "word": "LEVITATE",
-    "n": 2,
-    "cat": 5,
-    "m": [
-     "Mismagius",
-     "Solrock"
-    ]
-   },
-   {
-    "word": "SPACE",
-    "n": 3,
-    "cat": 4,
-    "m": [
-     "Beheeyem",
-     "Solrock",
-     "Minior"
-    ]
-   },
-   {
-    "word": "CAKE",
-    "n": 2,
-    "cat": 3,
-    "m": [
-     "Alcremie",
-     "Slurpuff"
-    ]
-   },
-   {
-    "word": "WITCH",
-    "n": 2,
-    "cat": 3,
-    "m": [
-     "Hatterene",
-     "Mismagius"
-    ]
-   },
-   {
-    "word": "CROWN",
-    "n": 2,
-    "cat": 2,
-    "m": [
-     "Kingambit",
-     "Slowking"
-    ]
-   }
-  ]
- },
- {
   "date": "2026-12-04",
   "pool": "gen1",
   "clues": [
@@ -4956,6 +4849,100 @@
     "m": [
      "Poltchageist",
      "Sinistea"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2027-01-22",
+  "pool": "gen1",
+  "clues": [
+   {
+    "word": "FLUTE",
+    "n": 1,
+    "cat": 3,
+    "m": [
+     "Snorlax"
+    ]
+   },
+   {
+    "word": "GALAR",
+    "n": 2,
+    "cat": 3,
+    "m": [
+     "Meowth",
+     "Zapdos"
+    ]
+   },
+   {
+    "word": "SAFARI",
+    "n": 3,
+    "cat": 4,
+    "m": [
+     "Rhyhorn",
+     "Kangaskhan",
+     "Scyther"
+    ]
+   },
+   {
+    "word": "STRIPES",
+    "n": 2,
+    "cat": 2,
+    "m": [
+     "Arcanine",
+     "Electabuzz"
+    ]
+   },
+   {
+    "word": "FIRE-STONE",
+    "n": 2,
+    "cat": 5,
+    "m": [
+     "Ninetales",
+     "Arcanine"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2027-01-22",
+  "pool": "mixed",
+  "clues": [
+   {
+    "word": "PRANKSTER",
+    "n": 2,
+    "cat": 5,
+    "m": [
+     "Whimsicott",
+     "Sableye"
+    ]
+   },
+   {
+    "word": "MOUSTACHE",
+    "n": 2,
+    "cat": 2,
+    "m": [
+     "Probopass",
+     "Stoutland"
+    ]
+   },
+   {
+    "word": "SPLASH",
+    "n": 3,
+    "cat": 4,
+    "m": [
+     "Spoink",
+     "Feebas",
+     "Cosmog"
+    ]
+   },
+   {
+    "word": "SEASONING",
+    "n": 2,
+    "cat": 3,
+    "m": [
+     "Scovillain",
+     "Garganacl"
     ]
    }
   ]
