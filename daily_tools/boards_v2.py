@@ -2757,3 +2757,52 @@ board("2027-01-22","mixed","Hard",[
          "Cosmog":("NEBULA",3,"Cosmog is a baby cloud of gas that looks like a tiny starry nebula, and Lillie carries it about in her bag."),
          "Sableye":("CAVES",3,"Sableye lives deep in caves, where it eats rocks and gemstones -- which is how its eyes turned into gems."),
          "Whimsicott":("WIND",3,"Whimsicott rides on whirlwinds and slips into houses to make mischief, leaving fluff behind.")})
+
+# ===== 2027-01-23 Sat : BRUTAL (nightly 2026-12-26) =====
+board("2027-01-23","gen1","Brutal",[
+  ("BILL",4,"trainer:bill",["Eevee","Nidorino","Kabuto"],"All about Bill, the PokéManiac who built the PC storage system: he's the one with an Eevee to give away in the original games, a teleporter accident turns him into a Nidorino in Let's Go, and in the anime he gets stuck inside a Kabuto costume."),
+  ("TAIL-WHIP",4,"move:tail-whip",["Eevee","Wartortle","Vulpix"],"All three learn Tail Whip, a cute wag of the tail that makes the opponent drop its guard and lowers its Defense. Wartortle's big fluffy tail and Vulpix's six curly ones are ideal for it."),
+  ("EXCLUSIVE",4,"game:version-exclusive",["Vulpix","Growlithe","Gloom"],"Each can only be found in one version of the original games: Growlithe and Gloom are in Pokémon Red but not Blue, and Vulpix is in Blue but not Red. To get them all, you had to trade with a friend."),
+  ("HORN",2,"sprite:horn",["Nidorino","Dewgong"],"Look at their foreheads: Nidorino has a sharp, venomous horn, and Dewgong has a short white one that it uses to smash through thick ice."),
+  ("VAMPIRE",3,"lore:vampire",["Golbat"],"Golbat is a bloodsucking bat: its Pokédex entries say it bites with four sharp fangs and can drink so much blood in one go that it becomes too heavy to fly properly."),
+], exclude=sorted(set(
+    # version exclusives (Red / Blue)
+    ["Ekans","Arbok","Oddish","Vileplume","Mankey","Primeape","Arcanine","Scyther","Electabuzz","Sandshrew","Sandslash","Ninetales","Meowth","Persian","Bellsprout","Weepinbell","Victreebel","Magmar","Pinsir","Mew",
+    # learn Tail Whip
+     "Squirtle","Blastoise","Rattata","Raticate","Nidoran♀","Nidorina","Nidoqueen","Pikachu","Raichu","Psyduck","Golduck","Cubone","Marowak","Rhyhorn","Rhydon","Kangaskhan","Goldeen","Seaking",
+     "Vaporeon","Jolteon","Flareon","Tauros","Ponyta","Rapidash","Slowpoke","Slowbro","Lickitung","Clefairy","Chansey","Ditto",
+    # horns / Bill / bills / vampires
+     "Nidoran♂","Nidoking","Seel","Weedle","Beedrill","Charmeleon","Charizard","Onix","Dragonair","Dragonite","Lapras","Cloyster","Venonat","Venomoth","Butterfree","Caterpie","Exeggutor","Aerodactyl","Gyarados",
+     "Clefable","Porygon","Abra","Moltres","Zapdos","Articuno","Farfetch'd","Doduo","Dodrio","Pidgey","Pidgeotto","Pidgeot","Spearow","Fearow","Zubat","Gengar","Haunter","Gastly","Jynx","Omanyte","Omastar","Kabutops"])),
+  hints={"Eevee":("SCRUFF",2,"Eevee has a big, fluffy cream collar of fur around its neck."),
+         "Nidorino":("VENOM",3,"Nidorino's horn is packed with poison, which it injects on impact."),
+         "Kabuto":("ANCIENT",3,"Kabuto is an ancient sea creature brought back to life from the Dome Fossil."),
+         "Wartortle":("TERRAPIN",3,"Wartortle is a turtle with furry ears and tail, and it's said to live for thousands of years."),
+         "Vulpix":("SIX",2,"Vulpix has six beautiful curled tails -- it's born with just one, which splits as it grows."),
+         "Growlithe":("PUPPY",3,"Growlithe is the Puppy Pokémon: brave, loyal, and always ready to bark at intruders."),
+         "Gloom":("DROOL",2,"Gloom always seems to be drooling, but it's really a sticky nectar that it uses to attract prey."),
+         "Dewgong":("BLUBBER",3,"Dewgong is a sleek white sea lion that's happiest in freezing water."),
+         "Golbat":("FANGS",2,"Golbat's enormous mouth is armed with sharp fangs.")})
+board("2027-01-23","mixed","Brutal",[
+  ("SUN",4,"lore:sun",["Espeon","Volcarona","Solgaleo"],"Espeon and Volcarona are both called the Sun Pokémon in the Pokédex -- Volcarona is even said to have stood in for the sun when volcanic ash darkened the sky -- and Solgaleo, the Sunne Pokémon, is known as the beast that devours the sun."),
+  ("QUIVER-DANCE",4,"move:quiver-dance",["Volcarona","Frosmoth","Masquerain"],"All three winged bugs learn Quiver Dance, a beautiful, mystic dance that boosts Special Attack, Special Defense and Speed all at once."),
+  ("FRIENDSHIP",5,"evo:friendship",["Espeon","Crobat","Frosmoth"],"You only get these by being kind: Golbat becomes Crobat when it's happy enough with its Trainer, Eevee becomes Espeon in the daytime, and Snom becomes Frosmoth at night."),
+  ("CYRUS",3,"trainer:cyrus",["Honchkrow","Crobat","Weavile"],"All three belong to Cyrus, the cold-hearted boss of Team Galactic in Pokémon Diamond, Pearl and Platinum, who wants to create a new world without emotion."),
+  ("HAT",2,"sprite:headwear",["Honchkrow","Ludicolo"],"Both look dressed for the occasion: Honchkrow's crest is shaped like a gangster's fedora, and Ludicolo's giant lily pad sits on its head like a sombrero."),
+], exclude=sorted(set([n for n,r in FACTS.items() if "bug" in r["types"] or r["evo"]=="friendship" or any(k in s for s in r["sprite"] for k in("hat","cap","sombrero","crown","helmet","hood"))]+
+    ["Solrock","Lunatone","Lunala","Cosmog","Cosmoem","Cherrim","Cherubi","Sunkern","Helioptile","Heliolisk","Groudon","Koraidon","Turtonator","Castform","Bellossom","Vileplume","Torkoal","Ninetales","Ho-Oh","Necrozma","Tropius","Blacephalon",
+     "Smeargle","Bouffalant","Banette","Eiscue","Petilil","Hydrapple",
+     "Golbat","Zubat","Eevee","Riolu","Munchlax","Budew","Buneary","Woobat","Chansey","Happiny","Togepi","Pichu","Cleffa","Igglybuff","Azurill","Chingling","Type: Null","Meowth","Azumarill","Roserade","Togekiss","Raichu","Clefable","Wigglytuff",
+     "Gyarados","Magikarp","Houndoom","Houndour","Murkrow","Sneasel","Sneasler","Darkrai","Dialga","Palkia","Giratina","Rotom","Uxie","Mesprit","Azelf",
+     "Delphox","Gallade","Decidueye","Rowlet","Dartrix","Quaquaval","Quaxly","Quaxwell","Mr. Rime","Hoopa","Snover","Abomasnow","Cinccino","Conkeldurr","Hatenna","Hattrem","Shiftry","Amoonguss","Parasect","Gholdengo","Carnivine","Cofagrigus","Smoliv","Dolliv",
+     "Steenee","Politoed","Steelix","Bombirdier","Applin","Flapple","Appletun","Dipplin","Sinistcha","Poltchageist","Slowbro","Marowak","Cubone","Chatot","Squawkabilly","Mandibuzz","Vullaby","Ogerpon","Comfey","Bisharp","Pawniard","Falinks","Perrserker","Spiritomb"])
+    -{"Espeon","Volcarona","Solgaleo","Frosmoth","Masquerain","Crobat","Honchkrow","Weavile","Ludicolo"}),
+  hints={"Espeon":("FORKED",2,"Espeon has a long tail that splits into a fork, which quivers when it predicts its opponent's next move."),
+         "Volcarona":("EMBERS",3,"Volcarona is a giant fiery moth that scatters burning embers from its wings."),
+         "Solgaleo":("LION",3,"Solgaleo is a mighty white lion with a blazing mane, and the mascot of Pokémon Sun."),
+         "Frosmoth":("ICY",3,"Frosmoth is a snow-white moth that sprinkles freezing scales like falling snow."),
+         "Masquerain":("GLARE",2,"Masquerain's antennae look like a pair of big angry eyes, which scare off its enemies."),
+         "Crobat":("NOISELESS",3,"Crobat's four wings let it fly so quietly that you won't hear it coming."),
+         "Honchkrow":("BOSS",3,"Honchkrow is the Big Boss Pokémon, a crow that sends its Murkrow gang out to find food."),
+         "Weavile":("CLAWS",2,"Weavile is the Sharp Claw Pokémon -- it carves patterns into ice and trees to signal to its pack."),
+         "Ludicolo":("FESTIVE",3,"Ludicolo can't help leaping up and dancing when it hears cheerful, festive music.")})

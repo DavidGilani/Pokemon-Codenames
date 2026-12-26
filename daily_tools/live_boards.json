@@ -1,93 +1,5 @@
 [
  {
-  "date": "2026-12-04",
-  "pool": "gen1",
-  "clues": [
-   {
-    "word": "AGATHA",
-    "n": 3,
-    "cat": 4,
-    "m": [
-     "Arbok",
-     "Golbat",
-     "Haunter"
-    ]
-   },
-   {
-    "word": "DELICACY",
-    "n": 2,
-    "cat": 3,
-    "m": [
-     "Farfetch'd",
-     "Slowpoke"
-    ]
-   },
-   {
-    "word": "SPEED",
-    "n": 3,
-    "cat": 5,
-    "m": [
-     "Electrode",
-     "Alakazam",
-     "Aerodactyl"
-    ]
-   },
-   {
-    "word": "SPOON",
-    "n": 2,
-    "cat": 2,
-    "m": [
-     "Alakazam",
-     "Kadabra"
-    ]
-   }
-  ]
- },
- {
-  "date": "2026-12-04",
-  "pool": "mixed",
-  "clues": [
-   {
-    "word": "SWORDSMAN",
-    "n": 2,
-    "cat": 3,
-    "m": [
-     "Samurott",
-     "Ceruledge"
-    ]
-   },
-   {
-    "word": "CHLOROPHYLL",
-    "n": 3,
-    "cat": 5,
-    "m": [
-     "Deerling",
-     "Whimsicott",
-     "Shiftry"
-    ]
-   },
-   {
-    "word": "BELL",
-    "n": 2,
-    "cat": 2,
-    "m": [
-     "Chimecho",
-     "Bronzong"
-    ]
-   },
-   {
-    "word": "YOKAI",
-    "n": 3,
-    "cat": 5,
-    "m": [
-     "Lombre",
-     "Froslass",
-     "Shiftry"
-    ]
-   }
-  ]
- },
- {
   "date": "2026-12-05",
   "pool": "gen1",
   "clues": [
@@ -4943,6 +4855,114 @@
     "m": [
      "Scovillain",
      "Garganacl"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2027-01-23",
+  "pool": "gen1",
+  "clues": [
+   {
+    "word": "HORN",
+    "n": 2,
+    "cat": 2,
+    "m": [
+     "Dewgong",
+     "Nidorino"
+    ]
+   },
+   {
+    "word": "EXCLUSIVE",
+    "n": 3,
+    "cat": 4,
+    "m": [
+     "Gloom",
+     "Vulpix",
+     "Growlithe"
+    ]
+   },
+   {
+    "word": "BILL",
+    "n": 3,
+    "cat": 4,
+    "m": [
+     "Eevee",
+     "Kabuto",
+     "Nidorino"
+    ]
+   },
+   {
+    "word": "VAMPIRE",
+    "n": 1,
+    "cat": 3,
+    "m": [
+     "Golbat"
+    ]
+   },
+   {
+    "word": "TAIL-WHIP",
+    "n": 3,
+    "cat": 4,
+    "m": [
+     "Wartortle",
+     "Eevee",
+     "Vulpix"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2027-01-23",
+  "pool": "mixed",
+  "clues": [
+   {
+    "word": "CYRUS",
+    "n": 3,
+    "cat": 3,
+    "m": [
+     "Honchkrow",
+     "Crobat",
+     "Weavile"
+    ]
+   },
+   {
+    "word": "QUIVER-DANCE",
+    "n": 3,
+    "cat": 4,
+    "m": [
+     "Masquerain",
+     "Volcarona",
+     "Frosmoth"
+    ]
+   },
+   {
+    "word": "HAT",
+    "n": 2,
+    "cat": 2,
+    "m": [
+     "Honchkrow",
+     "Ludicolo"
+    ]
+   },
+   {
+    "word": "SUN",
+    "n": 3,
+    "cat": 4,
+    "m": [
+     "Volcarona",
+     "Solgaleo",
+     "Espeon"
+    ]
+   },
+   {
+    "word": "FRIENDSHIP",
+    "n": 3,
+    "cat": 5,
+    "m": [
+     "Crobat",
+     "Frosmoth",
+     "Espeon"
     ]
    }
   ]
