@@ -2806,3 +2806,44 @@ board("2027-01-23","mixed","Brutal",[
          "Honchkrow":("BOSS",3,"Honchkrow is the Big Boss Pokémon, a crow that sends its Murkrow gang out to find food."),
          "Weavile":("CLAWS",2,"Weavile is the Sharp Claw Pokémon -- it carves patterns into ice and trees to signal to its pack."),
          "Ludicolo":("FESTIVE",3,"Ludicolo can't help leaping up and dancing when it hears cheerful, festive music.")})
+
+# ===== 2027-01-24 Sun : EVIL (nightly 2026-12-27) =====
+board("2027-01-24","gen1","Evil",[
+  ("GIOVANNI",3,"trainer:giovanni",["Persian","Nidoqueen","Onix"],"All three fight for Giovanni, the boss of Team Rocket, in the original games: he sends out Onix in the Celadon hideout, Nidoqueen at Silph Co. and in his Viridian Gym, and Persian is his famous pampered pet, joining his team in Pokémon Yellow."),
+  ("DEFENSE",5,"stat:defense",["Cloyster","Onix","Sandslash","Marowak"],"The four toughest shells, scales and skulls on the board: Cloyster (180) and Onix (160) have two of the highest base Defense stats of all the original 151, and Sandslash and Marowak both have a sturdy 110."),
+  ("MOUSE",4,"genus:mouse",["Raticate","Raichu","Sandslash"],"The Pokédex officially files all three as the 'Mouse Pokémon'. That's no surprise for Raichu, but Raticate looks more like a rat and Sandslash is covered in spines!"),
+  ("MONARCH",4,"lore:monarch",["Nidoqueen","Jynx"],"Two queens: one is there in Nidoqueen's name, while Jynx's Pokédex entry in Pokémon Sword says that in certain parts of Galar it was once feared and worshipped as the Queen of Ice."),
+  ("LIGHTNING-ROD",5,"ability:Lightning Rod",["Raichu","Marowak"],"Both can have the Lightning Rod Ability, which draws in Electric-type moves and turns them into a Special Attack boost. For Raichu it's a rare Hidden Ability; for Marowak, think of that bone held up in a storm."),
+], exclude=sorted(set([n for n,r in FACTS.items() if r["gen"]==1 and (r["base"]["defense"]>=90 or "electric" in r["types"] or "Lightning Rod" in r["abilities"])]+
+    ["Rattata","Sandshrew","Nidoran♀","Nidoran♂","Nidorino","Nidorina","Nidoking","Diglett","Dugtrio","Kangaskhan","Meowth","Machamp","Hypno","Beedrill","Golbat","Arbok",
+     "Butterfree","Dragonair","Gyarados","Exeggutor","Ninetales","Arcanine","Lapras","Dewgong","Wartortle","Squirtle","Venusaur","Metapod","Kakuna","Chansey","Clefable","Ekans"])),
+  hints={"Persian":("FELINE",3,"Persian is the Classy Cat Pokémon -- a sleek, elegant cat with a red jewel on its forehead."),
+         "Nidoqueen":("MOTHER",3,"Nidoqueen is fiercely protective of its young, and will use its scaly body to seal the entrance to its burrow."),
+         "Onix":("BOULDER",2,"Onix is a giant snake made from a long chain of boulders."),
+         "Cloyster":("PEARL",2,"The big black pearl in the middle of Cloyster's shell is actually its face."),
+         "Raticate":("GNAW",3,"Raticate's front teeth never stop growing, so it has to gnaw on hard things to wear them down."),
+         "Raichu":("ZAP",3,"Raichu can release 100,000 volts -- enough to knock out a much bigger Pokémon."),
+         "Sandslash":("SPINES",2,"Sandslash's back is covered in sharp spines, and it curls into a prickly ball to protect itself."),
+         "Jynx":("KISS",3,"Jynx's signature move is Lovely Kiss, which puts its target to sleep."),
+         "Marowak":("BONE",2,"Marowak always carries a bone, which it uses as a club and can throw like a boomerang.")})
+board("2027-01-24","mixed","Evil",[
+  ("NIGHT",5,"evo:night",["Gliscor","Obstagoon","Aurorus"],"You have to stay up late for these: Gligar (holding a Razor Fang), Galarian Linoone and Amaura will only evolve into Gliscor, Obstagoon and Aurorus at night."),
+  ("PIERS",4,"trainer:piers",["Obstagoon","Malamar","Skuntank"],"All three are on the team of Piers, the moody rock-star Gym Leader of Spikemuth in Pokémon Sword and Shield, who specialises in Dark types and refuses to use Dynamax."),
+  ("CONTRARY",5,"ability:Contrary",["Malamar","Serperior","Shuckle"],"All three can have the Contrary Ability, which flips stat changes upside down: anything that should lower their stats raises them instead, and vice versa. That's why Serperior loves Leaf Storm -- it gets stronger every time."),
+  ("STENCH",4,"lore:stench",["Skuntank","Garbodor"],"Hold your nose! Skuntank sprays a foul fluid from the tip of its tail, and Garbodor is a walking heap of rubbish that belches poisonous gas. Fittingly, both can also have an Ability called Stench, which can make opponents flinch."),
+  ("UNOVA",3,"region:unova",["Serperior","Garbodor","Excadrill"],"All three first appeared in the Unova region, in Pokémon Black and White: Serperior is the final form of the Grass starter Snivy, Garbodor grew out of the big cities' rubbish, and Excadrill tunnels under the ground."),
+], exclude=sorted(set([n for n,r in FACTS.items() if r["gen"]==5 or "poison" in r["types"] or "dark" in r["types"] or "ghost" in r["types"] or "Contrary" in r["abilities"] or "Stench" in r["abilities"]
+      or any("moon" in x.lower() or "night" in x.lower() for x in r["lore"]+[r["genus"]])]+
+    ["Gligar","Linoone","Zigzagoon","Amaura","Lycanroc","Rockruff","Chimecho","Chingling","Budew","Riolu","Lucario","Frosmoth","Snom","Ursaluna","Ursaring","Teddiursa","Tyrantrum","Tyrunt","Hoothoot","Noctowl","Lunala","Lunatone","Cresselia",
+     "Clefairy","Clefable","Cosmoem","Solgaleo","Espeon","Sylveon","Eevee","Leafeon","Glaceon","Volbeat","Illumise","Sneasel","Toucannon","Gumshoos","Yungoos","Raticate","Marowak","Mothim","Ledian","Ledyba","Rattata","Cubone","Musharna","Oricorio","Kricketune",
+     "Lechonk","Oinkologne","Veluza","Swinub","Goodra","Sliggoo","Bonsly","Sudowoodo","Farfetch'd","Sirfetch'd","Mr. Rime","Runerigus","Perrserker","Cursola","Dudunsparce","Rillaboom","Diglett","Dugtrio","Seviper","Ekans","Lickitung","Lickilicky","Slugma","Magcargo"])
+    -{"Gliscor","Obstagoon","Aurorus","Malamar","Skuntank","Serperior","Shuckle","Garbodor","Excadrill"}),
+  hints={"Gliscor":("PINCERS",2,"Gliscor is a bat-like scorpion that swoops in silently and grabs its prey with big pincers."),
+         "Obstagoon":("BADGER",3,"Obstagoon is a badger dressed like a glam-rock star, black-and-white face paint and all."),
+         "Aurorus":("SAILS",2,"Aurorus is a gentle, long-necked dinosaur with shimmering sails down its neck that glow like the northern lights."),
+         "Malamar":("SQUID",3,"Malamar is an upside-down squid that hypnotises others with its flashing lights."),
+         "Skuntank":("SPRAY",3,"Skuntank can spray its vile-smelling fluid more than 50 metres."),
+         "Serperior":("SNAKE",3,"Serperior is a proud, elegant snake that can stop opponents in their tracks with just a glare."),
+         "Shuckle":("JUICE",3,"Shuckle stores berries inside its shell, where they slowly turn into a delicious juice."),
+         "Garbodor":("RUBBISH",2,"Garbodor is made of rubbish spilling out of a split bin bag."),
+         "Excadrill":("MOLE",3,"Excadrill is a mole with steel claws that lock together into a tunnelling machine.")})

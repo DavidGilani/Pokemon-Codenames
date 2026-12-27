@@ -1,113 +1,5 @@
 [
  {
-  "date": "2026-12-05",
-  "pool": "gen1",
-  "clues": [
-   {
-    "word": "ATTACK",
-    "n": 4,
-    "cat": 5,
-    "m": [
-     "Dragonite",
-     "Kingler",
-     "Machamp",
-     "Pinsir"
-    ]
-   },
-   {
-    "word": "LIFEGUARD",
-    "n": 2,
-    "cat": 3,
-    "m": [
-     "Lapras",
-     "Dragonite"
-    ]
-   },
-   {
-    "word": "WATER",
-    "n": 2,
-    "cat": 1,
-    "m": [
-     "Lapras",
-     "Kingler"
-    ]
-   },
-   {
-    "word": "FRIENDSHIP",
-    "n": 2,
-    "cat": 5,
-    "m": [
-     "Chansey",
-     "Eevee"
-    ]
-   },
-   {
-    "word": "BAKU",
-    "n": 2,
-    "cat": 5,
-    "m": [
-     "Hypno",
-     "Drowzee"
-    ]
-   }
-  ]
- },
- {
-  "date": "2026-12-05",
-  "pool": "mixed",
-  "clues": [
-   {
-    "word": "REGENERATOR",
-    "n": 3,
-    "cat": 5,
-    "m": [
-     "Tangrowth",
-     "Mienshao",
-     "Toxapex"
-    ]
-   },
-   {
-    "word": "BONES",
-    "n": 2,
-    "cat": 2,
-    "m": [
-     "Houndoom",
-     "Mandibuzz"
-    ]
-   },
-   {
-    "word": "UNNERVE",
-    "n": 2,
-    "cat": 5,
-    "m": [
-     "Vespiquen",
-     "Houndoom"
-    ]
-   },
-   {
-    "word": "FEMALE",
-    "n": 4,
-    "cat": 5,
-    "m": [
-     "Vespiquen",
-     "Tsareena",
-     "Salazzle",
-     "Mandibuzz"
-    ]
-   },
-   {
-    "word": "KICK",
-    "n": 3,
-    "cat": 3,
-    "m": [
-     "Mienshao",
-     "Hitmontop",
-     "Tsareena"
-    ]
-   }
-  ]
- },
- {
   "date": "2026-12-06",
   "pool": "gen1",
   "clues": [
@@ -4963,6 +4855,116 @@
      "Crobat",
      "Frosmoth",
      "Espeon"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2027-01-24",
+  "pool": "gen1",
+  "clues": [
+   {
+    "word": "MONARCH",
+    "n": 2,
+    "cat": 4,
+    "m": [
+     "Jynx",
+     "Nidoqueen"
+    ]
+   },
+   {
+    "word": "LIGHTNING-ROD",
+    "n": 2,
+    "cat": 5,
+    "m": [
+     "Marowak",
+     "Raichu"
+    ]
+   },
+   {
+    "word": "MOUSE",
+    "n": 3,
+    "cat": 4,
+    "m": [
+     "Raticate",
+     "Sandslash",
+     "Raichu"
+    ]
+   },
+   {
+    "word": "DEFENSE",
+    "n": 4,
+    "cat": 5,
+    "m": [
+     "Onix",
+     "Cloyster",
+     "Sandslash",
+     "Marowak"
+    ]
+   },
+   {
+    "word": "GIOVANNI",
+    "n": 3,
+    "cat": 3,
+    "m": [
+     "Onix",
+     "Persian",
+     "Nidoqueen"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2027-01-24",
+  "pool": "mixed",
+  "clues": [
+   {
+    "word": "UNOVA",
+    "n": 3,
+    "cat": 3,
+    "m": [
+     "Garbodor",
+     "Excadrill",
+     "Serperior"
+    ]
+   },
+   {
+    "word": "CONTRARY",
+    "n": 3,
+    "cat": 5,
+    "m": [
+     "Shuckle",
+     "Malamar",
+     "Serperior"
+    ]
+   },
+   {
+    "word": "PIERS",
+    "n": 3,
+    "cat": 4,
+    "m": [
+     "Malamar",
+     "Skuntank",
+     "Obstagoon"
+    ]
+   },
+   {
+    "word": "NIGHT",
+    "n": 3,
+    "cat": 5,
+    "m": [
+     "Aurorus",
+     "Gliscor",
+     "Obstagoon"
+    ]
+   },
+   {
+    "word": "STENCH",
+    "n": 2,
+    "cat": 4,
+    "m": [
+     "Garbodor",
+     "Skuntank"
     ]
    }
   ]
