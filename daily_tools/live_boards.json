@@ -1,113 +1,5 @@
 [
  {
-  "date": "2026-12-06",
-  "pool": "gen1",
-  "clues": [
-   {
-    "word": "MINERAL",
-    "n": 3,
-    "cat": 5,
-    "m": [
-     "Onix",
-     "Porygon",
-     "Golem"
-    ]
-   },
-   {
-    "word": "DIGGER",
-    "n": 2,
-    "cat": 3,
-    "m": [
-     "Onix",
-     "Sandshrew"
-    ]
-   },
-   {
-    "word": "SPECIAL",
-    "n": 3,
-    "cat": 5,
-    "m": [
-     "Articuno",
-     "Gengar",
-     "Mewtwo"
-    ]
-   },
-   {
-    "word": "DOPPELGANGER",
-    "n": 3,
-    "cat": 5,
-    "m": [
-     "Gengar",
-     "Mewtwo",
-     "Ditto"
-    ]
-   },
-   {
-    "word": "MOUSE",
-    "n": 2,
-    "cat": 4,
-    "m": [
-     "Rattata",
-     "Sandshrew"
-    ]
-   }
-  ]
- },
- {
-  "date": "2026-12-06",
-  "pool": "mixed",
-  "clues": [
-   {
-    "word": "SUN",
-    "n": 2,
-    "cat": 4,
-    "m": [
-     "Volcarona",
-     "Espeon"
-    ]
-   },
-   {
-    "word": "FUTURE",
-    "n": 3,
-    "cat": 4,
-    "m": [
-     "Xatu",
-     "Delphox",
-     "Espeon"
-    ]
-   },
-   {
-    "word": "GALAR",
-    "n": 3,
-    "cat": 3,
-    "m": [
-     "Yamper",
-     "Cramorant",
-     "Coalossal"
-    ]
-   },
-   {
-    "word": "PUPPY",
-    "n": 3,
-    "cat": 4,
-    "m": [
-     "Rockruff",
-     "Yamper",
-     "Fidough"
-    ]
-   },
-   {
-    "word": "FLAME-BODY",
-    "n": 2,
-    "cat": 5,
-    "m": [
-     "Volcarona",
-     "Coalossal"
-    ]
-   }
-  ]
- },
- {
   "date": "2026-12-07",
   "pool": "gen1",
   "clues": [
@@ -4965,6 +4857,93 @@
     "m": [
      "Garbodor",
      "Skuntank"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2027-01-25",
+  "pool": "gen1",
+  "clues": [
+   {
+    "word": "CLOWN",
+    "n": 1,
+    "cat": 3,
+    "m": [
+     "Mr. Mime"
+    ]
+   },
+   {
+    "word": "FIRE",
+    "n": 3,
+    "cat": 1,
+    "m": [
+     "Charmander",
+     "Magmar",
+     "Moltres"
+    ]
+   },
+   {
+    "word": "POISON",
+    "n": 3,
+    "cat": 1,
+    "m": [
+     "Ekans",
+     "Nidoran♀",
+     "Tentacool"
+    ]
+   },
+   {
+    "word": "ROCK",
+    "n": 2,
+    "cat": 1,
+    "m": [
+     "Graveler",
+     "Omanyte"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2027-01-25",
+  "pool": "mixed",
+  "clues": [
+   {
+    "word": "STEEL",
+    "n": 2,
+    "cat": 1,
+    "m": [
+     "Beldum",
+     "Varoom"
+    ]
+   },
+   {
+    "word": "ICE",
+    "n": 3,
+    "cat": 1,
+    "m": [
+     "Bergmite",
+     "Cetoddle",
+     "Swinub"
+    ]
+   },
+   {
+    "word": "WHALE",
+    "n": 2,
+    "cat": 3,
+    "m": [
+     "Wailmer",
+     "Cetoddle"
+    ]
+   },
+   {
+    "word": "DARK",
+    "n": 3,
+    "cat": 1,
+    "m": [
+     "Houndour",
+     "Zorua",
+     "Sandile"
     ]
    }
   ]

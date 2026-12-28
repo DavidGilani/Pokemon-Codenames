@@ -2847,3 +2847,35 @@ board("2027-01-24","mixed","Evil",[
          "Shuckle":("JUICE",3,"Shuckle stores berries inside its shell, where they slowly turn into a delicious juice."),
          "Garbodor":("RUBBISH",2,"Garbodor is made of rubbish spilling out of a split bin bag."),
          "Excadrill":("MOLE",3,"Excadrill is a mole with steel claws that lock together into a tunnelling machine.")})
+
+# ===== 01-25 Mon : EASY (nightly 2026-12-28) =====
+board("2027-01-25","gen1","Easy",[
+  ("FIRE",1,"type:fire",["Charmander","Magmar","Moltres"],"Charmander, Magmar and Moltres are the board's Fire-types -- the Kanto starter whose tail flame shows how it's feeling, the duck-billed Spitfire Pokémon, and the Legendary bird with blazing wings (Fire/Flying)."),
+  ("POISON",1,"type:poison",["Ekans","Tentacool","Nidoran♀"],"Ekans, Tentacool and Nidoran♀ are the board's Poison-types -- the purple snake whose name is 'snake' backwards, the drifting jellyfish with venomous stingers (Water/Poison), and the little blue Poison Pin Pokémon."),
+  ("ROCK",1,"type:rock",["Graveler","Omanyte"],"Graveler and Omanyte are the board's Rock-types -- a four-armed boulder that tumbles down mountain slopes (Rock/Ground), and an ancient spiral-shelled sea creature brought back from a Helix Fossil (Rock/Water)."),
+  ("CLOWN",3,"job:clown",["Mr. Mime"],"Mr. Mime looks like a circus clown, with its rosy cheeks, big white gloves and tufts of blue hair -- and it performs like a mime artist, making invisible walls out of thin air."),
+], exclude=["Jynx","Hypno","Drowzee","Onix","Hitmonchan","Voltorb","Electrode","Rhyhorn","Gyarados","Dragonite","Charizard","Rapidash","Diglett","Dugtrio","Sandshrew","Eevee","Farfetch'd","Psyduck","Golduck"],
+  hints={"Charmander":("LIZARD",3,"Charmander is the Lizard Pokémon -- a little orange lizard with a flame on the tip of its tail."),
+         "Magmar":("DUCK",2,"Magmar's wide, flat mouth looks just like a duck's bill."),
+         "Moltres":("PHOENIX",3,"Moltres is based on the phoenix, the mythical firebird -- its Pokédex says it heals itself by dipping its body in volcanic magma."),
+         "Ekans":("SNAKE",3,"Ekans is a snake -- just spell its name backwards!"),
+         "Tentacool":("JELLYFISH",3,"Tentacool is the Jellyfish Pokémon -- it drifts in the shallows and stings anything that touches it."),
+         "Nidoran♀":("RABBIT",3,"With its big ears and buck teeth, Nidoran♀ looks a lot like a little rabbit -- one with poisonous spines."),
+         "Graveler":("ROLLING",3,"Graveler gets around by rolling down mountain slopes, crushing anything in its path."),
+         "Omanyte":("FOSSIL",3,"Omanyte is brought back to life from the Helix Fossil found in Mt. Moon."),
+         "Mr. Mime":("GLOVES",2,"Mr. Mime has big white hands that look just like a performer's gloves.")})
+board("2027-01-25","mixed","Easy",[
+  ("ICE",1,"type:ice",["Cetoddle","Swinub","Bergmite"],"Cetoddle, Swinub and Bergmite are the board's Ice-types -- Paldea's little walking whale, a shaggy piglet that roots about in the snow (Ice/Ground), and a chunk of living ice from Kalos."),
+  ("STEEL",1,"type:steel",["Beldum","Varoom"],"Beldum and Varoom are the board's Steel-types -- a floating iron claw that moves by magnetism (Steel/Psychic), and a living car engine from Paldea (Steel/Poison)."),
+  ("DARK",1,"type:dark",["Houndour","Zorua","Sandile"],"Houndour, Zorua and Sandile are the board's Dark-types -- the fire-breathing hound that hunts in packs (Dark/Fire), the trickster fox that disguises itself as others, and the desert crocodile that hides in the sand (Ground/Dark)."),
+  ("WHALE",3,"arch:whale",["Wailmer","Cetoddle"],"Both are whales: Wailmer is the Ball Whale Pokémon, which bounces about on beaches after filling up with seawater, and Cetoddle is the Terra Whale Pokémon, which left the sea behind to live on land."),
+], exclude=["Wailord","Cetitan","Kyogre","Palafin","Finizen","Lapras","Mantine","Mantyke","Relicanth","Dewgong","Seel","Sharpedo","Ditto","Mew","Magnemite","Rotom","Articuno","Gengar","Haunter","Gastly","Golurk","Golett","Claydol","Baltoy","Registeel","Umbreon","Porygon","Fennekin","Braixen","Delphox","Vulpix","Ninetales","Thievul","Eevee","Marill","Azumarill","Jigglypuff","Wigglytuff","Voltorb","Electrode","Whimsicott","Cottonee","Reuniclus","Duosion","Solosis","Togekiss","Togetic","Togepi","Iron Treads","Iron Bundle","Iron Hands","Iron Jugulis","Iron Moth","Iron Thorns","Iron Valiant","Iron Leaves","Iron Boulder","Iron Crown","Oranguru","Primeape","Mankey","Trapinch","Hippopotas","Hippowdon","Cacnea","Maractus","Sandshrew","Sandslash","Sandygast","Silicobra","Flygon","Vibrava","Lechonk","Oinkologne","Spoink","Grumpig","Tepig","Pignite","Emboar"],
+  hints={"Cetoddle":("TERRA",4,"Cetoddle is the Terra Whale Pokémon, and 'terra' means land: the Pokédex says its kind left the ocean long ago to live on land -- it now walks about on Paldea's snowy Glaseado Mountain."),
+         "Swinub":("PIG",2,"Swinub is the Pig Pokémon -- it sniffs out food with its snout pressed to the ground."),
+         "Bergmite":("GLACIER",3,"Bergmite are found in cold mountains, and they evolve into Avalugg, which looks like a walking slab of glacier."),
+         "Beldum":("MAGNETISM",3,"The Pokédex says Beldum has magnetism instead of blood -- it uses it to float and to talk to others of its kind."),
+         "Varoom":("ENGINE",2,"Varoom looks like a car engine, and its name sounds like one revving up."),
+         "Houndour":("PACK",3,"Houndour hunt as a pack, barking to one another to corner their prey."),
+         "Zorua":("FOX",3,"Zorua is the Tricky Fox Pokémon -- it uses illusions to take on other shapes."),
+         "Sandile":("DESERT",3,"Sandile is the Desert Croc Pokémon -- it lies buried in the sand with only its eyes and nose showing."),
+         "Wailmer":("BALL",2,"Wailmer is as round as a beach ball, and it bounces on the shore like one too.")})
