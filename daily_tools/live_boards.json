@@ -1,107 +1,5 @@
 [
  {
-  "date": "2026-12-07",
-  "pool": "gen1",
-  "clues": [
-   {
-    "word": "PINK",
-    "n": 2,
-    "cat": 1,
-    "m": [
-     "Lickitung",
-     "Jigglypuff"
-    ]
-   },
-   {
-    "word": "HORSESHOE",
-    "n": 1,
-    "cat": 2,
-    "m": [
-     "Magnemite"
-    ]
-   },
-   {
-    "word": "POISON",
-    "n": 3,
-    "cat": 1,
-    "m": [
-     "Zubat",
-     "Ekans",
-     "Bulbasaur"
-    ]
-   },
-   {
-    "word": "STARTER",
-    "n": 2,
-    "cat": 1,
-    "m": [
-     "Charmander",
-     "Bulbasaur"
-    ]
-   },
-   {
-    "word": "FIRE",
-    "n": 3,
-    "cat": 1,
-    "m": [
-     "Vulpix",
-     "Growlithe",
-     "Charmander"
-    ]
-   }
-  ]
- },
- {
-  "date": "2026-12-07",
-  "pool": "mixed",
-  "clues": [
-   {
-    "word": "NORMAL",
-    "n": 3,
-    "cat": 1,
-    "m": [
-     "Skwovet",
-     "Zigzagoon",
-     "Teddiursa"
-    ]
-   },
-   {
-    "word": "SUSHI",
-    "n": 1,
-    "cat": 3,
-    "m": [
-     "Tatsugiri"
-    ]
-   },
-   {
-    "word": "AXOLOTL",
-    "n": 1,
-    "cat": 3,
-    "m": [
-     "Wooper"
-    ]
-   },
-   {
-    "word": "LEGENDARY",
-    "n": 2,
-    "cat": 1,
-    "m": [
-     "Lugia",
-     "Ho-Oh"
-    ]
-   },
-   {
-    "word": "FIGHTING",
-    "n": 2,
-    "cat": 1,
-    "m": [
-     "Hawlucha",
-     "Crabrawler"
-    ]
-   }
-  ]
- },
- {
   "date": "2026-12-08",
   "pool": "gen1",
   "clues": [
@@ -4944,6 +4842,107 @@
      "Houndour",
      "Zorua",
      "Sandile"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2027-01-26",
+  "pool": "gen1",
+  "clues": [
+   {
+    "word": "PINK",
+    "n": 2,
+    "cat": 1,
+    "m": [
+     "Slowpoke",
+     "Exeggcute"
+    ]
+   },
+   {
+    "word": "BELT",
+    "n": 1,
+    "cat": 2,
+    "m": [
+     "Machamp"
+    ]
+   },
+   {
+    "word": "SICKLES",
+    "n": 1,
+    "cat": 2,
+    "m": [
+     "Kabutops"
+    ]
+   },
+   {
+    "word": "SURGE",
+    "n": 2,
+    "cat": 3,
+    "m": [
+     "Pikachu",
+     "Voltorb"
+    ]
+   },
+   {
+    "word": "FLYING",
+    "n": 3,
+    "cat": 1,
+    "m": [
+     "Pidgeot",
+     "Charizard",
+     "Zubat"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2027-01-26",
+  "pool": "mixed",
+  "clues": [
+   {
+    "word": "CAKE",
+    "n": 2,
+    "cat": 3,
+    "m": [
+     "Alcremie",
+     "Slurpuff"
+    ]
+   },
+   {
+    "word": "GHOST",
+    "n": 2,
+    "cat": 1,
+    "m": [
+     "Sandygast",
+     "Drifloon"
+    ]
+   },
+   {
+    "word": "GROUND",
+    "n": 2,
+    "cat": 1,
+    "m": [
+     "Mudbray",
+     "Sandygast"
+    ]
+   },
+   {
+    "word": "MUSHROOM",
+    "n": 2,
+    "cat": 2,
+    "m": [
+     "Foongus",
+     "Morelull"
+    ]
+   },
+   {
+    "word": "PAINTER",
+    "n": 2,
+    "cat": 3,
+    "m": [
+     "Smeargle",
+     "Grafaiai"
     ]
    }
   ]

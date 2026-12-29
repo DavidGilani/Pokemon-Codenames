@@ -2879,3 +2879,37 @@ board("2027-01-25","mixed","Easy",[
          "Zorua":("FOX",3,"Zorua is the Tricky Fox Pokémon -- it uses illusions to take on other shapes."),
          "Sandile":("DESERT",3,"Sandile is the Desert Croc Pokémon -- it lies buried in the sand with only its eyes and nose showing."),
          "Wailmer":("BALL",2,"Wailmer is as round as a beach ball, and it bounces on the shore like one too.")})
+
+# ===== 01-26 Tue : MEDIUM (nightly 2026-12-29) =====
+board("2027-01-26","gen1","Medium",[
+  ("FLYING",1,"type:flying",["Charizard","Pidgeot","Zubat"],"Charizard, Pidgeot and Zubat are the board's Flying-types -- the winged final form of Charmander (Fire/Flying), the swift bird with the long, flowing crest (Normal/Flying), and the eyeless bat of every Kanto cave (Poison/Flying)."),
+  ("PINK",1,"colour:pink",["Slowpoke","Exeggcute"],"Both are pink all over: Slowpoke, the dozy riverside daydreamer, and Exeggcute, a huddle of six pink seeds that everyone mistakes for eggs."),
+  ("SURGE",3,"trainer:surge",["Voltorb","Pikachu"],"Lt. Surge, the 'Lightning American' who runs the Vermilion City Gym, sends out Voltorb and Pikachu before his ace Raichu in Pokémon Red and Blue."),
+  ("SICKLES",2,"sprite:sickles",["Kabutops"],"Look at the ends of Kabutops's arms: instead of hands it has two big, curved blades, just like a pair of sickles. The Pokédex says it used them to slice up its prey."),
+  ("BELT",2,"sprite:belt",["Machamp"],"Machamp wears a gold championship-style belt around its waist, like a prize-winning wrestler."),
+], exclude=["Omastar","Omanyte","Raichu","Electabuzz","Magnemite","Magneton","Electrode","Jolteon","Zapdos","Machop","Machoke","Hitmonchan","Hitmonlee","Poliwrath","Scyther","Pinsir","Krabby","Kingler","Sandslash","Paras","Parasect","Kabuto","Dewgong","Porygon","Mew","Mewtwo","Ivysaur","Venusaur","Mr. Mime","Jynx","Hypno","Drowzee","Kangaskhan","Seaking","Staryu","Nidorina","Nidorino","Eevee","Ditto","Rhydon","Beedrill","Farfetch'd","Dratini","Venomoth"],
+  hints={"Charizard":("BLAZE",3,"Charizard's fire is said to burn so hot that it can melt boulders."),
+         "Pidgeot":("BIRD",3,"Pidgeot is the Bird Pokémon -- a big bird of prey that can fly at twice the speed of sound."),
+         "Zubat":("CAVE",3,"Zubat live in dark caves, finding their way with ultrasonic cries because they have no eyes."),
+         "Slowpoke":("DOPEY",3,"Slowpoke is the Dopey Pokémon -- it's so slow-witted that it takes five seconds to notice pain."),
+         "Exeggcute":("SIX",2,"Exeggcute is a group of six -- count the little faces in the cluster."),
+         "Voltorb":("BALL",2,"Voltorb looks just like a Poké Ball, which is how it tricks passing trainers."),
+         "Pikachu":("CHEEKS",2,"Pikachu stores electricity in the pouches in its round red cheeks."),
+         "Kabutops":("FOSSIL",3,"Kabutops evolves from Kabuto, which is brought back to life from the Dome Fossil."),
+         "Machamp":("FOUR",2,"Machamp has four muscular arms, and can throw 1,000 punches in just two seconds.")})
+board("2027-01-26","mixed","Medium",[
+  ("GHOST",1,"type:ghost",["Drifloon","Sandygast"],"Drifloon and Sandygast are the board's Ghost-types -- a balloon said to be formed from wandering spirits (Ghost/Flying), and a haunted sandcastle (Ghost/Ground)."),
+  ("GROUND",1,"type:ground",["Sandygast","Mudbray"],"Sandygast and Mudbray are the board's Ground-types -- the haunted sandcastle (Ghost/Ground), and the sturdy little donkey that loves playing in the mud."),
+  ("PAINTER",3,"job:painter",["Smeargle","Grafaiai"],"Both make art: Smeargle is the Painter Pokémon and uses its tail as a brush, while Grafaiai paints patterns on trees with its fingers, using its own colourful, poisonous saliva."),
+  ("CAKE",3,"food:cake",["Alcremie","Slurpuff"],"Both look good enough to eat: Alcremie is topped with swirls of whipped cream and a sweet decoration, and Slurpuff is a fluffy, frosted treat whose keen nose helps pastry chefs at work."),
+  ("MUSHROOM",2,"object:mushroom",["Foongus","Morelull"],"Both look like mushrooms: Foongus is a toadstool with a Poké Ball pattern on its cap that lures people in, and Morelull is a cluster of little glowing mushrooms from Alola's forests."),
+], exclude=["Crustle","Paras","Parasect","Breloom","Shroomish","Shiinotic","Amoonguss","Toedscool","Toedscruel","Vileplume","Brute Bonnet","Hatenna","Exeggutor","Voltorb","Electrode","Woobat","Swoobat","Sylveon","Floette","Florges","Enamorus","Smoochum","Gardevoir","Ralts","Kirlia","Spritzee","Aromatisse","Pikachu","Raichu","Lickitung","Tsareena","Togepi","Hatterene","Applin","Flapple","Appletun","Dipplin","Hydrapple","Vanillite","Vanillish","Vanilluxe","Swirlix","Milcery","Dachsbun","Fidough","Cherubi","Cherrim","Bounsweet","Steenee","Munchlax","Miltank","Toxtricity","Meloetta","Delibird","Audino","Blissey","Chansey","Happiny","Corphish","Espeon","Zoroark","Zorua","Darkrai","Ditto","Mr. Mime","Mr. Rime","Mime Jr.","Obstagoon","Zigzagoon","Wigglytuff","Ledyba","Ledian","Sudowoodo","Onix","Castform","Absol","Gothitelle","Cresselia","Cosmog","Cosmoem"],
+  hints={"Drifloon":("STRINGS",2,"Drifloon is the Balloon Pokémon -- the Pokédex warns that children who hold on to its strings may be carried away."),
+         "Sandygast":("BEACH",3,"Sandygast is a sandcastle you'll find on the beach, complete with a little toy shovel stuck on top."),
+         "Mudbray":("DONKEY",3,"Mudbray is the Donkey Pokémon -- it can carry loads up to 50 times its own weight."),
+         "Smeargle":("SKETCH",4,"Sketch is Smeargle's signature move, which lets it copy another Pokémon's move for good."),
+         "Grafaiai":("LEMUR",3,"Grafaiai is based on the aye-aye, a wide-eyed lemur with very long fingers."),
+         "Alcremie":("SWEETS",3,"Alcremie is the Cream Pokémon -- it evolves from Milcery when it's given a Sweet to wear, such as a strawberry, and its cream gets richer the happier it feels."),
+         "Slurpuff":("SNIFF",3,"Slurpuff's sense of smell is said to be 100 million times better than a human's."),
+         "Foongus":("DISGUISE",3,"Foongus's cap is a dead ringer for a Poké Ball -- it uses it to lure people close, then puffs out poisonous spores."),
+         "Morelull":("GLOW",3,"Morelull scatters flickering, glowing spores at night that make anyone who sees them sleepy.")})
