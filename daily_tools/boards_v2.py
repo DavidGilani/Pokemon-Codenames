@@ -2913,3 +2913,37 @@ board("2027-01-26","mixed","Medium",[
          "Slurpuff":("SNIFF",3,"Slurpuff's sense of smell is said to be 100 million times better than a human's."),
          "Foongus":("DISGUISE",3,"Foongus's cap is a dead ringer for a Poké Ball -- it uses it to lure people close, then puffs out poisonous spores."),
          "Morelull":("GLOW",3,"Morelull scatters flickering, glowing spores at night that make anyone who sees them sleepy.")})
+
+# ===== 01-27 Wed : CHALLENGING (nightly 2026-12-30) =====
+board("2027-01-27","gen1","Challenging",[
+  ("WATER",1,"type:water",["Seadra","Staryu","Shellder"],"Seadra, Staryu and Shellder are the board's Water-types -- the spiny seahorse, the starfish with a glowing red core, and the clam that's always sticking its tongue out."),
+  ("RODEO",3,"theme:rodeo",["Tauros","Rapidash"],"A rodeo is all about bulls and horses: Tauros is the Wild Bull Pokémon, always itching to charge, and Rapidash is the fiery horse that gallops at around 150 miles per hour."),
+  ("DRILL-PECK",4,"move:drill-peck",["Spearow","Doduo"],"Spearow and Doduo both learn Drill Peck as they level up in Pokémon Red and Blue -- a strong Flying-type move in which the bird spins its beak like a drill."),
+  ("EGG",2,"object:egg",["Chansey"],"Look at Chansey's tummy: it carries a single white egg in its pouch. The Pokédex says the eggs it lays are delicious and packed with nutrition, and it shares them with injured Pokémon."),
+  ("DREAMS",3,"lore:dreams",["Drowzee"],"Drowzee puts people to sleep and then eats their dreams -- the Pokédex says it can tell what you're dreaming about by wiggling its nose. It's based on the baku, the dream-eating tapir of Japanese folklore."),
+], exclude=["Fearow","Dodrio","Zapdos","Articuno","Moltres","Farfetch'd","Pidgey","Pidgeotto","Pidgeot","Exeggcute","Exeggutor","Kangaskhan","Hypno","Gengar","Haunter","Gastly","Jynx","Mew","Mewtwo","Ponyta","Rhyhorn","Rhydon","Clefairy","Clefable","Jigglypuff","Wigglytuff","Snorlax","Ditto","Aerodactyl","Dratini","Dragonair","Eevee","Beedrill","Nidoqueen","Nidoking","Voltorb","Electrode","Arcanine","Lickitung"],
+  hints={"Seadra":("SPINES",2,"Seadra bristles with sharp spines -- the Pokédex warns that touching its fins can leave you numb."),
+         "Staryu":("CORE",2,"Staryu has a red core in its middle, which the Pokédex says flashes at night."),
+         "Shellder":("CLAM",3,"Shellder is the Bivalve Pokémon -- a clam that clamps its two hard halves shut to protect itself."),
+         "Tauros":("TAILS",2,"Tauros has three tails, and whips itself with them to get fired up before it charges."),
+         "Rapidash":("GALLOP",3,"Rapidash loves to run, and its fiery mane streams out behind it as it gallops."),
+         "Spearow":("LOUD",3,"Spearow has a very loud cry -- the Pokédex says it can be heard over half a mile away."),
+         "Doduo":("TWIN",2,"Doduo is the Twin Bird Pokémon -- it has two heads on one round body."),
+         "Chansey":("NURSE",3,"Chansey helps Nurse Joy look after patients at Pokémon Centers in the anime."),
+         "Drowzee":("TRUNK",2,"Drowzee has a short, bendy trunk like a tapir's.")})
+board("2027-01-27","mixed","Challenging",[
+  ("DRAGON",1,"type:dragon",["Duraludon","Dialga","Salamence"],"Duraludon, Dialga and Salamence are the board's Dragon-types -- the walking metal skyscraper (Steel/Dragon), the legendary cover star of Pokémon Diamond (Steel/Dragon), and the red-winged final form of Bagon (Dragon/Flying)."),
+  ("RAIHAN",3,"trainer:raihan",["Duraludon","Torkoal","Sandaconda"],"Raihan is the selfie-loving Gym Leader of Hammerlocke in Pokémon Sword and Shield. Duraludon is his ace, Sandaconda whips up sandstorms in his Gym battle, and Torkoal brings the sunshine in the Champion Cup."),
+  ("TURTLE",3,"arch:turtle",["Torkoal","Torterra"],"Both are giant turtles or tortoises: Torkoal burns coal inside its shell and puffs out smoke, while Torterra carries a whole tree on its back."),
+  ("TIME",4,"lore:time",["Dialga","Celebi"],"Both are masters of time: Sinnoh legend says time began to flow when Dialga was born, and Celebi is the Time Travel Pokémon, which wanders between the past and the future."),
+  ("HEART",2,"shape:heart",["Luvdisc","Alomomola"],"Both pink fish are shaped like a heart: Luvdisc is a simple love-heart with a face, and Alomomola is a bigger, curvier one with long fins."),
+], exclude=["Turtonator","Drednaw","Chewtle","Squirtle","Wartortle","Blastoise","Shuckle","Tirtouga","Carracosta","Turtwig","Grotle","Terapagos","Flygon","Goodra","Gigalith","Vibrava","Trapinch","Ninetales","Vulpix","Pelipper","Xatu","Natu","Espeon","Arceus","Unown","Hoopa","Woobat","Swoobat","Enamorus","Sylveon","Gardevoir","Smoochum","Jynx","Florges","Floette","Flabébé","Pikachu","Wobbuffet","Wynaut","Cherubi","Cherrim","Audino","Spritzee","Aromatisse","Togekiss","Togetic","Togepi","Ampharos","Xerneas","Yveltal","Solgaleo","Lunala","Gyarados","Charizard","Charmeleon","Aerodactyl","Bagon","Silicobra","Dusknoir","Dusclops","Porygon","Porygon2","Porygon-Z","Iron Treads","Iron Bundle","Iron Hands","Iron Jugulis","Iron Moth","Iron Thorns","Iron Valiant","Iron Leaves","Iron Boulder","Iron Crown","Great Tusk","Scream Tail","Brute Bonnet","Flutter Mane","Slither Wing","Sandy Shocks","Roaring Moon","Walking Wake","Gouging Fire","Raging Bolt","Koraidon","Miraidon","Eldegoss","Lickitung","Comfey","Mew","Illumise","Volbeat","Revavroom","Varoom","Burmy","Weezing","Koffing","Blissey","Chansey","Happiny","Dudunsparce","Dunsparce","Stakataka","Bruxish","Volcanion","Magmortar","Mantine","Emolga"],
+  hints={"Duraludon":("SKYSCRAPER",3,"Duraludon looks like a metal tower block, and its Gigantamax form is an enormous skyscraper."),
+         "Dialga":("MASCOT",3,"Dialga is the mascot on the cover of Pokémon Diamond, and has a big diamond set in its chest."),
+         "Salamence":("WINGS",3,"The Pokédex says Salamence longed to fly for so long as a Bagon that its body changed and it finally sprouted wings."),
+         "Torkoal":("SMOKE",3,"Torkoal burns coal inside its body and blows smoke out of its nostrils."),
+         "Sandaconda":("SNAKE",3,"Sandaconda is the Sand Snake Pokémon -- it coils up its body and blasts sand out of its nose."),
+         "Torterra":("TREE",2,"Torterra has a tree growing on its back, and small Pokémon sometimes make their nests there."),
+         "Celebi":("FOREST",3,"Celebi is a guardian of the forest -- plants flourish wherever it has been."),
+         "Luvdisc":("COUPLES",3,"Luvdisc is the Rendezvous Pokémon -- it's said that couples who find one are blessed with everlasting love."),
+         "Alomomola":("CARING",4,"Alomomola is the Caring Pokémon -- it hugs injured Pokémon in its fins and heals them with its special slime.")})

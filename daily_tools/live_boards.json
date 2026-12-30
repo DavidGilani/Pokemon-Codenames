@@ -1,105 +1,5 @@
 [
  {
-  "date": "2026-12-08",
-  "pool": "gen1",
-  "clues": [
-   {
-    "word": "MOLE",
-    "n": 1,
-    "cat": 3,
-    "m": [
-     "Diglett"
-    ]
-   },
-   {
-    "word": "ELECTRIC",
-    "n": 2,
-    "cat": 1,
-    "m": [
-     "Raichu",
-     "Jolteon"
-    ]
-   },
-   {
-    "word": "LORELEI",
-    "n": 3,
-    "cat": 3,
-    "m": [
-     "Dewgong",
-     "Slowbro",
-     "Cloyster"
-    ]
-   },
-   {
-    "word": "ROCK",
-    "n": 2,
-    "cat": 1,
-    "m": [
-     "Rhyhorn",
-     "Geodude"
-    ]
-   },
-   {
-    "word": "BALLOON",
-    "n": 1,
-    "cat": 4,
-    "m": [
-     "Wigglytuff"
-    ]
-   }
-  ]
- },
- {
-  "date": "2026-12-08",
-  "pool": "mixed",
-  "clues": [
-   {
-    "word": "TAILOR",
-    "n": 1,
-    "cat": 3,
-    "m": [
-     "Leavanny"
-    ]
-   },
-   {
-    "word": "DRAGON",
-    "n": 2,
-    "cat": 1,
-    "m": [
-     "Turtonator",
-     "Gible"
-    ]
-   },
-   {
-    "word": "MOUSTACHE",
-    "n": 2,
-    "cat": 2,
-    "m": [
-     "Stoutland",
-     "Whiscash"
-    ]
-   },
-   {
-    "word": "DARK",
-    "n": 3,
-    "cat": 1,
-    "m": [
-     "Impidimp",
-     "Sableye",
-     "Zorua"
-    ]
-   },
-   {
-    "word": "PAINTER",
-    "n": 1,
-    "cat": 3,
-    "m": [
-     "Smeargle"
-    ]
-   }
-  ]
- },
- {
   "date": "2026-12-09",
   "pool": "gen1",
   "clues": [
@@ -4943,6 +4843,109 @@
     "m": [
      "Smeargle",
      "Grafaiai"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2027-01-27",
+  "pool": "gen1",
+  "clues": [
+   {
+    "word": "RODEO",
+    "n": 2,
+    "cat": 3,
+    "m": [
+     "Rapidash",
+     "Tauros"
+    ]
+   },
+   {
+    "word": "WATER",
+    "n": 3,
+    "cat": 1,
+    "m": [
+     "Seadra",
+     "Shellder",
+     "Staryu"
+    ]
+   },
+   {
+    "word": "EGG",
+    "n": 1,
+    "cat": 2,
+    "m": [
+     "Chansey"
+    ]
+   },
+   {
+    "word": "DREAMS",
+    "n": 1,
+    "cat": 3,
+    "m": [
+     "Drowzee"
+    ]
+   },
+   {
+    "word": "DRILL-PECK",
+    "n": 2,
+    "cat": 4,
+    "m": [
+     "Doduo",
+     "Spearow"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2027-01-27",
+  "pool": "mixed",
+  "clues": [
+   {
+    "word": "DRAGON",
+    "n": 3,
+    "cat": 1,
+    "m": [
+     "Salamence",
+     "Dialga",
+     "Duraludon"
+    ]
+   },
+   {
+    "word": "HEART",
+    "n": 2,
+    "cat": 2,
+    "m": [
+     "Alomomola",
+     "Luvdisc"
+    ]
+   },
+   {
+    "word": "RAIHAN",
+    "n": 3,
+    "cat": 3,
+    "m": [
+     "Torkoal",
+     "Sandaconda",
+     "Duraludon"
+    ]
+   },
+   {
+    "word": "TIME",
+    "n": 2,
+    "cat": 4,
+    "m": [
+     "Dialga",
+     "Celebi"
+    ]
+   },
+   {
+    "word": "TURTLE",
+    "n": 2,
+    "cat": 3,
+    "m": [
+     "Torterra",
+     "Torkoal"
     ]
    }
   ]
