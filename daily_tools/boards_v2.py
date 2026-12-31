@@ -2947,3 +2947,45 @@ board("2027-01-27","mixed","Challenging",[
          "Celebi":("FOREST",3,"Celebi is a guardian of the forest -- plants flourish wherever it has been."),
          "Luvdisc":("COUPLES",3,"Luvdisc is the Rendezvous Pokémon -- it's said that couples who find one are blessed with everlasting love."),
          "Alomomola":("CARING",4,"Alomomola is the Caring Pokémon -- it hugs injured Pokémon in its fins and heals them with its special slime.")})
+
+# ===== 2027-01-28 Thu : HARD (nightly 2026-12-31) =====
+board("2027-01-28","gen1","Hard",[
+  ("SPOTS",2,"sprite:spots",["Vileplume","Venusaur"],"Look at the flowers they carry: Vileplume's enormous red petals and Venusaur's big pink ones are both dotted with pale spots."),
+  ("COVER",3,"games:cover",["Venusaur","Blastoise"],"Both were cover stars of the very first games: Venusaur fronted Pokémon Green in Japan (and later LeafGreen), while Blastoise was on the front of Pokémon Blue."),
+  ("STING",3,"trait:sting",["Beedrill","Tentacruel"],"Don't touch! Beedrill has poisonous stingers on its forelegs and tail, and Tentacruel is a jellyfish that traps its prey in a net of 80 stinging tentacles."),
+  ("CERULEAN-CAVE",4,"place:cerulean-cave",["Mewtwo","Ditto","Wigglytuff"],"All three live in Cerulean Cave, the dungeon that only opens once you've become Champion in Red and Blue. Wild Ditto and Wigglytuff roam its floors, and Mewtwo waits at the very bottom."),
+  ("GENDERLESS",5,"gender:genderless",["Mewtwo","Ditto","Mew"],"None of these three has a gender in the games. Mew and Mewtwo can't breed at all, while Ditto famously makes up for it by pairing with almost anything."),
+], exclude=sorted((set([n for n in GEN1 if FACTS[n]["gender"]=="genderless" or "water" in FACTS[n]["types"]])|
+   {"Golbat","Zubat","Hypno","Drowzee","Dodrio","Doduo","Venomoth","Venonat","Arbok","Ekans","Sandslash","Sandshrew","Kadabra","Alakazam","Abra","Parasect","Paras","Raichu","Pikachu","Rhydon","Rhyhorn","Marowak","Cubone",
+    "Chansey","Gloom","Oddish","Weepinbell","Bellsprout","Victreebel","Lickitung","Graveler","Geodude","Golem","Machoke","Primeape","Jigglypuff","Clefairy","Clefable",
+    "Charizard","Charmeleon","Charmander","Ivysaur","Bulbasaur","Eevee","Nidoran♀","Nidoran♂","Nidorina","Nidorino","Nidoqueen","Nidoking","Weedle","Kakuna","Caterpie","Butterfree","Exeggutor","Jynx"})
+   -{"Mewtwo","Ditto","Mew","Blastoise","Tentacruel","Wigglytuff"}),
+  hints={"Vileplume":("PARASOL",3,"Vileplume's petals are the largest in the world, sitting on its head like a parasol and shaking out clouds of toxic pollen."),
+         "Venusaur":("GRASS",1,"Venusaur is a Grass-type (Grass/Poison), and the final form of the very first Pokémon in the Pokédex."),
+         "Blastoise":("TURTLE",3,"Blastoise is a giant turtle with a pair of water cannons sticking out of its shell."),
+         "Beedrill":("BUG",1,"Beedrill is a Bug-type (Bug/Poison) that attacks in angry swarms."),
+         "Tentacruel":("JELLYFISH",3,"Tentacruel is a huge jellyfish. The red gems on its head glow before it blasts out sound waves."),
+         "Mewtwo":("CLONE",3,"Mewtwo was created by scientists tinkering with the genes of a legendary Pokémon."),
+         "Ditto":("BLOB",2,"Ditto is a shapeless pink-purple blob with a tiny, simple smiley face."),
+         "Wigglytuff":("BUNNY",3,"Wigglytuff is a pink balloon bunny with long ears and incredibly soft fur."),
+         "Mew":("DNA",4,"Mew is said to carry the DNA of every single Pokémon, which is why it can learn every TM in the original games.")})
+board("2027-01-28","mixed","Hard",[
+  ("PENGUIN",3,"arch:penguin",["Empoleon","Eiscue"],"Two penguins: Empoleon is a regal emperor penguin whose beak forms a trident-shaped crown, and Eiscue is a penguin that keeps its head cool inside a big block of ice."),
+  ("SPORTS",3,"job:sports",["Passimian","Crabrawler"],"Passimian troops play like a rugby team, passing berries around as if they were balls, and Crabrawler is the Boxing Pokémon, guarding its face with its pincers while it waits to throw a punch."),
+  ("HISUI",4,"region:hisui",["Ursaluna","Kleavor","Overqwil"],"All three are new evolutions from Hisui, the ancient version of Sinnoh in Legends: Arceus. Ursaluna evolves from Ursaring, Kleavor from Scyther and Overqwil from Hisuian Qwilfish."),
+  ("GUTS",5,"ability:guts",["Ursaluna","Swellow","Heracross"],"All three can have the Guts Ability, which boosts their Attack by 50% whenever they're burned, poisoned or suffering another status problem."),
+], exclude=sorted((set([n for n,r in FACTS.items() if "Guts" in r["abilities"] or "fighting" in r["types"] or "penguin" in r["arch"] or r["legendary"] or r["mythical"]])|
+   {"Piplup","Prinplup","Iron Bundle","Delibird","Quaxly","Quaxwell","Cramorant","Wingull","Pelipper","Swanna","Ducklett",
+    "Growlithe","Arcanine","Voltorb","Electrode","Typhlosion","Quilava","Cyndaquil","Qwilfish","Sneasel","Weavile","Samurott","Dewott","Oshawott","Lilligant","Petilil","Zorua","Zoroark","Braviary","Rufflet","Goomy","Sliggoo","Goodra",
+    "Bergmite","Avalugg","Dartrix","Rowlet","Decidueye","Basculin","Basculegion","Sneasler","Wyrdeer","Stantler","Scyther","Scizor","Ursaring","Teddiursa",
+    "Cinderace","Raboot","Scorbunny","Oranguru","Rapidash","Ponyta","Zebstrika","Cyclizar","Incineroar","Electivire","Arrokuda","Barraskewda","Kingler","Krabby","Zeraora"})
+   -{"Empoleon","Eiscue","Passimian","Crabrawler","Ursaluna","Kleavor","Overqwil","Swellow","Heracross"}),
+  hints={"Empoleon":("STEEL",1,"Empoleon is a Steel-type (Water/Steel), and the final form of the Sinnoh starter Piplup."),
+         "Eiscue":("CUBE",2,"Eiscue's head is hidden inside a big cube of ice with a face on it."),
+         "Passimian":("LEMUR",3,"Passimian is a lemur that lives in a troop of 20 or so, all following one boss."),
+         "Crabrawler":("PINCERS",2,"Crabrawler has big, round pincers held up in front of its face like fists."),
+         "Ursaluna":("BEAR",3,"Ursaluna is a huge bear with a full-moon mark on its forehead, which finds buried items with its nose."),
+         "Kleavor":("AXES",2,"Kleavor has heavy stone axes for arms, chipped into shape through years of battles."),
+         "Overqwil":("SPINY",2,"Overqwil is a dark, spiny pufferfish covered in long poisonous spikes."),
+         "Swellow":("BIRD",3,"Swellow is a sleek blue bird based on a swallow, which circles high up and then dives at its prey."),
+         "Heracross":("BEETLE",3,"Heracross is a rhinoceros beetle that can fling away things 100 times its own weight with its horn.")})

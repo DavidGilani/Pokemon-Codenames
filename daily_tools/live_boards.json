@@ -1,105 +1,5 @@
 [
  {
-  "date": "2026-12-09",
-  "pool": "gen1",
-  "clues": [
-   {
-    "word": "JELLYFISH",
-    "n": 2,
-    "cat": 3,
-    "m": [
-     "Tentacruel",
-     "Tentacool"
-    ]
-   },
-   {
-    "word": "SKULL",
-    "n": 1,
-    "cat": 2,
-    "m": [
-     "Cubone"
-    ]
-   },
-   {
-    "word": "KOGA",
-    "n": 2,
-    "cat": 3,
-    "m": [
-     "Venomoth",
-     "Muk"
-    ]
-   },
-   {
-    "word": "ROADBLOCK",
-    "n": 1,
-    "cat": 4,
-    "m": [
-     "Snorlax"
-    ]
-   },
-   {
-    "word": "GRASS",
-    "n": 3,
-    "cat": 1,
-    "m": [
-     "Exeggcute",
-     "Ivysaur",
-     "Tangela"
-    ]
-   }
-  ]
- },
- {
-  "date": "2026-12-09",
-  "pool": "mixed",
-  "clues": [
-   {
-    "word": "BUILDER",
-    "n": 1,
-    "cat": 3,
-    "m": [
-     "Timburr"
-    ]
-   },
-   {
-    "word": "SHOVEL",
-    "n": 2,
-    "cat": 2,
-    "m": [
-     "Palossand",
-     "Sandygast"
-    ]
-   },
-   {
-    "word": "FLYING",
-    "n": 3,
-    "cat": 1,
-    "m": [
-     "Wattrel",
-     "Starly",
-     "Rookidee"
-    ]
-   },
-   {
-    "word": "RIVALS",
-    "n": 2,
-    "cat": 4,
-    "m": [
-     "Zangoose",
-     "Seviper"
-    ]
-   },
-   {
-    "word": "SWEETS",
-    "n": 1,
-    "cat": 3,
-    "m": [
-     "Swirlix"
-    ]
-   }
-  ]
- },
- {
   "date": "2026-12-10",
   "pool": "gen1",
   "clues": [
@@ -4946,6 +4846,103 @@
     "m": [
      "Torterra",
      "Torkoal"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2027-01-28",
+  "pool": "gen1",
+  "clues": [
+   {
+    "word": "STING",
+    "n": 2,
+    "cat": 3,
+    "m": [
+     "Beedrill",
+     "Tentacruel"
+    ]
+   },
+   {
+    "word": "GENDERLESS",
+    "n": 3,
+    "cat": 5,
+    "m": [
+     "Mewtwo",
+     "Ditto",
+     "Mew"
+    ]
+   },
+   {
+    "word": "CERULEAN-CAVE",
+    "n": 3,
+    "cat": 4,
+    "m": [
+     "Mewtwo",
+     "Wigglytuff",
+     "Ditto"
+    ]
+   },
+   {
+    "word": "SPOTS",
+    "n": 2,
+    "cat": 2,
+    "m": [
+     "Venusaur",
+     "Vileplume"
+    ]
+   },
+   {
+    "word": "COVER",
+    "n": 2,
+    "cat": 3,
+    "m": [
+     "Venusaur",
+     "Blastoise"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2027-01-28",
+  "pool": "mixed",
+  "clues": [
+   {
+    "word": "PENGUIN",
+    "n": 2,
+    "cat": 3,
+    "m": [
+     "Empoleon",
+     "Eiscue"
+    ]
+   },
+   {
+    "word": "GUTS",
+    "n": 3,
+    "cat": 5,
+    "m": [
+     "Ursaluna",
+     "Swellow",
+     "Heracross"
+    ]
+   },
+   {
+    "word": "SPORTS",
+    "n": 2,
+    "cat": 3,
+    "m": [
+     "Crabrawler",
+     "Passimian"
+    ]
+   },
+   {
+    "word": "HISUI",
+    "n": 3,
+    "cat": 4,
+    "m": [
+     "Ursaluna",
+     "Kleavor",
+     "Overqwil"
     ]
    }
   ]
