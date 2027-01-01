@@ -1,105 +1,5 @@
 [
  {
-  "date": "2026-12-10",
-  "pool": "gen1",
-  "clues": [
-   {
-    "word": "TELEPORT",
-    "n": 1,
-    "cat": 4,
-    "m": [
-     "Abra"
-    ]
-   },
-   {
-    "word": "TEMPER",
-    "n": 2,
-    "cat": 3,
-    "m": [
-     "Tauros",
-     "Primeape"
-    ]
-   },
-   {
-    "word": "SHELLFISH",
-    "n": 2,
-    "cat": 4,
-    "m": [
-     "Blastoise",
-     "Kabuto"
-    ]
-   },
-   {
-    "word": "ROCKET",
-    "n": 2,
-    "cat": 3,
-    "m": [
-     "Meowth",
-     "Victreebel"
-    ]
-   },
-   {
-    "word": "FLOWER",
-    "n": 2,
-    "cat": 2,
-    "m": [
-     "Gloom",
-     "Venusaur"
-    ]
-   }
-  ]
- },
- {
-  "date": "2026-12-10",
-  "pool": "mixed",
-  "clues": [
-   {
-    "word": "EGYPT",
-    "n": 2,
-    "cat": 4,
-    "m": [
-     "Cofagrigus",
-     "Sigilyph"
-    ]
-   },
-   {
-    "word": "VOLCANO",
-    "n": 3,
-    "cat": 4,
-    "m": [
-     "Camerupt",
-     "Heatran",
-     "Magcargo"
-    ]
-   },
-   {
-    "word": "SLEUTH",
-    "n": 1,
-    "cat": 3,
-    "m": [
-     "Gumshoos"
-    ]
-   },
-   {
-    "word": "PEPPER",
-    "n": 1,
-    "cat": 3,
-    "m": [
-     "Scovillain"
-    ]
-   },
-   {
-    "word": "CANNON",
-    "n": 2,
-    "cat": 2,
-    "m": [
-     "Clawitzer",
-     "Octillery"
-    ]
-   }
-  ]
- },
- {
   "date": "2026-12-11",
   "pool": "gen1",
   "clues": [
@@ -4943,6 +4843,102 @@
      "Ursaluna",
      "Kleavor",
      "Overqwil"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2027-01-29",
+  "pool": "gen1",
+  "clues": [
+   {
+    "word": "TRADE",
+    "n": 3,
+    "cat": 5,
+    "m": [
+     "Gengar",
+     "Golem",
+     "Kadabra"
+    ]
+   },
+   {
+    "word": "THREE",
+    "n": 3,
+    "cat": 2,
+    "m": [
+     "Exeggutor",
+     "Dugtrio",
+     "Dodrio"
+    ]
+   },
+   {
+    "word": "LORELEI",
+    "n": 2,
+    "cat": 3,
+    "m": [
+     "Lapras",
+     "Slowbro"
+    ]
+   },
+   {
+    "word": "MIGRAINE",
+    "n": 2,
+    "cat": 4,
+    "m": [
+     "Psyduck",
+     "Kadabra"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2027-01-29",
+  "pool": "mixed",
+  "clues": [
+   {
+    "word": "SPACE",
+    "n": 3,
+    "cat": 3,
+    "m": [
+     "Beheeyem",
+     "Deoxys",
+     "Palkia"
+    ]
+   },
+   {
+    "word": "CLOUD",
+    "n": 2,
+    "cat": 2,
+    "m": [
+     "Altaria",
+     "Castform"
+    ]
+   },
+   {
+    "word": "KNIGHT",
+    "n": 2,
+    "cat": 3,
+    "m": [
+     "Sirfetch'd",
+     "Escavalier"
+    ]
+   },
+   {
+    "word": "PEARL",
+    "n": 2,
+    "cat": 4,
+    "m": [
+     "Grumpig",
+     "Palkia"
+    ]
+   },
+   {
+    "word": "SPEED",
+    "n": 2,
+    "cat": 5,
+    "m": [
+     "Deoxys",
+     "Ninjask"
     ]
    }
   ]

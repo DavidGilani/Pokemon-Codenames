@@ -2989,3 +2989,45 @@ board("2027-01-28","mixed","Hard",[
          "Overqwil":("SPINY",2,"Overqwil is a dark, spiny pufferfish covered in long poisonous spikes."),
          "Swellow":("BIRD",3,"Swellow is a sleek blue bird based on a swallow, which circles high up and then dives at its prey."),
          "Heracross":("BEETLE",3,"Heracross is a rhinoceros beetle that can fling away things 100 times its own weight with its horn.")})
+
+# ===== 2027-01-29 Fri : HARD (nightly 2027-01-01) =====
+board("2027-01-29","gen1","Hard",[
+  ("MIGRAINE",4,"lore:headache",["Psyduck","Kadabra"],"Psyduck suffers from constant headaches, and unleashes strange psychic powers when they get really bad. Kadabra hands them out instead: the Pokédex says it gives off special alpha waves that make anyone standing nearby get a headache."),
+  ("TRADE",5,"evo:trade",["Kadabra","Gengar","Golem"],"You need a friend for these. Kadabra only evolves (into Alakazam) when it's traded, and the usual way to get a Gengar or a Golem is to trade a Haunter or a Graveler."),
+  ("LORELEI",3,"trainer:lorelei",["Lapras","Slowbro"],"Lorelei is the glasses-wearing Ice specialist who is first up in the Elite Four in Red and Blue. Lapras is her strongest Pokémon, and Slowbro is the surprise non-Ice member of her team."),
+  ("THREE",2,"sprite:three",["Dodrio","Dugtrio","Exeggutor"],"Count the heads: Dodrio has three on long necks, Dugtrio is three moles popping out of the ground together, and Exeggutor is a walking palm tree with three grinning faces."),
+], exclude=["Jynx","Dewgong","Cloyster","Seel","Shellder","Articuno","Slowpoke",
+    "Alakazam","Abra","Machamp","Machoke","Machop","Graveler","Geodude","Haunter","Gastly","Onix","Scyther","Seadra","Porygon","Poliwhirl","Poliwag","Electabuzz","Magmar","Rhydon",
+    "Farfetch'd","Mr. Mime","Lickitung","Golduck","Hypno","Drowzee","Mewtwo",
+    "Magneton","Exeggcute","Diglett","Doduo","Zapdos","Moltres","Weezing"],
+  hints={"Psyduck":("CONFUSED",3,"Psyduck always looks baffled, clutching its head with both hands."),
+         "Kadabra":("SPOON",2,"Kadabra holds a silver spoon, which it uses to strengthen its psychic powers."),
+         "Gengar":("GHOST",1,"Gengar is a Ghost-type (Ghost/Poison) that hides in the shadows with a wide grin."),
+         "Golem":("BOULDER",2,"Golem's body is a huge round boulder, with a head and limbs sticking out."),
+         "Lapras":("FERRY",3,"Lapras loves carrying people across the sea on its back, like a gentle ferry."),
+         "Slowbro":("SHELL",2,"Slowbro has a spiral shell with a face clamped onto the end of its tail."),
+         "Dodrio":("BIRD",3,"Dodrio is a big running bird that can barely fly but sprints at up to 40 mph."),
+         "Dugtrio":("BURROW",3,"Dugtrio is a team of moles that can dig more than 60 miles underground."),
+         "Exeggutor":("PALM",2,"Exeggutor looks like a palm tree with legs, and it's known as the Walking Jungle.")})
+board("2027-01-29","mixed","Hard",[
+  ("SPEED",5,"stat:speed",["Ninjask","Deoxys"],"Two of the fastest Pokémon ever: Ninjask has a base Speed of 160 and moves so quickly it can seem invisible, while Deoxys has 150 -- or a blistering 180 in its Speed Forme."),
+  ("SPACE",3,"theme:space",["Deoxys","Beheeyem","Palkia"],"Deoxys is a space virus that fell to Earth on a meteorite, Beheeyem is modelled on the big-headed aliens of UFO stories, and Palkia is the legendary Pokémon said to rule over space itself."),
+  ("KNIGHT",3,"job:knight",["Escavalier","Sirfetch'd"],"Both are armed like medieval knights. Escavalier wears a suit of armour and carries two lances, while the noble Sirfetch'd fights with a leek for a lance and a thick leaf for a shield."),
+  ("PEARL",4,"lore:pearl",["Palkia","Grumpig"],"Palkia is the cover star of Pokémon Pearl and has a big round pearl set in each shoulder, while Grumpig uses the black pearls on its body to boost its psychic powers."),
+  ("CLOUD",2,"object:cloud",["Altaria","Castform"],"Altaria's fluffy white wings look just like cotton-wool clouds, and little grey Castform has a wispy cloud for a body, changing its shape with the weather."),
+], exclude=sorted((set([n for n,r in FACTS.items() if r["base"]["speed"]>=115 or r["legendary"] or r["mythical"]])|
+   {"Ceruledge","Armarouge","Charcadet","Aegislash","Doublade","Honedge","Gallade","Bisharp","Pawniard","Kingambit","Falinks","Golurk","Golett","Samurott","Dewott","Karrablast","Shelmet","Farfetch'd",
+    "Nihilego","Buzzwole","Pheromosa","Xurkitree","Celesteela","Kartana","Guzzlord","Poipole","Naganadel","Stakataka","Blacephalon",
+    "Golduck","Persian","Espeon","Unown","Elgyem","Starmie","Staryu","Clefairy","Clefable","Cleffa","Orbeetle","Dottler","Lunatone","Solrock","Minior","Claydol","Baltoy","Sigilyph","Porygon-Z","Kricketune","Metagross","Metang","Beldum","Reuniclus","Duosion","Solosis","Inkay","Malamar",
+    "Shellder","Cloyster","Clamperl","Gorebyss","Huntail","Spoink","Milotic","Primarina","Dragonair","Dratini",
+    "Swablu","Drifblim","Drifloon","Whimsicott","Cottonee","Pelipper","Wingull","Kilowattrel","Wattrel","Koffing","Weezing","Gastly","Haunter","Mareep","Flaaffy","Wooloo","Dubwool","Jumpluff","Skiploom","Hoppip","Eldegoss","Gossifleur","Vanillite","Vanillish","Vanilluxe","Togekiss","Torkoal","Coalossal","Noivern","Gyarados","Goodra","Aurorus","Amaura","Dragonite","Cinccino","Frosmoth","Snom","Slurpuff","Swirlix","Swanna","Yanma","Nincada","Shedinja"})
+   -{"Ninjask","Deoxys","Beheeyem","Escavalier","Sirfetch'd","Palkia","Grumpig","Altaria","Castform"}),
+  hints={"Ninjask":("CICADA",3,"Ninjask is a cicada, and its cry is so loud and constant that listening to it gives people headaches."),
+         "Deoxys":("DNA",3,"Deoxys is named after deoxyribonucleic acid, better known as DNA, and its arms even twist like a double helix."),
+         "Beheeyem":("BUTTONS",2,"Beheeyem has three coloured lights on the end of each arm, like the buttons on a control panel."),
+         "Escavalier":("STEEL",1,"Escavalier is a Steel-type (Bug/Steel) wearing the shell it took from a Shelmet."),
+         "Sirfetch'd":("LEEK",2,"Sirfetch'd carries an enormous leek, and retires from battle when it finally withers."),
+         "Palkia":("SINNOH",3,"Palkia is one of the legendary dragons of the Sinnoh region, alongside Dialga and Giratina."),
+         "Grumpig":("DANCER",3,"Grumpig is a dancing pig that uses odd steps to put its foes under its control."),
+         "Altaria":("HUMMING",4,"Altaria is the Humming Pokémon, which sings in a beautiful soprano voice as it flies."),
+         "Castform":("WEATHER",3,"Castform is the Weather Pokémon: its Forecast Ability changes its form and type in sun, rain and snow.")})
