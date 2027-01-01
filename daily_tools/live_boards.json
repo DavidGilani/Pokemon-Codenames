@@ -4942,5 +4942,2980 @@
     ]
    }
   ]
+ },
+ {
+  "date": "2027-01-30",
+  "pool": "gen1",
+  "clues": [
+   {
+    "word": "SHELL",
+    "n": 2,
+    "cat": 2,
+    "m": [
+     "Wartortle",
+     "Omastar"
+    ]
+   },
+   {
+    "word": "LANCE",
+    "n": 2,
+    "cat": 4,
+    "m": [
+     "Dragonite",
+     "Aerodactyl"
+    ]
+   },
+   {
+    "word": "HEAVYWEIGHT",
+    "n": 2,
+    "cat": 5,
+    "m": [
+     "Snorlax",
+     "Dragonite"
+    ]
+   },
+   {
+    "word": "BUG",
+    "n": 3,
+    "cat": 1,
+    "m": [
+     "Venonat",
+     "Pinsir",
+     "Paras"
+    ]
+   },
+   {
+    "word": "METRONOME",
+    "n": 2,
+    "cat": 4,
+    "m": [
+     "Snorlax",
+     "Clefairy"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2027-01-30",
+  "pool": "mixed",
+  "clues": [
+   {
+    "word": "HOENN",
+    "n": 4,
+    "cat": 3,
+    "m": [
+     "Volbeat",
+     "Sharpedo",
+     "Mawile",
+     "Cacturne"
+    ]
+   },
+   {
+    "word": "SPEED-BOOST",
+    "n": 2,
+    "cat": 5,
+    "m": [
+     "Venipede",
+     "Sharpedo"
+    ]
+   },
+   {
+    "word": "DESERT",
+    "n": 2,
+    "cat": 3,
+    "m": [
+     "Cacturne",
+     "Hippowdon"
+    ]
+   },
+   {
+    "word": "GUILLOTINE",
+    "n": 2,
+    "cat": 4,
+    "m": [
+     "Axew",
+     "Vikavolt"
+    ]
+   },
+   {
+    "word": "OPAL",
+    "n": 2,
+    "cat": 4,
+    "m": [
+     "Mawile",
+     "Togekiss"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2027-01-31",
+  "pool": "gen1",
+  "clues": [
+   {
+    "word": "SERPENT",
+    "n": 2,
+    "cat": 3,
+    "m": [
+     "Gyarados",
+     "Dratini"
+    ]
+   },
+   {
+    "word": "WATER-STONE",
+    "n": 2,
+    "cat": 5,
+    "m": [
+     "Poliwrath",
+     "Starmie"
+    ]
+   },
+   {
+    "word": "ROYALTY",
+    "n": 3,
+    "cat": 4,
+    "m": [
+     "Nidoking",
+     "Kingler",
+     "Seaking"
+    ]
+   },
+   {
+    "word": "VIRIDIAN",
+    "n": 2,
+    "cat": 4,
+    "m": [
+     "Metapod",
+     "Kakuna"
+    ]
+   },
+   {
+    "word": "THRASH",
+    "n": 2,
+    "cat": 4,
+    "m": [
+     "Nidoking",
+     "Gyarados"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2027-01-31",
+  "pool": "mixed",
+  "clues": [
+   {
+    "word": "SINNOH",
+    "n": 4,
+    "cat": 3,
+    "m": [
+     "Froslass",
+     "Kricketune",
+     "Vespiquen",
+     "Bronzong"
+    ]
+   },
+   {
+    "word": "POPPY",
+    "n": 2,
+    "cat": 4,
+    "m": [
+     "Bronzong",
+     "Tinkaton"
+    ]
+   },
+   {
+    "word": "FEMALE",
+    "n": 4,
+    "cat": 5,
+    "m": [
+     "Froslass",
+     "Vespiquen",
+     "Tsareena",
+     "Tinkaton"
+    ]
+   },
+   {
+    "word": "SING",
+    "n": 3,
+    "cat": 4,
+    "m": [
+     "Minccino",
+     "Kricketune",
+     "Eldegoss"
+    ]
+   },
+   {
+    "word": "ROBIN-HOOD",
+    "n": 1,
+    "cat": 4,
+    "m": [
+     "Decidueye"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2027-02-01",
+  "pool": "gen1",
+  "clues": [
+   {
+    "word": "ELECTRIC",
+    "n": 3,
+    "cat": 1,
+    "m": [
+     "Raichu",
+     "Zapdos",
+     "Jolteon"
+    ]
+   },
+   {
+    "word": "EEVEELUTION",
+    "n": 2,
+    "cat": 1,
+    "m": [
+     "Vaporeon",
+     "Jolteon"
+    ]
+   },
+   {
+    "word": "BROCK",
+    "n": 2,
+    "cat": 3,
+    "m": [
+     "Geodude",
+     "Onix"
+    ]
+   },
+   {
+    "word": "WIZARD",
+    "n": 1,
+    "cat": 3,
+    "m": [
+     "Alakazam"
+    ]
+   },
+   {
+    "word": "BLUE",
+    "n": 3,
+    "cat": 1,
+    "m": [
+     "Poliwhirl",
+     "Vaporeon",
+     "Horsea"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2027-02-01",
+  "pool": "mixed",
+  "clues": [
+   {
+    "word": "FIGHTING",
+    "n": 3,
+    "cat": 1,
+    "m": [
+     "Okidogi",
+     "Infernape",
+     "Throh"
+    ]
+   },
+   {
+    "word": "SNAKE",
+    "n": 2,
+    "cat": 3,
+    "m": [
+     "Snivy",
+     "Seviper"
+    ]
+   },
+   {
+    "word": "LEGENDARY",
+    "n": 3,
+    "cat": 1,
+    "m": [
+     "Tapu Bulu",
+     "Fezandipiti",
+     "Okidogi"
+    ]
+   },
+   {
+    "word": "BELL",
+    "n": 1,
+    "cat": 2,
+    "m": [
+     "Chimecho"
+    ]
+   },
+   {
+    "word": "FAIRY",
+    "n": 3,
+    "cat": 1,
+    "m": [
+     "Tapu Bulu",
+     "Fezandipiti",
+     "Granbull"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2027-02-02",
+  "pool": "gen1",
+  "clues": [
+   {
+    "word": "POKEBALL",
+    "n": 2,
+    "cat": 2,
+    "m": [
+     "Voltorb",
+     "Electrode"
+    ]
+   },
+   {
+    "word": "STARTER",
+    "n": 2,
+    "cat": 1,
+    "m": [
+     "Bulbasaur",
+     "Squirtle"
+    ]
+   },
+   {
+    "word": "KICKER",
+    "n": 1,
+    "cat": 3,
+    "m": [
+     "Hitmonlee"
+    ]
+   },
+   {
+    "word": "BLADES",
+    "n": 2,
+    "cat": 2,
+    "m": [
+     "Scyther",
+     "Kabutops"
+    ]
+   },
+   {
+    "word": "GRASS",
+    "n": 3,
+    "cat": 1,
+    "m": [
+     "Bulbasaur",
+     "Tangela",
+     "Weepinbell"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2027-02-02",
+  "pool": "mixed",
+  "clues": [
+   {
+    "word": "CANNON",
+    "n": 2,
+    "cat": 2,
+    "m": [
+     "Octillery",
+     "Clawitzer"
+    ]
+   },
+   {
+    "word": "MUMMY",
+    "n": 1,
+    "cat": 3,
+    "m": [
+     "Cofagrigus"
+    ]
+   },
+   {
+    "word": "ROCK",
+    "n": 3,
+    "cat": 1,
+    "m": [
+     "Garganacl",
+     "Bastiodon",
+     "Probopass"
+    ]
+   },
+   {
+    "word": "STEEL",
+    "n": 3,
+    "cat": 1,
+    "m": [
+     "Pawniard",
+     "Bastiodon",
+     "Probopass"
+    ]
+   },
+   {
+    "word": "CHEERLEADER",
+    "n": 2,
+    "cat": 3,
+    "m": [
+     "Plusle",
+     "Minun"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2027-02-03",
+  "pool": "gen1",
+  "clues": [
+   {
+    "word": "SKULL",
+    "n": 2,
+    "cat": 2,
+    "m": [
+     "Marowak",
+     "Cubone"
+    ]
+   },
+   {
+    "word": "MISTY",
+    "n": 2,
+    "cat": 3,
+    "m": [
+     "Staryu",
+     "Goldeen"
+    ]
+   },
+   {
+    "word": "FIRE",
+    "n": 3,
+    "cat": 1,
+    "m": [
+     "Arcanine",
+     "Charmeleon",
+     "Flareon"
+    ]
+   },
+   {
+    "word": "OPERA",
+    "n": 1,
+    "cat": 3,
+    "m": [
+     "Jynx"
+    ]
+   },
+   {
+    "word": "MINIMIZE",
+    "n": 2,
+    "cat": 4,
+    "m": [
+     "Staryu",
+     "Muk"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2027-02-03",
+  "pool": "mixed",
+  "clues": [
+   {
+    "word": "SWORD",
+    "n": 2,
+    "cat": 2,
+    "m": [
+     "Aegislash",
+     "Ceruledge"
+    ]
+   },
+   {
+    "word": "ICE",
+    "n": 3,
+    "cat": 1,
+    "m": [
+     "Delibird",
+     "Glalie",
+     "Amaura"
+    ]
+   },
+   {
+    "word": "SINGER",
+    "n": 2,
+    "cat": 3,
+    "m": [
+     "Meloetta",
+     "Primarina"
+    ]
+   },
+   {
+    "word": "JOHTO",
+    "n": 3,
+    "cat": 3,
+    "m": [
+     "Delibird",
+     "Aipom",
+     "Bellossom"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2027-02-04",
+  "pool": "gen1",
+  "clues": [
+   {
+    "word": "PETALS",
+    "n": 2,
+    "cat": 2,
+    "m": [
+     "Venusaur",
+     "Vileplume"
+    ]
+   },
+   {
+    "word": "WATERFALL",
+    "n": 1,
+    "cat": 4,
+    "m": [
+     "Magikarp"
+    ]
+   },
+   {
+    "word": "BLAINE",
+    "n": 2,
+    "cat": 3,
+    "m": [
+     "Magmar",
+     "Rapidash"
+    ]
+   },
+   {
+    "word": "DREAM-EATER",
+    "n": 3,
+    "cat": 4,
+    "m": [
+     "Gastly",
+     "Hypno",
+     "Mr. Mime"
+    ]
+   },
+   {
+    "word": "WASP",
+    "n": 1,
+    "cat": 3,
+    "m": [
+     "Beedrill"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2027-02-04",
+  "pool": "mixed",
+  "clues": [
+   {
+    "word": "SHINOBI",
+    "n": 2,
+    "cat": 4,
+    "m": [
+     "Greninja",
+     "Accelgor"
+    ]
+   },
+   {
+    "word": "RINGS",
+    "n": 1,
+    "cat": 2,
+    "m": [
+     "Umbreon"
+    ]
+   },
+   {
+    "word": "FRUIT",
+    "n": 3,
+    "cat": 3,
+    "m": [
+     "Bounsweet",
+     "Tropius",
+     "Applin"
+    ]
+   },
+   {
+    "word": "REGENERATOR",
+    "n": 3,
+    "cat": 5,
+    "m": [
+     "Mareanie",
+     "Corsola",
+     "Mienshao"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2027-02-05",
+  "pool": "gen1",
+  "clues": [
+   {
+    "word": "BOXER",
+    "n": 1,
+    "cat": 3,
+    "m": [
+     "Hitmonchan"
+    ]
+   },
+   {
+    "word": "WHISKERS",
+    "n": 2,
+    "cat": 2,
+    "m": [
+     "Meowth",
+     "Raticate"
+    ]
+   },
+   {
+    "word": "CONFUSE-RAY",
+    "n": 3,
+    "cat": 4,
+    "m": [
+     "Haunter",
+     "Golbat",
+     "Vulpix"
+    ]
+   },
+   {
+    "word": "JELLYFISH",
+    "n": 1,
+    "cat": 3,
+    "m": [
+     "Tentacool"
+    ]
+   },
+   {
+    "word": "GARY",
+    "n": 2,
+    "cat": 4,
+    "m": [
+     "Nidoqueen",
+     "Blastoise"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2027-02-05",
+  "pool": "mixed",
+  "clues": [
+   {
+    "word": "INTIMIDATE",
+    "n": 3,
+    "cat": 5,
+    "m": [
+     "Maschiff",
+     "Krookodile",
+     "Hitmontop"
+    ]
+   },
+   {
+    "word": "FOX",
+    "n": 2,
+    "cat": 3,
+    "m": [
+     "Fennekin",
+     "Nickit"
+    ]
+   },
+   {
+    "word": "ANCHOR",
+    "n": 1,
+    "cat": 2,
+    "m": [
+     "Dhelmise"
+    ]
+   },
+   {
+    "word": "SELF-DESTRUCT",
+    "n": 3,
+    "cat": 4,
+    "m": [
+     "Baltoy",
+     "Vanilluxe",
+     "Ferroseed"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2027-02-06",
+  "pool": "gen1",
+  "clues": [
+   {
+    "word": "PURPLE",
+    "n": 3,
+    "cat": 1,
+    "m": [
+     "Nidoking",
+     "Gengar",
+     "Rattata"
+    ]
+   },
+   {
+    "word": "ZODIAC",
+    "n": 3,
+    "cat": 4,
+    "m": [
+     "Ponyta",
+     "Rattata",
+     "Tauros"
+    ]
+   },
+   {
+    "word": "DRILL",
+    "n": 2,
+    "cat": 4,
+    "m": [
+     "Rhydon",
+     "Nidoking"
+    ]
+   },
+   {
+    "word": "SPOON",
+    "n": 1,
+    "cat": 2,
+    "m": [
+     "Kadabra"
+    ]
+   },
+   {
+    "word": "MOON-STONE",
+    "n": 3,
+    "cat": 5,
+    "m": [
+     "Clefable",
+     "Nidoking",
+     "Wigglytuff"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2027-02-06",
+  "pool": "mixed",
+  "clues": [
+   {
+    "word": "BELLY-DRUM",
+    "n": 3,
+    "cat": 4,
+    "m": [
+     "Munchlax",
+     "Makuhita",
+     "Zigzagoon"
+    ]
+   },
+   {
+    "word": "DIANTHA",
+    "n": 2,
+    "cat": 4,
+    "m": [
+     "Goodra",
+     "Aurorus"
+    ]
+   },
+   {
+    "word": "NORMAL",
+    "n": 4,
+    "cat": 1,
+    "m": [
+     "Munchlax",
+     "Grafaiai",
+     "Wooloo",
+     "Zigzagoon"
+    ]
+   },
+   {
+    "word": "POISON-TOUCH",
+    "n": 2,
+    "cat": 5,
+    "m": [
+     "Croagunk",
+     "Grafaiai"
+    ]
+   },
+   {
+    "word": "FLEECE",
+    "n": 2,
+    "cat": 2,
+    "m": [
+     "Mareep",
+     "Wooloo"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2027-02-07",
+  "pool": "gen1",
+  "clues": [
+   {
+    "word": "SWORDS-DANCE",
+    "n": 4,
+    "cat": 4,
+    "m": [
+     "Pinsir",
+     "Victreebel",
+     "Farfetch'd",
+     "Kingler"
+    ]
+   },
+   {
+    "word": "LEAF-STONE",
+    "n": 2,
+    "cat": 5,
+    "m": [
+     "Victreebel",
+     "Exeggutor"
+    ]
+   },
+   {
+    "word": "RHINO",
+    "n": 1,
+    "cat": 3,
+    "m": [
+     "Rhyhorn"
+    ]
+   },
+   {
+    "word": "SPANISH",
+    "n": 2,
+    "cat": 4,
+    "m": [
+     "Zapdos",
+     "Moltres"
+    ]
+   },
+   {
+    "word": "JAMES",
+    "n": 2,
+    "cat": 4,
+    "m": [
+     "Victreebel",
+     "Growlithe"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2027-02-07",
+  "pool": "mixed",
+  "clues": [
+   {
+    "word": "MONKEY",
+    "n": 3,
+    "cat": 3,
+    "m": [
+     "Chimchar",
+     "Oranguru",
+     "Panpour"
+    ]
+   },
+   {
+    "word": "STEVEN",
+    "n": 2,
+    "cat": 4,
+    "m": [
+     "Skarmory",
+     "Armaldo"
+    ]
+   },
+   {
+    "word": "DRAGON-DANCE",
+    "n": 2,
+    "cat": 4,
+    "m": [
+     "Kommo-o",
+     "Haxorus"
+    ]
+   },
+   {
+    "word": "ATTACK",
+    "n": 3,
+    "cat": 5,
+    "m": [
+     "Honchkrow",
+     "Armaldo",
+     "Haxorus"
+    ]
+   },
+   {
+    "word": "MOXIE",
+    "n": 2,
+    "cat": 5,
+    "m": [
+     "Honchkrow",
+     "Sandile"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2027-02-08",
+  "pool": "gen1",
+  "clues": [
+   {
+    "word": "VAMPIRE",
+    "n": 1,
+    "cat": 3,
+    "m": [
+     "Zubat"
+    ]
+   },
+   {
+    "word": "PINK",
+    "n": 3,
+    "cat": 1,
+    "m": [
+     "Clefairy",
+     "Chansey",
+     "Jigglypuff"
+    ]
+   },
+   {
+    "word": "MOLE",
+    "n": 1,
+    "cat": 3,
+    "m": [
+     "Diglett"
+    ]
+   },
+   {
+    "word": "PSYCHIC",
+    "n": 2,
+    "cat": 1,
+    "m": [
+     "Starmie",
+     "Abra"
+    ]
+   },
+   {
+    "word": "WATER",
+    "n": 3,
+    "cat": 1,
+    "m": [
+     "Starmie",
+     "Kabuto",
+     "Krabby"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2027-02-08",
+  "pool": "mixed",
+  "clues": [
+   {
+    "word": "CATTLE",
+    "n": 2,
+    "cat": 3,
+    "m": [
+     "Bouffalant",
+     "Miltank"
+    ]
+   },
+   {
+    "word": "PEPPER",
+    "n": 1,
+    "cat": 3,
+    "m": [
+     "Scovillain"
+    ]
+   },
+   {
+    "word": "POISON",
+    "n": 3,
+    "cat": 1,
+    "m": [
+     "Shroodle",
+     "Skuntank",
+     "Overqwil"
+    ]
+   },
+   {
+    "word": "DARK",
+    "n": 3,
+    "cat": 1,
+    "m": [
+     "Skuntank",
+     "Overqwil",
+     "Deino"
+    ]
+   },
+   {
+    "word": "DRAGON",
+    "n": 3,
+    "cat": 1,
+    "m": [
+     "Turtonator",
+     "Goomy",
+     "Deino"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2027-02-09",
+  "pool": "gen1",
+  "clues": [
+   {
+    "word": "FLIPPERS",
+    "n": 2,
+    "cat": 2,
+    "m": [
+     "Lapras",
+     "Seel"
+    ]
+   },
+   {
+    "word": "ORANGE",
+    "n": 3,
+    "cat": 1,
+    "m": [
+     "Arcanine",
+     "Charmander",
+     "Dragonite"
+    ]
+   },
+   {
+    "word": "GREEDY",
+    "n": 2,
+    "cat": 3,
+    "m": [
+     "Snorlax",
+     "Lickitung"
+    ]
+   },
+   {
+    "word": "GROUND",
+    "n": 2,
+    "cat": 1,
+    "m": [
+     "Graveler",
+     "Dugtrio"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2027-02-09",
+  "pool": "mixed",
+  "clues": [
+   {
+    "word": "ELECTRIC",
+    "n": 3,
+    "cat": 1,
+    "m": [
+     "Emolga",
+     "Tynamo",
+     "Wattrel"
+    ]
+   },
+   {
+    "word": "SUGAR",
+    "n": 2,
+    "cat": 3,
+    "m": [
+     "Appletun",
+     "Alcremie"
+    ]
+   },
+   {
+    "word": "FLYING",
+    "n": 3,
+    "cat": 1,
+    "m": [
+     "Noivern",
+     "Emolga",
+     "Wattrel"
+    ]
+   },
+   {
+    "word": "SPEAKERS",
+    "n": 2,
+    "cat": 2,
+    "m": [
+     "Noivern",
+     "Exploud"
+    ]
+   },
+   {
+    "word": "NURSE",
+    "n": 2,
+    "cat": 3,
+    "m": [
+     "Blissey",
+     "Audino"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2027-02-10",
+  "pool": "gen1",
+  "clues": [
+   {
+    "word": "GRASS",
+    "n": 3,
+    "cat": 1,
+    "m": [
+     "Bellsprout",
+     "Exeggcute",
+     "Bulbasaur"
+    ]
+   },
+   {
+    "word": "SPIRAL",
+    "n": 2,
+    "cat": 2,
+    "m": [
+     "Poliwrath",
+     "Poliwhirl"
+    ]
+   },
+   {
+    "word": "ASH",
+    "n": 2,
+    "cat": 3,
+    "m": [
+     "Bulbasaur",
+     "Pikachu"
+    ]
+   },
+   {
+    "word": "TRANSFORM",
+    "n": 2,
+    "cat": 4,
+    "m": [
+     "Mew",
+     "Ditto"
+    ]
+   },
+   {
+    "word": "SAFARI",
+    "n": 2,
+    "cat": 3,
+    "m": [
+     "Exeggcute",
+     "Kangaskhan"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2027-02-10",
+  "pool": "mixed",
+  "clues": [
+   {
+    "word": "ANTLERS",
+    "n": 1,
+    "cat": 2,
+    "m": [
+     "Sawsbuck"
+    ]
+   },
+   {
+    "word": "PALDEA",
+    "n": 3,
+    "cat": 3,
+    "m": [
+     "Greavard",
+     "Dachsbun",
+     "Kingambit"
+    ]
+   },
+   {
+    "word": "BURGLAR",
+    "n": 1,
+    "cat": 3,
+    "m": [
+     "Thievul"
+    ]
+   },
+   {
+    "word": "WEATHER",
+    "n": 2,
+    "cat": 3,
+    "m": [
+     "Kyogre",
+     "Groudon"
+    ]
+   },
+   {
+    "word": "STEEL",
+    "n": 3,
+    "cat": 1,
+    "m": [
+     "Bronzor",
+     "Perrserker",
+     "Kingambit"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2027-02-11",
+  "pool": "gen1",
+  "clues": [
+   {
+    "word": "BACKWARDS",
+    "n": 1,
+    "cat": 4,
+    "m": [
+     "Ekans"
+    ]
+   },
+   {
+    "word": "HEADS",
+    "n": 1,
+    "cat": 2,
+    "m": [
+     "Dodrio"
+    ]
+   },
+   {
+    "word": "BROCK",
+    "n": 3,
+    "cat": 3,
+    "m": [
+     "Geodude",
+     "Onix",
+     "Vulpix"
+    ]
+   },
+   {
+    "word": "PAY-DAY",
+    "n": 2,
+    "cat": 4,
+    "m": [
+     "Persian",
+     "Meowth"
+    ]
+   },
+   {
+    "word": "FISH",
+    "n": 2,
+    "cat": 3,
+    "m": [
+     "Magikarp",
+     "Seaking"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2027-02-11",
+  "pool": "mixed",
+  "clues": [
+   {
+    "word": "AXE",
+    "n": 1,
+    "cat": 2,
+    "m": [
+     "Kleavor"
+    ]
+   },
+   {
+    "word": "TEAM-ROCKET",
+    "n": 2,
+    "cat": 4,
+    "m": [
+     "Mimikyu",
+     "Frillish"
+    ]
+   },
+   {
+    "word": "UNOVA",
+    "n": 3,
+    "cat": 3,
+    "m": [
+     "Scrafty",
+     "Terrakion",
+     "Frillish"
+    ]
+   },
+   {
+    "word": "LEVITATE",
+    "n": 3,
+    "cat": 5,
+    "m": [
+     "Mismagius",
+     "Duskull",
+     "Rotom"
+    ]
+   },
+   {
+    "word": "PUNK",
+    "n": 2,
+    "cat": 3,
+    "m": [
+     "Scrafty",
+     "Obstagoon"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2027-02-12",
+  "pool": "gen1",
+  "clues": [
+   {
+    "word": "GEM",
+    "n": 2,
+    "cat": 2,
+    "m": [
+     "Tentacruel",
+     "Golduck"
+    ]
+   },
+   {
+    "word": "ARMADILLO",
+    "n": 2,
+    "cat": 4,
+    "m": [
+     "Sandshrew",
+     "Sandslash"
+    ]
+   },
+   {
+    "word": "FOSSIL",
+    "n": 2,
+    "cat": 3,
+    "m": [
+     "Aerodactyl",
+     "Omastar"
+    ]
+   },
+   {
+    "word": "SPACE",
+    "n": 1,
+    "cat": 3,
+    "m": [
+     "Clefable"
+    ]
+   },
+   {
+    "word": "DREAM-EATER",
+    "n": 2,
+    "cat": 4,
+    "m": [
+     "Drowzee",
+     "Gastly"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2027-02-12",
+  "pool": "mixed",
+  "clues": [
+   {
+    "word": "MUSKETEER",
+    "n": 2,
+    "cat": 4,
+    "m": [
+     "Virizion",
+     "Cobalion"
+    ]
+   },
+   {
+    "word": "GRUSHA",
+    "n": 2,
+    "cat": 4,
+    "m": [
+     "Frosmoth",
+     "Cetitan"
+    ]
+   },
+   {
+    "word": "MONEY",
+    "n": 1,
+    "cat": 3,
+    "m": [
+     "Gholdengo"
+    ]
+   },
+   {
+    "word": "DANCER",
+    "n": 3,
+    "cat": 3,
+    "m": [
+     "Ludicolo",
+     "Oricorio",
+     "Lilligant"
+    ]
+   },
+   {
+    "word": "MOUSTACHE",
+    "n": 1,
+    "cat": 2,
+    "m": [
+     "Stoutland"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2027-02-13",
+  "pool": "gen1",
+  "clues": [
+   {
+    "word": "BLUE",
+    "n": 4,
+    "cat": 1,
+    "m": [
+     "Poliwag",
+     "Articuno",
+     "Wartortle",
+     "Gyarados"
+    ]
+   },
+   {
+    "word": "WITHDRAW",
+    "n": 2,
+    "cat": 4,
+    "m": [
+     "Slowbro",
+     "Wartortle"
+    ]
+   },
+   {
+    "word": "AGATHA",
+    "n": 2,
+    "cat": 4,
+    "m": [
+     "Arbok",
+     "Haunter"
+    ]
+   },
+   {
+    "word": "TALLEST",
+    "n": 2,
+    "cat": 5,
+    "m": [
+     "Arbok",
+     "Gyarados"
+    ]
+   },
+   {
+    "word": "VOLCANO",
+    "n": 2,
+    "cat": 3,
+    "m": [
+     "Moltres",
+     "Magmar"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2027-02-13",
+  "pool": "mixed",
+  "clues": [
+   {
+    "word": "DEFENCE",
+    "n": 3,
+    "cat": 5,
+    "m": [
+     "Sudowoodo",
+     "Magcargo",
+     "Torkoal"
+    ]
+   },
+   {
+    "word": "PUPPET",
+    "n": 1,
+    "cat": 4,
+    "m": [
+     "Banette"
+    ]
+   },
+   {
+    "word": "STARTER",
+    "n": 3,
+    "cat": 1,
+    "m": [
+     "Sobble",
+     "Mudkip",
+     "Froakie"
+    ]
+   },
+   {
+    "word": "TREE",
+    "n": 2,
+    "cat": 2,
+    "m": [
+     "Sudowoodo",
+     "Abomasnow"
+    ]
+   },
+   {
+    "word": "FLANNERY",
+    "n": 3,
+    "cat": 4,
+    "m": [
+     "Camerupt",
+     "Magcargo",
+     "Torkoal"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2027-02-14",
+  "pool": "gen1",
+  "clues": [
+   {
+    "word": "THUNDER-STONE",
+    "n": 2,
+    "cat": 5,
+    "m": [
+     "Jolteon",
+     "Raichu"
+    ]
+   },
+   {
+    "word": "BIRD",
+    "n": 2,
+    "cat": 3,
+    "m": [
+     "Pidgeot",
+     "Fearow"
+    ]
+   },
+   {
+    "word": "MOUSE",
+    "n": 2,
+    "cat": 4,
+    "m": [
+     "Raticate",
+     "Raichu"
+    ]
+   },
+   {
+    "word": "COUPLE",
+    "n": 2,
+    "cat": 4,
+    "m": [
+     "Nidoking",
+     "Nidoqueen"
+    ]
+   },
+   {
+    "word": "THRASH",
+    "n": 3,
+    "cat": 4,
+    "m": [
+     "Marowak",
+     "Nidoking",
+     "Primeape"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2027-02-14",
+  "pool": "mixed",
+  "clues": [
+   {
+    "word": "HEART",
+    "n": 1,
+    "cat": 4,
+    "m": [
+     "Woobat"
+    ]
+   },
+   {
+    "word": "CUTE-CHARM",
+    "n": 2,
+    "cat": 5,
+    "m": [
+     "Skitty",
+     "Stufful"
+    ]
+   },
+   {
+    "word": "HOENN",
+    "n": 4,
+    "cat": 3,
+    "m": [
+     "Pelipper",
+     "Skitty",
+     "Sableye",
+     "Breloom"
+    ]
+   },
+   {
+    "word": "JEWELS",
+    "n": 2,
+    "cat": 4,
+    "m": [
+     "Sableye",
+     "Carbink"
+    ]
+   },
+   {
+    "word": "SPORE",
+    "n": 3,
+    "cat": 4,
+    "m": [
+     "Amoonguss",
+     "Breloom",
+     "Toedscool"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2027-02-15",
+  "pool": "gen1",
+  "clues": [
+   {
+    "word": "BROWN",
+    "n": 3,
+    "cat": 1,
+    "m": [
+     "Hitmonlee",
+     "Mankey",
+     "Exeggutor"
+    ]
+   },
+   {
+    "word": "COMPUTER",
+    "n": 1,
+    "cat": 3,
+    "m": [
+     "Porygon"
+    ]
+   },
+   {
+    "word": "PITCHER",
+    "n": 1,
+    "cat": 3,
+    "m": [
+     "Weepinbell"
+    ]
+   },
+   {
+    "word": "BUG",
+    "n": 3,
+    "cat": 1,
+    "m": [
+     "Beedrill",
+     "Venonat",
+     "Paras"
+    ]
+   },
+   {
+    "word": "FIGHTING",
+    "n": 3,
+    "cat": 1,
+    "m": [
+     "Machoke",
+     "Hitmonlee",
+     "Mankey"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2027-02-15",
+  "pool": "mixed",
+  "clues": [
+   {
+    "word": "FIRE",
+    "n": 3,
+    "cat": 1,
+    "m": [
+     "Pyroar",
+     "Lampent",
+     "Ceruledge"
+    ]
+   },
+   {
+    "word": "GHOST",
+    "n": 3,
+    "cat": 1,
+    "m": [
+     "Spiritomb",
+     "Lampent",
+     "Ceruledge"
+    ]
+   },
+   {
+    "word": "SINNOH",
+    "n": 3,
+    "cat": 3,
+    "m": [
+     "Spiritomb",
+     "Bibarel",
+     "Riolu"
+    ]
+   },
+   {
+    "word": "BABY",
+    "n": 3,
+    "cat": 3,
+    "m": [
+     "Tyrogue",
+     "Elekid",
+     "Riolu"
+    ]
+   },
+   {
+    "word": "NORMAL",
+    "n": 3,
+    "cat": 1,
+    "m": [
+     "Pyroar",
+     "Bibarel",
+     "Minccino"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2027-02-16",
+  "pool": "gen1",
+  "clues": [
+   {
+    "word": "MANE",
+    "n": 2,
+    "cat": 2,
+    "m": [
+     "Arcanine",
+     "Ponyta"
+    ]
+   },
+   {
+    "word": "PURPLE",
+    "n": 2,
+    "cat": 1,
+    "m": [
+     "Rattata",
+     "Venomoth"
+    ]
+   },
+   {
+    "word": "SABRINA",
+    "n": 3,
+    "cat": 3,
+    "m": [
+     "Mr. Mime",
+     "Alakazam",
+     "Venomoth"
+    ]
+   },
+   {
+    "word": "OSTRICH",
+    "n": 1,
+    "cat": 3,
+    "m": [
+     "Doduo"
+    ]
+   },
+   {
+    "word": "ICE",
+    "n": 2,
+    "cat": 1,
+    "m": [
+     "Lapras",
+     "Dewgong"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2027-02-16",
+  "pool": "mixed",
+  "clues": [
+   {
+    "word": "BAKERY",
+    "n": 2,
+    "cat": 3,
+    "m": [
+     "Fidough",
+     "Slurpuff"
+    ]
+   },
+   {
+    "word": "TUSKS",
+    "n": 2,
+    "cat": 2,
+    "m": [
+     "Walrein",
+     "Donphan"
+    ]
+   },
+   {
+    "word": "PSYCHIC",
+    "n": 3,
+    "cat": 1,
+    "m": [
+     "Meloetta",
+     "Musharna",
+     "Latios"
+    ]
+   },
+   {
+    "word": "DRAGON",
+    "n": 3,
+    "cat": 1,
+    "m": [
+     "Altaria",
+     "Latios",
+     "Tyrantrum"
+    ]
+   },
+   {
+    "word": "SINGER",
+    "n": 2,
+    "cat": 3,
+    "m": [
+     "Meloetta",
+     "Altaria"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2027-02-17",
+  "pool": "gen1",
+  "clues": [
+   {
+    "word": "BLAINE",
+    "n": 2,
+    "cat": 3,
+    "m": [
+     "Rapidash",
+     "Growlithe"
+    ]
+   },
+   {
+    "word": "BLADES",
+    "n": 2,
+    "cat": 2,
+    "m": [
+     "Kabutops",
+     "Scyther"
+    ]
+   },
+   {
+    "word": "ELECTRIC",
+    "n": 2,
+    "cat": 1,
+    "m": [
+     "Magneton",
+     "Voltorb"
+    ]
+   },
+   {
+    "word": "SLEEPY",
+    "n": 2,
+    "cat": 3,
+    "m": [
+     "Snorlax",
+     "Abra"
+    ]
+   },
+   {
+    "word": "METRONOME",
+    "n": 2,
+    "cat": 4,
+    "m": [
+     "Snorlax",
+     "Mew"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2027-02-17",
+  "pool": "mixed",
+  "clues": [
+   {
+    "word": "CANDLE",
+    "n": 1,
+    "cat": 2,
+    "m": [
+     "Litwick"
+    ]
+   },
+   {
+    "word": "PERISH-SONG",
+    "n": 3,
+    "cat": 4,
+    "m": [
+     "Swablu",
+     "Misdreavus",
+     "Celebi"
+    ]
+   },
+   {
+    "word": "JOHTO",
+    "n": 3,
+    "cat": 3,
+    "m": [
+     "Granbull",
+     "Misdreavus",
+     "Celebi"
+    ]
+   },
+   {
+    "word": "DESERT",
+    "n": 2,
+    "cat": 3,
+    "m": [
+     "Cacturne",
+     "Hippowdon"
+    ]
+   },
+   {
+    "word": "FAIRY",
+    "n": 3,
+    "cat": 1,
+    "m": [
+     "Ribombee",
+     "Granbull",
+     "Tinkatink"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2027-02-18",
+  "pool": "gen1",
+  "clues": [
+   {
+    "word": "CLAM",
+    "n": 1,
+    "cat": 3,
+    "m": [
+     "Cloyster"
+    ]
+   },
+   {
+    "word": "MINIMIZE",
+    "n": 2,
+    "cat": 4,
+    "m": [
+     "Wigglytuff",
+     "Muk"
+    ]
+   },
+   {
+    "word": "COCOON",
+    "n": 2,
+    "cat": 2,
+    "m": [
+     "Metapod",
+     "Kakuna"
+    ]
+   },
+   {
+    "word": "FIRE-STONE",
+    "n": 2,
+    "cat": 5,
+    "m": [
+     "Ninetales",
+     "Flareon"
+    ]
+   },
+   {
+    "word": "ERIKA",
+    "n": 2,
+    "cat": 3,
+    "m": [
+     "Victreebel",
+     "Vileplume"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2027-02-18",
+  "pool": "mixed",
+  "clues": [
+   {
+    "word": "GALAR",
+    "n": 3,
+    "cat": 3,
+    "m": [
+     "Boltund",
+     "Snom",
+     "Blipbug"
+    ]
+   },
+   {
+    "word": "ACEROLA",
+    "n": 2,
+    "cat": 4,
+    "m": [
+     "Dhelmise",
+     "Palossand"
+    ]
+   },
+   {
+    "word": "GUILLOTINE",
+    "n": 2,
+    "cat": 4,
+    "m": [
+     "Durant",
+     "Axew"
+    ]
+   },
+   {
+    "word": "BUBBLE",
+    "n": 1,
+    "cat": 2,
+    "m": [
+     "Dewpider"
+    ]
+   },
+   {
+    "word": "TRASH",
+    "n": 1,
+    "cat": 3,
+    "m": [
+     "Garbodor"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2027-02-19",
+  "pool": "gen1",
+  "clues": [
+   {
+    "word": "CONFUSE-RAY",
+    "n": 3,
+    "cat": 4,
+    "m": [
+     "Golbat",
+     "Starmie",
+     "Vulpix"
+    ]
+   },
+   {
+    "word": "WATER-STONE",
+    "n": 2,
+    "cat": 5,
+    "m": [
+     "Starmie",
+     "Poliwrath"
+    ]
+   },
+   {
+    "word": "ASH",
+    "n": 3,
+    "cat": 3,
+    "m": [
+     "Bulbasaur",
+     "Squirtle",
+     "Pikachu"
+    ]
+   },
+   {
+    "word": "HORN",
+    "n": 2,
+    "cat": 2,
+    "m": [
+     "Seaking",
+     "Rhydon"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2027-02-19",
+  "pool": "mixed",
+  "clues": [
+   {
+    "word": "POPPY",
+    "n": 2,
+    "cat": 4,
+    "m": [
+     "Bronzong",
+     "Tinkaton"
+    ]
+   },
+   {
+    "word": "MOON",
+    "n": 2,
+    "cat": 3,
+    "m": [
+     "Lunatone",
+     "Umbreon"
+    ]
+   },
+   {
+    "word": "BELL",
+    "n": 2,
+    "cat": 2,
+    "m": [
+     "Bronzong",
+     "Chimecho"
+    ]
+   },
+   {
+    "word": "MAGIC-BOUNCE",
+    "n": 2,
+    "cat": 5,
+    "m": [
+     "Xatu",
+     "Hatenna"
+    ]
+   },
+   {
+    "word": "CHEERLEADER",
+    "n": 2,
+    "cat": 3,
+    "m": [
+     "Minun",
+     "Plusle"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2027-02-20",
+  "pool": "gen1",
+  "clues": [
+   {
+    "word": "FEMALE",
+    "n": 2,
+    "cat": 5,
+    "m": [
+     "Chansey",
+     "Nidorina"
+    ]
+   },
+   {
+    "word": "LAVENDER",
+    "n": 2,
+    "cat": 4,
+    "m": [
+     "Gastly",
+     "Cubone"
+    ]
+   },
+   {
+    "word": "HYPNOSIS",
+    "n": 2,
+    "cat": 4,
+    "m": [
+     "Gastly",
+     "Poliwhirl"
+    ]
+   },
+   {
+    "word": "MUSCLES",
+    "n": 2,
+    "cat": 2,
+    "m": [
+     "Machamp",
+     "Machop"
+    ]
+   },
+   {
+    "word": "POISON",
+    "n": 4,
+    "cat": 1,
+    "m": [
+     "Gastly",
+     "Oddish",
+     "Nidorino",
+     "Nidorina"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2027-02-20",
+  "pool": "mixed",
+  "clues": [
+   {
+    "word": "OPAL",
+    "n": 2,
+    "cat": 4,
+    "m": [
+     "Alcremie",
+     "Mawile"
+    ]
+   },
+   {
+    "word": "FRUIT",
+    "n": 2,
+    "cat": 3,
+    "m": [
+     "Bounsweet",
+     "Tropius"
+    ]
+   },
+   {
+    "word": "INTIMIDATE",
+    "n": 3,
+    "cat": 5,
+    "m": [
+     "Mawile",
+     "Wyrdeer",
+     "Masquerain"
+    ]
+   },
+   {
+    "word": "SWORD",
+    "n": 2,
+    "cat": 2,
+    "m": [
+     "Aegislash",
+     "Gallade"
+    ]
+   },
+   {
+    "word": "DRAGON-DANCE",
+    "n": 2,
+    "cat": 4,
+    "m": [
+     "Tropius",
+     "Jangmo-o"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2027-02-21",
+  "pool": "gen1",
+  "clues": [
+   {
+    "word": "TRADE",
+    "n": 2,
+    "cat": 5,
+    "m": [
+     "Golem",
+     "Gengar"
+    ]
+   },
+   {
+    "word": "LANCE",
+    "n": 2,
+    "cat": 4,
+    "m": [
+     "Aerodactyl",
+     "Dragonair"
+    ]
+   },
+   {
+    "word": "AMNESIA",
+    "n": 3,
+    "cat": 4,
+    "m": [
+     "Mewtwo",
+     "Clefairy",
+     "Psyduck"
+    ]
+   },
+   {
+    "word": "FOSSIL",
+    "n": 3,
+    "cat": 3,
+    "m": [
+     "Kabuto",
+     "Aerodactyl",
+     "Omanyte"
+    ]
+   },
+   {
+    "word": "SPEED",
+    "n": 2,
+    "cat": 5,
+    "m": [
+     "Aerodactyl",
+     "Mewtwo"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2027-02-21",
+  "pool": "mixed",
+  "clues": [
+   {
+    "word": "MONKEY",
+    "n": 2,
+    "cat": 3,
+    "m": [
+     "Panpour",
+     "Passimian"
+    ]
+   },
+   {
+    "word": "ATTACK",
+    "n": 2,
+    "cat": 5,
+    "m": [
+     "Armaldo",
+     "Passimian"
+    ]
+   },
+   {
+    "word": "HUGE-POWER",
+    "n": 2,
+    "cat": 5,
+    "m": [
+     "Azumarill",
+     "Diggersby"
+    ]
+   },
+   {
+    "word": "SHINOBI",
+    "n": 2,
+    "cat": 4,
+    "m": [
+     "Ninjask",
+     "Accelgor"
+    ]
+   },
+   {
+    "word": "STEVEN",
+    "n": 3,
+    "cat": 4,
+    "m": [
+     "Claydol",
+     "Skarmory",
+     "Armaldo"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2027-02-22",
+  "pool": "gen1",
+  "clues": [
+   {
+    "word": "SHELL",
+    "n": 1,
+    "cat": 2,
+    "m": [
+     "Blastoise"
+    ]
+   },
+   {
+    "word": "GRASS",
+    "n": 3,
+    "cat": 1,
+    "m": [
+     "Ivysaur",
+     "Tangela",
+     "Gloom"
+    ]
+   },
+   {
+    "word": "OPERA",
+    "n": 1,
+    "cat": 3,
+    "m": [
+     "Jynx"
+    ]
+   },
+   {
+    "word": "LEGENDARY",
+    "n": 2,
+    "cat": 1,
+    "m": [
+     "Zapdos",
+     "Articuno"
+    ]
+   },
+   {
+    "word": "YELLOW",
+    "n": 3,
+    "cat": 1,
+    "m": [
+     "Hypno",
+     "Zapdos",
+     "Kadabra"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2027-02-22",
+  "pool": "mixed",
+  "clues": [
+   {
+    "word": "WRESTLER",
+    "n": 2,
+    "cat": 3,
+    "m": [
+     "Hawlucha",
+     "Incineroar"
+    ]
+   },
+   {
+    "word": "ROCK",
+    "n": 3,
+    "cat": 1,
+    "m": [
+     "Corsola",
+     "Probopass",
+     "Minior"
+    ]
+   },
+   {
+    "word": "FLYING",
+    "n": 3,
+    "cat": 1,
+    "m": [
+     "Combee",
+     "Hawlucha",
+     "Minior"
+    ]
+   },
+   {
+    "word": "HONEY",
+    "n": 2,
+    "cat": 3,
+    "m": [
+     "Teddiursa",
+     "Combee"
+    ]
+   },
+   {
+    "word": "PINK",
+    "n": 3,
+    "cat": 1,
+    "m": [
+     "Corsola",
+     "Snubbull",
+     "Luvdisc"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2027-02-23",
+  "pool": "gen1",
+  "clues": [
+   {
+    "word": "HEADS",
+    "n": 3,
+    "cat": 2,
+    "m": [
+     "Exeggutor",
+     "Dodrio",
+     "Dugtrio"
+    ]
+   },
+   {
+    "word": "BUG",
+    "n": 2,
+    "cat": 1,
+    "m": [
+     "Butterfree",
+     "Parasect"
+    ]
+   },
+   {
+    "word": "BOXER",
+    "n": 1,
+    "cat": 3,
+    "m": [
+     "Hitmonchan"
+    ]
+   },
+   {
+    "word": "GROUND",
+    "n": 3,
+    "cat": 1,
+    "m": [
+     "Onix",
+     "Marowak",
+     "Dugtrio"
+    ]
+   },
+   {
+    "word": "SNAKE",
+    "n": 2,
+    "cat": 3,
+    "m": [
+     "Onix",
+     "Ekans"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2027-02-23",
+  "pool": "mixed",
+  "clues": [
+   {
+    "word": "FIGHTING",
+    "n": 3,
+    "cat": 1,
+    "m": [
+     "Pangoro",
+     "Croagunk",
+     "Sirfetch'd"
+    ]
+   },
+   {
+    "word": "KALOS",
+    "n": 3,
+    "cat": 3,
+    "m": [
+     "Pangoro",
+     "Clawitzer",
+     "Greninja"
+    ]
+   },
+   {
+    "word": "DOG",
+    "n": 3,
+    "cat": 3,
+    "m": [
+     "Yamper",
+     "Lillipup",
+     "Maschiff"
+    ]
+   },
+   {
+    "word": "CANNON",
+    "n": 2,
+    "cat": 2,
+    "m": [
+     "Clawitzer",
+     "Octillery"
+    ]
+   },
+   {
+    "word": "DARK",
+    "n": 3,
+    "cat": 1,
+    "m": [
+     "Pangoro",
+     "Greninja",
+     "Maschiff"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2027-02-24",
+  "pool": "gen1",
+  "clues": [
+   {
+    "word": "SURGE",
+    "n": 2,
+    "cat": 3,
+    "m": [
+     "Electrode",
+     "Raichu"
+    ]
+   },
+   {
+    "word": "NORMAL",
+    "n": 3,
+    "cat": 1,
+    "m": [
+     "Tauros",
+     "Rattata",
+     "Pidgey"
+    ]
+   },
+   {
+    "word": "SAFARI",
+    "n": 2,
+    "cat": 3,
+    "m": [
+     "Tauros",
+     "Exeggcute"
+    ]
+   },
+   {
+    "word": "GEM",
+    "n": 3,
+    "cat": 2,
+    "m": [
+     "Golduck",
+     "Staryu",
+     "Tentacruel"
+    ]
+   },
+   {
+    "word": "MOUSE",
+    "n": 2,
+    "cat": 4,
+    "m": [
+     "Raichu",
+     "Rattata"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2027-02-24",
+  "pool": "mixed",
+  "clues": [
+   {
+    "word": "DAIRY",
+    "n": 1,
+    "cat": 3,
+    "m": [
+     "Miltank"
+    ]
+   },
+   {
+    "word": "BELLY-DRUM",
+    "n": 3,
+    "cat": 4,
+    "m": [
+     "Munchlax",
+     "Hariyama",
+     "Kommo-o"
+    ]
+   },
+   {
+    "word": "AXE",
+    "n": 2,
+    "cat": 2,
+    "m": [
+     "Haxorus",
+     "Kleavor"
+    ]
+   },
+   {
+    "word": "FIRE",
+    "n": 3,
+    "cat": 1,
+    "m": [
+     "Turtonator",
+     "Salazzle",
+     "Camerupt"
+    ]
+   },
+   {
+    "word": "ALOLA",
+    "n": 3,
+    "cat": 3,
+    "m": [
+     "Turtonator",
+     "Salazzle",
+     "Kommo-o"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2027-02-25",
+  "pool": "gen1",
+  "clues": [
+   {
+    "word": "ROYALTY",
+    "n": 3,
+    "cat": 4,
+    "m": [
+     "Nidoking",
+     "Kingler",
+     "Nidoqueen"
+    ]
+   },
+   {
+    "word": "MALE",
+    "n": 2,
+    "cat": 5,
+    "m": [
+     "Nidoking",
+     "Hitmonlee"
+    ]
+   },
+   {
+    "word": "PETALS",
+    "n": 2,
+    "cat": 2,
+    "m": [
+     "Venusaur",
+     "Vileplume"
+    ]
+   },
+   {
+    "word": "HORSE",
+    "n": 2,
+    "cat": 3,
+    "m": [
+     "Ponyta",
+     "Rapidash"
+    ]
+   },
+   {
+    "word": "GIOVANNI",
+    "n": 3,
+    "cat": 3,
+    "m": [
+     "Nidoking",
+     "Kangaskhan",
+     "Nidoqueen"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2027-02-25",
+  "pool": "mixed",
+  "clues": [
+   {
+    "word": "SHEEP",
+    "n": 1,
+    "cat": 3,
+    "m": [
+     "Wooloo"
+    ]
+   },
+   {
+    "word": "MUSHROOM",
+    "n": 2,
+    "cat": 2,
+    "m": [
+     "Morelull",
+     "Amoonguss"
+    ]
+   },
+   {
+    "word": "WITCH",
+    "n": 2,
+    "cat": 3,
+    "m": [
+     "Hatterene",
+     "Delphox"
+    ]
+   },
+   {
+    "word": "SELF-DESTRUCT",
+    "n": 2,
+    "cat": 4,
+    "m": [
+     "Drifloon",
+     "Ferroseed"
+    ]
+   },
+   {
+    "word": "SHINY-STONE",
+    "n": 2,
+    "cat": 5,
+    "m": [
+     "Togekiss",
+     "Florges"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2027-02-26",
+  "pool": "gen1",
+  "clues": [
+   {
+    "word": "LORELEI",
+    "n": 3,
+    "cat": 3,
+    "m": [
+     "Dewgong",
+     "Cloyster",
+     "Lapras"
+    ]
+   },
+   {
+    "word": "SWORDS-DANCE",
+    "n": 3,
+    "cat": 4,
+    "m": [
+     "Krabby",
+     "Kabutops",
+     "Sandslash"
+    ]
+   },
+   {
+    "word": "COCOON",
+    "n": 1,
+    "cat": 2,
+    "m": [
+     "Kakuna"
+    ]
+   },
+   {
+    "word": "GREEDY",
+    "n": 2,
+    "cat": 3,
+    "m": [
+     "Snorlax",
+     "Lickitung"
+    ]
+   },
+   {
+    "word": "HP",
+    "n": 2,
+    "cat": 5,
+    "m": [
+     "Snorlax",
+     "Lapras"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2027-02-26",
+  "pool": "mixed",
+  "clues": [
+   {
+    "word": "SPEAKERS",
+    "n": 2,
+    "cat": 2,
+    "m": [
+     "Noivern",
+     "Exploud"
+    ]
+   },
+   {
+    "word": "PIG",
+    "n": 2,
+    "cat": 3,
+    "m": [
+     "Spoink",
+     "Lechonk"
+    ]
+   },
+   {
+    "word": "NANU",
+    "n": 3,
+    "cat": 4,
+    "m": [
+     "Absol",
+     "Krookodile",
+     "Honchkrow"
+    ]
+   },
+   {
+    "word": "SERENE-GRACE",
+    "n": 2,
+    "cat": 5,
+    "m": [
+     "Deerling",
+     "Togepi"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2027-02-27",
+  "pool": "gen1",
+  "clues": [
+   {
+    "word": "VIRIDIAN",
+    "n": 2,
+    "cat": 4,
+    "m": [
+     "Metapod",
+     "Pikachu"
+    ]
+   },
+   {
+    "word": "FIRSTS",
+    "n": 2,
+    "cat": 4,
+    "m": [
+     "Pikachu",
+     "Rhydon"
+    ]
+   },
+   {
+    "word": "HORN",
+    "n": 2,
+    "cat": 2,
+    "m": [
+     "Goldeen",
+     "Rhydon"
+    ]
+   },
+   {
+    "word": "GENDERLESS",
+    "n": 4,
+    "cat": 5,
+    "m": [
+     "Ditto",
+     "Moltres",
+     "Magnemite",
+     "Mewtwo"
+    ]
+   },
+   {
+    "word": "FISH",
+    "n": 2,
+    "cat": 3,
+    "m": [
+     "Goldeen",
+     "Magikarp"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2027-02-27",
+  "pool": "mixed",
+  "clues": [
+   {
+    "word": "HEAVYWEIGHT",
+    "n": 3,
+    "cat": 5,
+    "m": [
+     "Cetitan",
+     "Groudon",
+     "Dialga"
+    ]
+   },
+   {
+    "word": "SING",
+    "n": 2,
+    "cat": 4,
+    "m": [
+     "Primarina",
+     "Scream Tail"
+    ]
+   },
+   {
+    "word": "GRUSHA",
+    "n": 2,
+    "cat": 4,
+    "m": [
+     "Frosmoth",
+     "Cetitan"
+    ]
+   },
+   {
+    "word": "PSYCHIC",
+    "n": 4,
+    "cat": 1,
+    "m": [
+     "Espurr",
+     "Solgaleo",
+     "Scream Tail",
+     "Lugia"
+    ]
+   },
+   {
+    "word": "COVER",
+    "n": 4,
+    "cat": 3,
+    "m": [
+     "Groudon",
+     "Solgaleo",
+     "Dialga",
+     "Lugia"
+    ]
+   }
+  ]
  }
 ]

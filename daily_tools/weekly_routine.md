@@ -28,7 +28,7 @@ B) KEEP 8 WEEKS AHEAD. Every day in [today, today+56] needs a gen1 and a mixed b
    - For any date in holiday_boards.md inside the window, add themed clues to clue_bank.py first (only_dates), in plain, friendly words.
    - Add at least 10 brand-new clue ideas to clue_bank.py, each with a full NEAR list and true reasons. Check every fact.
    - Draft with `python3 daily_tools/assemble.py <first gap> <last gap>`. READ every draft as a player would: if any neutral could be a fair guess for any clue, add it to that clue's NEAR list and redraft. Then run it with --write, and run schedule_v2.py until it prints ALL VALID.
-   - Apply pending_upserts.sql to Supabase through the MCP connection, check every tile has a picture (query in CLAUDE.md), refresh live_boards.json, commit, push. Don't commit pending_upserts.sql or drafts.
+   - Load the boards: commit and push board_batch.json, then follow the two steps at the top of 59_updates.sql (the database downloads the file by its commit sha). Then check every tile has a picture (query in CLAUDE.md), refresh live_boards.json, commit, push. Don't commit pending_upserts.sql or drafts.
    You never rate or approve your own boards: new ones stay blue for David.
 
 C) LOG. Add ONE line for this run to daily_tools/nightly_log.jsonl (same file as before) and keep it updated as you save:
@@ -36,7 +36,7 @@ C) LOG. Add ONE line for this run to daily_tools/nightly_log.jsonl (same file as
    Use empty lists when there's nothing. Write issues in plain English (no file names, tool names or error codes), one short sentence each. Never log notes about the email itself.
 
 D) WEEKLY EMAIL. If today (Europe/London) is not a Saturday, this is an extra manual run: send no email, don't touch daily_comments, and finish. If a log line dated today already has "emailed": true, finish.
-   Otherwise read public.daily_comments where notified = false, and send ONE email with the Gmail send tool (not a draft) to davidgilani@hotmail.co.uk. Subject: "Pokémon Codenames weekly — <date>". It covers every log line with "emailed": false. If any are more than 7 days old, start with "Covers <first date> – <today> (last week's email didn't go out)."
+   Otherwise read public.daily_comments where notified = false, and send ONE email with the Gmail send tool (not a draft) to the owner (the address is in the routine itself, not here). Subject: "Pokémon Codenames weekly — <date>". It covers every log line with "emailed": false. If any are more than 7 days old, start with "Covers <first date> – <today> (last week's email didn't go out)."
    Normally the body is just these lines:
    - QA addressed: <N>
    - New boards created: <N>
