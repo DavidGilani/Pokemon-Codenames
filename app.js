@@ -2304,7 +2304,7 @@ async function startDaily(pool, opts = {}) {
 // table (read back here via Supabase to fix boards). Nothing is cached locally
 // and no player attempt is logged.
 // ============================================================================
-const QA_WINDOW_DAYS = 35; // how far ahead to pull upcoming boards for QA (5 weeks, for holiday boards)
+const QA_WINDOW_DAYS = 63; // how far ahead to pull upcoming boards for QA (boards are made 8 weeks ahead)
 // The QA secret from the ?qa=<token> URL. Any value opens the QA page (viewing),
 // but feedback is only stamped `trusted` (and thus acted on by the nightly
 // generator) when this matches the server's stored secret. Captured at boot.
