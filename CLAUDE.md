@@ -161,6 +161,11 @@ Chosen on the landing page when creating a room. `mode` values:
   and the same connections under synonyms; rule 6 after boards leaned too heavily
   on evolution pairs (the easiest 2-tile clue) — most boards should group blues
   by something other than a shared evo line.
+  **Audit rules (Jan 2027, verifier-enforced – see `daily_audits.md`):** no neutral
+  may even NEARLY fit a clue (each clue's NEAR list in `clue_bank.py`); no neutral
+  shares a type with *all* the answers to a trainer / Ability / move / evolution
+  clue; stat clues need a 10+ gap to the next Pokémon; no Cat 5 on Mon–Wed, max one
+  on Thu/Fri; max one myth clue. Never use vague personality words (`NOCTURNAL`).
   **Authoring aid:** `pokemon_facts.json` (repo root, built by
   `daily_tools/build_facts.py`) is a 270-mon fact bank — types, colour, evo/egg
   group, animal archetype, sprite/lore tags, stat standouts. Pick 9 varied blues
@@ -242,14 +247,15 @@ Chosen on the landing page when creating a room. `mode` values:
   (receiver), and share a full result recap at game end (final emoji grid +
   every clue and guess with ✅/❌).
 
-## Nightly board generator (scheduled ~02:00 Europe/London)
+## Weekly board generator (Saturdays ~03:20 Europe/London)
 
-A scheduled Claude session runs overnight to (a) **act on outstanding QA
+(Nightly until Jan 2027.) A scheduled Claude session runs once a week to (a) **act on outstanding QA
 feedback** and (b) **top up the board pipeline** so the owner always has upcoming
 boards to QA. Workflow:
 
-1. Read this daily section + `daily_puzzle_notes.md` + `daily_tools/boards_v2.py`
-   + `daily_tools/schedule_v2.py`; use `pokemon_facts.json` for connections.
+1. Read this daily section, `daily_puzzle_notes.md`, the newest entry in
+   **`daily_audits.md`** (what real play has taught us), `holiday_boards.md`,
+   `daily_tools/clue_bank.py`, `assemble.py` and `schedule_v2.py`.
 2. **Address QA feedback first.** Query Supabase (`daily_feedback`) for rows with
    an actionable note (`note` is not null and not `auto:%`), `addressed = false`,
    **and `trusted = true`**. The `trusted` flag is set only when feedback is
@@ -272,21 +278,28 @@ boards to QA. Workflow:
    - **Not about board content** (a site bug etc.): leave it and report it.
    Don't use `FLOURISH` for boards you author yourself.
 3. **Refresh the live snapshot FIRST.** Query Supabase for every board in
-   `[today-21, today+40]` and rewrite `daily_tools/live_boards.json` (rows of
+   `[today-21, today+70]` and rewrite `daily_tools/live_boards.json` (rows of
    `{date, pool, clues:[{word, n, cat, m:[blue names]}]}`, sorted by date then
    pool). This file **is** the verifier's anti-repetition corpus and its record
    of what's already live, so it must be current before you author or verify
    anything — otherwise a new board could repeat a word/blue/group from a board
    that exists only in the DB, and gap-detection would be wrong.
-4. **Fill gaps.** Run `python3 daily_tools/schedule_v2.py` — it computes the
-   window from *today* and lists any day in `[today, today+28]` (4 weeks) missing a
-   `gen1`/`mixed` board as a `GAP` line. Author the missing ones (soonest first)
-   by adding a `board(...)` entry to `daily_tools/boards_v2.py` matching the
-   date's **weekday tier** (Mon Easy · Tue Medium · Wed Challenging · Thu Hard ·
-   Fri Hard · Sat Brutal · Sun Evil) and following **every** rule the verifier
-   enforces. Re-run until it prints `ALL VALID` with no remaining gaps. It only
-   verifies/emits boards **not already live** (already-live dates are skipped),
-   and writes the new-board upserts to `daily_tools/pending_upserts.sql`.
+4. **Fill gaps to 8 weeks ahead.** `python3 daily_tools/schedule_v2.py` lists any
+   day in `[today, today+56]` missing a `gen1`/`mixed` board as a `GAP`. Then:
+   - Any date in `holiday_boards.md` inside that window needs themed clues first:
+     add them to `clue_bank.py` with `only_dates=["YYYY-MM-DD"]`.
+   - **Add 10+ brand-new clue ideas to `clue_bank.py` every week** (both pools, mostly
+     category 3–4) so boards stay fresh. Every entry needs a full NEAR list.
+   - `python3 daily_tools/assemble.py <first gap> <last gap>` drafts boards under every
+     rule. If some dates can't be filled, give it `--secs 300`, try another `--seed`, or
+     add clues; `--warm draft_boards.json` carries on from the last draft.
+   - **Read every draft as a player would:** could any of the 16 neutrals be a fair
+     guess for any clue? If so, add that Pokémon to the clue's NEAR list and redo the
+     board. Check each explanation reads well and is true.
+   - Add `--write` to append the drafts to `boards_v2.py`, then run `schedule_v2.py`
+     until it prints `ALL VALID`. Hand-written `board(...)` entries are still fine.
+   It only verifies/emits boards **not already live**, and writes them to
+   `daily_tools/pending_upserts.sql`.
    **Before authoring, read `daily_puzzle_notes.md` → "Recurring QA themes to
    PRE-EMPT"** and apply it, so boards don't come back for rework: over-diversify
    away from recently-used mons/clues (watchlist: Grimer/Muk/Koffing/Weezing/
@@ -300,8 +313,11 @@ boards to QA. Workflow:
    template is only a fallback. See `daily_puzzle_notes.md` → "Clue
    explanations". When you fix a board from feedback, upgrade its explanations
    too.
-5. Apply the new `(date,pool)` upserts to Supabase (base64 `do $$ …
-   execute convert_from(decode(...)) … $$;` pattern keeps the JSON exact), then
+5. Apply the new boards to Supabase. Easiest: `schedule_v2.py` also writes them to
+   `daily_tools/board_batch.json`; commit + push that, then let the database fetch it
+   from the public repo with `net.http_get` and upsert from `net._http_response`
+   (the steps are in `59_updates.sql`). Small edits can use the base64 `do $$ …
+   execute convert_from(decode(...)) … $$;` pattern. Then
    **re-refresh `daily_tools/live_boards.json`** from the DB so it includes what
    you just upserted.
    **Check every tile has a picture:** tiles are matched to the `pokemon` table
@@ -320,13 +336,13 @@ checkout. `pending_upserts.sql` is a throwaway artifact (git-ignored) — the
 DB is applied via MCP; don't commit it.
 
 **Save as you go:** a run can be cut off at any moment (e.g. a usage limit),
-so apply + commit + push after each feedback fix and after every 2 dates of new
+so apply + commit + push after each feedback fix and after every few dates of new
 boards, never only at the end. The next run carries on from whatever was saved.
 
 New boards land **untested** → they show **blue** in the QA overview (`?qa=1`)
 for the owner to playtest. The generator never rates its own boards; only a real
 fix (feedback addressed) turns a red board green. If it can't finish everything
-in one run, it does what it safely can and stops cleanly — the next night
+in one run, it does what it safely can and stops cleanly — the next run
 continues.
 
 ## Working preferences (from the project owner)

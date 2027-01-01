@@ -25,11 +25,11 @@ boards -- a clean checkout with everything already live prints "0 new boards").
 
 Rules mirrored here are the ones in daily_puzzle_notes.md / CLAUDE.md.
 """
-import os, json, re, random, datetime, hashlib
+import os, sys, json, re, random, datetime, hashlib
 from collections import defaultdict
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-GAP_DAYS = 28                      # ensure both pools exist for [today, today+28]
+GAP_DAYS = 56                      # ensure both pools exist for [today, today+56] (8 weeks)
 TODAY = datetime.date.today()
 
 FACTS = json.load(open(f"{ROOT}/pokemon_facts.json"))
@@ -89,10 +89,11 @@ for row in LIVE:
 
 # ---- hand-authored boards ----
 B = []
-def board(date,pool,tier,clues,exclude=(),hints=None):
+def board(date,pool,tier,clues,exclude=(),hints=None,neutrals=None):
+    # neutrals: optional list of exactly 16 (assemble.py picks them); otherwise they are dealt below.
     # hints: optional {blue name: (WORD, cat, explain)} hand-written hint overrides
     # (preferred over the auto-generated fallback, whose wording is generic).
-    B.append(dict(date=date,pool=pool,tier=tier,clues=clues,exclude=list(exclude),hints_ovr=dict(hints or {})))
+    B.append(dict(date=date,pool=pool,tier=tier,clues=clues,exclude=list(exclude),hints_ovr=dict(hints or {}),neutrals_set=list(neutrals or [])))
 exec(open(f"{ROOT}/daily_tools/daily_common.py").read())  # explain_for
 exec(open(f"{ROOT}/daily_tools/boards_v2.py").read())
 
@@ -145,6 +146,13 @@ def label(cats):
     if ones==1: return "Challenging"
     if ones==2: return "Medium"
     return "Easy"
+
+sys.path.insert(0,f"{ROOT}/daily_tools")
+import clue_bank
+NEARS=defaultdict(list)                      # word -> bank entries
+for c in clue_bank.BANK: NEARS[c["word"]].append(c)
+NEAR_TYPE={"trainer","ability","move","evo"} # families where a shared type tempts players
+STAT_GAP=10
 
 errors=[]; assembled=[]; skipped_live=0
 nb=defaultdict(list); nw=defaultdict(list); nc_evo=[]  # new-board accumulators
@@ -243,8 +251,30 @@ for b in sorted(B,key=lambda x:(x["date"],x["pool"])):
     cand=sorted(cand)
     rng=random.Random(_sd((d,pool))); rng.shuffle(cand)
     neutrals=cand[:16]
+    if b["neutrals_set"]:
+        neutrals=b["neutrals_set"]
+        if len(set(neutrals))!=16 or set(neutrals)&set(blues) or any(n not in poolset for n in neutrals): errors.append(f"{where}: bad neutrals list")
     if len(neutrals)<16: errors.append(f"{where}: only {len(neutrals)} neutrals")
     names=blues+neutrals
+    # --- Jan 2027 audit rules (see daily_audits.md) ---
+    c5=cats.count(5)
+    if b["tier"] in("Easy","Medium","Challenging") and c5: errors.append(f"{where}: cat-5 clue on a {b['tier']} day (none Mon-Wed)")
+    if b["tier"]=="Hard" and c5>1: errors.append(f"{where}: {c5} cat-5 clues on a Hard day (max 1)")
+    if fams.get("myth",0)>1: errors.append(f"{where}: more than one myth clue")
+    for w,c,cc,m,*_x in clues:
+        f0,_,concept=cc.partition(":")
+        others=[x for x in names if x not in m]
+        known=[e for e in NEARS.get(w,[]) if set(m)<=set(e["why"]) and "stat" not in e]
+        for x in others:
+            if known and all(x in e["near"] for e in known): errors.append(f"{where}: NEAR MISS {x} nearly fits {w}")
+        if f0 in NEAR_TYPE and len(m)>1:
+            shared=set.intersection(*(set(FACTS[x]["types"]) for x in m))
+            for x in neutrals:
+                if shared & set(FACTS[x]["types"]): errors.append(f"{where}: NEAR MISS {x} is a {'/'.join(shared)}-type like every {w} answer")
+        if f0=="stat" and concept in("speed","attack","defense","hp"):
+            lo=min(FACTS[x]["base"][concept] for x in m)
+            for x in others:
+                if FACTS[x]["base"][concept]>lo-STAT_GAP: errors.append(f"{where}: {x} ({FACTS[x]['base'][concept]}) is too close to the {w} answers ({lo})")
     for w,c,cc,m,*_x in clues:
         for nm in names:
             f=shares3(w,nm)
@@ -301,7 +331,7 @@ else:
        "-- Apply via the base64 do-block pattern (keeps the JSON exact), or run",
        "-- directly. Weekday tier + Brutal/Evil overlap gate enforced.","",
        "insert into public.daily_puzzles (puzzle_date, pool, clues, hints, tiles) values"]
-    R=[]
+    R=[]; BATCH=[]
     for b in assembled:
         blues,neutrals,hints=b["blues"],b["neutrals"],b["hints"]; names=blues+neutrals
         perm=list(range(25)); random.Random(_sd(("p",b["date"],b["pool"]))).shuffle(perm)
@@ -312,10 +342,12 @@ else:
         random.Random(_sd(("c",b["date"],b["pool"]))).shuffle(co)
         ho=[{"word":hints[nm][0],"number":1,"cat":hints[nm][1],"t":[pos[nm]],"explain":hints[nm][2]} for nm in blues]
         random.Random(_sd(("h",b["date"],b["pool"]))).shuffle(ho)
+        BATCH.append({"date":b["date"],"pool":b["pool"],"clues":co,"hints":ho,"tiles":tiles})
         tj="["+", ".join('{"name": %s, "colour": %s, "position": %d}'%(json.dumps(t["name"]),json.dumps(t["colour"]),t["position"]) for t in tiles)+"]"
         R.append("  (%s, %s,\n   %s::jsonb,\n   %s::jsonb,\n   %s::jsonb)"%(sq(b["date"]),sq(b["pool"]),sq(jarr(co)),sq(jarr(ho)),sq(tj)))
     L.append(",\n".join(R))
     L.append("on conflict (puzzle_date, pool) do update")
     L.append("  set clues = excluded.clues, hints = excluded.hints, tiles = excluded.tiles;")
     open(f"{ROOT}/daily_tools/pending_upserts.sql","w").write("\n".join(L)+"\n")
-    print("  wrote daily_tools/pending_upserts.sql")
+    json.dump(BATCH,open(f"{ROOT}/daily_tools/board_batch.json","w"),ensure_ascii=False,separators=(",",":"))
+    print("  wrote daily_tools/pending_upserts.sql and board_batch.json")

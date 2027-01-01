@@ -56,12 +56,20 @@ anti-rep corpus in `daily_tools/live_boards.json`, and emits new-board upserts t
 no CSVs, and computes its date window from `today` — so it runs in any fresh
 checkout. The rest of this doc explains the reasoning.
 
+## Start from the clue bank (Jan 2027)
+
+New boards come from **`daily_tools/clue_bank.py`** (clue ideas, answers, reasons and
+NEAR lists) put together by **`daily_tools/assemble.py`**. The lessons behind it are in
+**`daily_audits.md`** – read the newest entry first. The test for every board:
+*look at each neutral and ask whether a sensible player could tap it for any clue.*
+If yes, it goes on that clue's NEAR list and off the board.
+
 ## Holiday & special-day boards
 
 Before authoring, check **`holiday_boards.md`**. If a date you're filling is
 listed there, build that day's boards (both pools) around the listed theme,
 following every normal rule and the date's weekday tier. Holiday boards may be
-authored up to **5 weeks** ahead (not just 3) so the owner has time to QA them.
+written as soon as their date enters the 8-week window, so the owner has time to QA them.
 
 ## Recurring QA themes to PRE-EMPT (distilled from weeks of owner feedback)
 

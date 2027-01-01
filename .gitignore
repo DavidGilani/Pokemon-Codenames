@@ -8,3 +8,6 @@ daily_tools/pending_upserts.sql
 
 node_modules/
 daily_tools/evil_upserts.sql
+
+daily_tools/draft_boards.json
+daily_tools/d[0-9]*.json
