@@ -1802,12 +1802,15 @@ function _isEvil() { return daily.pool === "evil"; }
 const STARTER_DATE = "2020-02-01";
 function _isStarter() { return daily.pool === "starter"; }
 function _isBonus() { return _isEvil() || _isStarter(); } // not a daily: no streak, theme or referral
-// Never finished a daily (or the easy board) on this device?
+// Offered the test board until they've SOLVED a daily (here, or on the account
+// they've signed in to), or have played the test board itself.
 function _isNewcomer() {
-  const done = (p) => { const k = _getStreak(p); return !!(k.lastDate || k.current || k.best); };
+  const solved = (p) => { const k = _getStreak(p); return !!(k.best || k.current); };
   const st = _loadDailyProgress(STARTER_DATE, "starter");
-  return !done("gen1") && !done("mixed") && !(st && st.finished);
+  return !solved("gen1") && !solved("mixed") && !(_account && _account.wins > 0) && !(st && st.finished);
 }
+// Tried a daily but not solved one yet – so don't greet them as brand new.
+function _hasPlayedDaily() { return !!(_getStreak("gen1").lastDate || _getStreak("mixed").lastDate); }
 // Mon Easy → Sun Evil, with today picked out.
 function _weekLadderHtml() {
   const today = (new Date().getDay() + 6) % 7;
@@ -1818,6 +1821,7 @@ function _weekLadderHtml() {
 function _refreshStarterCta() {
   const el = $("#starter-cta"); if (!el) return;
   el.classList.toggle("hidden", !_isNewcomer());
+  $("#starter-title").textContent = _hasPlayedDaily() ? "🌱 Want some practice? Try a test board" : "🌱 New here? Try a test board first";
   $("#starter-week").innerHTML = _weekLadderHtml();
   const b = $("#go-starter-btn");
   if (b) b.textContent = _loadDailyProgress(STARTER_DATE, "starter") ? "Carry on →" : "Play the test board →";
@@ -2096,7 +2100,8 @@ function showDailyWelcome(pool, begin) {
   const tough = offerEasy && ["hard", "brutal", "evil"].includes(diff.cls);
   $("#dwelcome-easy").classList.toggle("hidden", !offerEasy);
   $("#dwelcome-easy-note").classList.toggle("hidden", !offerEasy);
-  $("#dwelcome-easy-note").textContent = tough
+  $("#dwelcome-easy-note").textContent = _hasPlayedDaily() ? "🌱 Want some practice first? Try an easy test board."
+    : tough
     ? "👋 First time? Today's is one of the tougher puzzles of the week, so try a test board before you take it on."
     : "👋 First time? Try an easy test board before you take on today's puzzle.";
   $("#dwelcome-date").textContent = _isStarter() ? "🌱 Test board" : _isEvil() ? `😈 ${_evilTitle()} · up to ${EVIL_GEMS_CLEAN} 💎` : `${poolLabel} daily · ${_dailyDateTitle()}`;
@@ -4301,6 +4306,7 @@ async function _maybeShowSavePrompt() {
   const box = $("#save-prompt"), dot = $("#hdr-account-dot");
   if (!box) return;
   const a = await _loadAccount(true);
+  _refreshStarterCta(); // a signed-in regular on a new device isn't new
   const worth = a && !_isSaved(a) && (a.wins >= 3 || a.dex >= 30 || a.gems >= 25 ||
     Math.max(_getStreak("gen1").current || 0, _getStreak("mixed").current || 0) >= 3);
   if (dot) dot.classList.toggle("hidden", !worth);

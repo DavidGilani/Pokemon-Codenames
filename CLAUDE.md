@@ -189,7 +189,7 @@ Chosen on the landing page when creating a room. `mode` values:
   never move one to another date.
 
 - **Test board** (new visitors, Jan 2027): an easy board offered before the dailies
-  to anyone who hasn't finished one on this device (`_isNewcomer()` in `app.js`): a
+  to anyone who hasn't solved one or played it yet (`_isNewcomer()` in `app.js`): a
   homepage card, and a button in the welcome pop-up unless today is Easy. It's pool
   **`starter`** on stand-in date `2020-02-01` (a copy of 28 Dec 2026 Gen I, which
   everyone solved; `60_updates.sql`). No streak, sharing, comments or ratings; it
