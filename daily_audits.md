@@ -88,6 +88,7 @@ Sun 40–55%.
 
 - Is there still any neutral tapped by 55%+ of players? (Target: none.)
 - Are Gen I Fridays easier than Saturdays?
+- Do newcomers who start on the test board come back more often? (QA page; 13% before.)
 - Do any round 2 share messages beat "no message"?
 
 ## Late November 2026 – clue variety review

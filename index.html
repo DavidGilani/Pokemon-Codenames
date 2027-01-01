@@ -101,6 +101,15 @@
 
     <div class="theme-banner hidden" id="landing-theme-banner"></div>
 
+    <div class="friends-cta starter-cta hidden" id="starter-cta">
+      <div class="friends-cta-text">
+        <h2>🌱 New here? Try a test board first</h2>
+        <div class="sub">Get the hang of it on an easy board before you take on the daily puzzle. The dailies start easy on Mondays and get harder through the week.</div>
+        <div id="starter-week"></div>
+      </div>
+      <button class="btn btn-starter" id="go-starter-btn">Play the test board →</button>
+    </div>
+
     <div class="daily-cta">
       <div class="daily-cta-text">
         <h2>🧩 Daily puzzle <span class="daily-badge">1 player</span></h2>
@@ -643,7 +652,9 @@
       <div class="dwelcome-date" id="dwelcome-date"></div>
       <div class="dwelcome-diff" id="dwelcome-diff"></div>
       <p class="dwelcome-blurb">Crack the board from a handful of one-word clues – find all 9 hidden Pokémon before you run out of guesses.</p>
+      <p class="dwelcome-easy-note hidden" id="dwelcome-easy-note"></p>
       <button class="btn btn-primary dwelcome-start" id="dwelcome-start">Start puzzle</button>
+      <button class="btn btn-starter dwelcome-tut hidden" id="dwelcome-easy">🌱 Try the test board first</button>
       <button class="btn btn-ghost dwelcome-tut" id="dwelcome-tutorial">New here? Play the tutorial</button>
     </div>
   </div>

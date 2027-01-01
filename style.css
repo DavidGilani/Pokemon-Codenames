@@ -1277,3 +1277,17 @@ a { color: var(--accent); }
 .evil-who { font-size: 11.5px; color: var(--text-dim); }
 .qa-evil { margin-bottom: 18px; }
 .qa-evil-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(72px, 1fr)); gap: 6px; margin-top: 8px; }
+
+/* ---- Easy first board (new visitors) ---- */
+.starter-cta { border-left: 3px solid #46c26a; margin-bottom: 14px; }
+.btn-starter { background: #2e9e5b; color: #fff; border: 1px solid #46c26a; }
+.btn-starter:hover { background: #35ad66; }
+.dwelcome-easy-note { font-size: 14px; line-height: 1.45; margin: -6px 0 14px; }
+.starter-next { font-size: 14.5px; line-height: 1.5; margin: 12px 0 4px; }
+.week-ladder { display: grid; grid-template-columns: repeat(7, 1fr); gap: 3px; margin: 12px 0 4px; }
+.wl-day { border-radius: 6px; padding: 5px 1px; text-align: center; font-size: 10px; line-height: 1.35; color: #fff; opacity: 0.55; }
+.wl-day b { display: block; font-size: 11px; }
+.wl-day.diff-easy { background: #2e9e5b; } .wl-day.diff-medium { background: #3f8fd0; } .wl-day.diff-challenging { background: #c58a1c; }
+.wl-day.diff-hard { background: #d1622b; } .wl-day.diff-brutal { background: #c23b3b; } .wl-day.diff-evil { background: #7d2fb8; }
+.wl-day.wl-today { opacity: 1; outline: 2px solid #fff; }
+.wl-day.diff-challenging { font-size: 8px; letter-spacing: -0.3px; line-height: 1.7; }

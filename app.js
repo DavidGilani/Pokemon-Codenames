@@ -68,7 +68,7 @@ const $all = (sel, root = document) => Array.from(root.querySelectorAll(sel));
 function showScreen(name) {
   $all(".screen").forEach((el) => el.classList.remove("active"));
   $(`#screen-${name}`).classList.add("active");
-  if (name === "landing") { renderLandingStreaks(); _refreshPokedexCount(); _maybeShowSavePrompt(); _refreshEvilCta(); }
+  if (name === "landing") { renderLandingStreaks(); _refreshPokedexCount(); _maybeShowSavePrompt(); _refreshEvilCta(); _refreshStarterCta(); }
   _applySeasonalEffect();
 }
 
@@ -1798,14 +1798,40 @@ function dailyDifficulty(clues) {
 // ?daily=1 (Gen I) and ?daily=all (mixed / all generations).
 function dailyParam(pool) { return pool === "gen1" ? "1" : "all"; }
 function _isEvil() { return daily.pool === "evil"; }
+// The easy first board offered to new visitors (a copy of a well-loved Monday board).
+const STARTER_DATE = "2020-02-01";
+function _isStarter() { return daily.pool === "starter"; }
+function _isBonus() { return _isEvil() || _isStarter(); } // not a daily: no streak, theme or referral
+// Never finished a daily (or the easy board) on this device?
+function _isNewcomer() {
+  const done = (p) => { const k = _getStreak(p); return !!(k.lastDate || k.current || k.best); };
+  const st = _loadDailyProgress(STARTER_DATE, "starter");
+  return !done("gen1") && !done("mixed") && !(st && st.finished);
+}
+// Mon Easy → Sun Evil, with today picked out.
+function _weekLadderHtml() {
+  const today = (new Date().getDay() + 6) % 7;
+  return `<div class="week-ladder" aria-label="Difficulty through the week">${[["Mon", "Easy"], ["Tue", "Medium"], ["Wed", "Challenging"],
+    ["Thu", "Hard"], ["Fri", "Hard"], ["Sat", "Brutal"], ["Sun", "Evil"]].map(([d, t], i) =>
+    `<span class="wl-day diff-${t.toLowerCase()}${i === today ? " wl-today" : ""}"><b>${d}</b>${t}</span>`).join("")}</div>`;
+}
+function _refreshStarterCta() {
+  const el = $("#starter-cta"); if (!el) return;
+  el.classList.toggle("hidden", !_isNewcomer());
+  $("#starter-week").innerHTML = _weekLadderHtml();
+  const b = $("#go-starter-btn");
+  if (b) b.textContent = _loadDailyProgress(STARTER_DATE, "starter") ? "Carry on →" : "Play the test board →";
+}
 function poolFromParam(v) { return v === "1" ? "gen1" : v === "all" ? "mixed" : null; }
 function dailyUrl(pool) {
   // Share via the /d/ path (served by api/share.js) so the link unfurls with a
   // per-day preview card; it redirects real browsers into the SPA at ?daily=…
+  if (pool === "starter") return `${window.location.origin}/`;
   if (pool === "evil") return `${window.location.origin}/?evil=1`;
   return `${window.location.origin}/d/${dailyParam(pool)}`;
 }
 function setDailyUrl(pool) {
+  if (pool === "starter") { clearDailyUrl(); return; }
   try { history.replaceState(null, "", `${window.location.pathname}?${pool === "evil" ? "evil=1" : `daily=${dailyParam(pool)}`}`); } catch {}
 }
 function clearDailyUrl() {
@@ -1866,7 +1892,7 @@ async function _seedStreaksFromServer() {
 }
 
 function _updateDailyStreak() {
-  if (daily.practice || daily.qa || _isEvil() || !daily.date || !daily.pool) return; // tutorial/QA/bonus boards never count
+  if (daily.practice || daily.qa || _isBonus() || !daily.date || !daily.pool) return; // tutorial/QA/bonus boards never count
   const s = _getStreak(daily.pool);
   if (s.lastDate === daily.date) return; // this date already counted (e.g. re-finish)
   const won = daily.outcome === "win";
@@ -1916,7 +1942,7 @@ function _pruneDailyProgress() {
   try {
     for (let i = localStorage.length - 1; i >= 0; i--) {
       const k = localStorage.key(i);
-      if (k && k.startsWith(DAILY_KEY_PREFIX) && !k.endsWith(":evil")) { // bonus boards are kept
+      if (k && k.startsWith(DAILY_KEY_PREFIX) && !/:(evil|starter)$/.test(k)) { // bonus boards are kept
         const d = k.slice(DAILY_KEY_PREFIX.length).split(":")[0];
         if (d && daily.date && d < daily.date) localStorage.removeItem(k);
       }
@@ -1942,6 +1968,8 @@ function dailyResumeTimer() {
 
 function initDaily() {
   $("#go-evil-btn").addEventListener("click", openEvil);
+  $("#go-starter-btn").addEventListener("click", () => startDaily("starter", { date: STARTER_DATE }));
+  $("#dwelcome-easy").addEventListener("click", () => { closeDailyWelcome(); startDaily("starter", { date: STARTER_DATE, skipWelcome: true }); });
   $("#evil-back-btn").addEventListener("click", () => { clearDailyUrl(); showScreen("landing"); });
   $("#daily-gen1-btn").addEventListener("click", () => startDaily("gen1"));
   $("#daily-mixed-btn").addEventListener("click", () => startDaily("mixed"));
@@ -2064,7 +2092,14 @@ function showDailyWelcome(pool, begin) {
   if (!modal) { begin(); return; } // safety: no modal → just start
   const diff = dailyDifficulty(daily.clues);
   const poolLabel = pool === "gen1" ? "Gen I" : "All-gens";
-  $("#dwelcome-date").textContent = _isEvil() ? `😈 ${_evilTitle()} · up to ${EVIL_GEMS_CLEAN} 💎` : `${poolLabel} daily · ${_dailyDateTitle()}`;
+  const offerEasy = !_isBonus() && diff.cls !== "easy" && _isNewcomer();
+  const tough = offerEasy && ["hard", "brutal", "evil"].includes(diff.cls);
+  $("#dwelcome-easy").classList.toggle("hidden", !offerEasy);
+  $("#dwelcome-easy-note").classList.toggle("hidden", !offerEasy);
+  $("#dwelcome-easy-note").textContent = tough
+    ? "👋 First time? Today's is one of the tougher puzzles of the week, so try a test board before you take it on."
+    : "👋 First time? Try an easy test board before you take on today's puzzle.";
+  $("#dwelcome-date").textContent = _isStarter() ? "🌱 Test board" : _isEvil() ? `😈 ${_evilTitle()} · up to ${EVIL_GEMS_CLEAN} 💎` : `${poolLabel} daily · ${_dailyDateTitle()}`;
   $("#dwelcome-diff").innerHTML = `Difficulty: <span class="daily-diff diff-${diff.cls}">${diff.label}</span>`;
   _renderWelcomeTheme();
   modal.classList.remove("hidden");
@@ -2183,7 +2218,7 @@ function tutorialOnReveal(colour) {
 }
 
 async function startDaily(pool, opts = {}) {
-  const evil = pool === "evil";
+  const evil = pool === "evil", bonus = evil || pool === "starter";
   try {
     closeDailyWelcome(); endCoach();
     try { await ensureAuth(); } catch (e) { console.error(e); } // may fail offline; carry on
@@ -2192,6 +2227,7 @@ async function startDaily(pool, opts = {}) {
     try {
       const { data, error } = evil
         ? await sb.rpc("get_evil_puzzle", { p_date: opts.date })
+        : bonus ? await sb.rpc("get_daily_qa", { p_date: opts.date, p_pool: pool })
         : await sb.rpc("get_daily_full", { p_pool: pool });
       if (error) throw error;
       const row = data && data[0];
@@ -2202,7 +2238,7 @@ async function startDaily(pool, opts = {}) {
       }
     } catch (e) { console.error(e); }
     // Fallback: older DB without get_daily_full → colour-hidden online mode.
-    if (!date && !evil) {
+    if (!date && !bonus) {
       try {
         const { data, error } = await sb.rpc("get_daily_puzzle", { p_pool: pool });
         if (error) throw error;
@@ -2217,10 +2253,10 @@ async function startDaily(pool, opts = {}) {
     // Last resort: fully offline at load – resume the most recent saved puzzle
     // for this pool if we cached its sealed blob earlier.
     if (!date) {
-      const s = evil ? _loadDailyProgress(opts.date, pool) : _latestSavedForPool(pool);
+      const s = bonus ? _loadDailyProgress(opts.date, pool) : _latestSavedForPool(pool);
       if (s) { date = s.date; sealed = s.sealed; }
     }
-    if (!date) { toast(evil ? "Couldn't load that board – check your connection." : "No daily puzzle available yet – check back soon."); return; }
+    if (!date) { toast(bonus ? "Couldn't load that board – check your connection." : "No daily puzzle available yet – check back soon."); return; }
 
     _dailyReset();
     daily.pool = pool;
@@ -2271,7 +2307,7 @@ async function startDaily(pool, opts = {}) {
     }
 
     // Missed yesterday (or lost it) with a streak worth saving? Offer gems first.
-    if (!opts.skipStreakOffer && !evil) await _maybeOfferStreakSave(pool);
+    if (!opts.skipStreakOffer && !bonus) await _maybeOfferStreakSave(pool);
 
     // Fresh start. Actually beginning the attempt (timer + logging) is deferred
     // to begin() so we can first show the welcome pop-up (Start / tutorial).
@@ -2418,7 +2454,8 @@ async function loadQaStats() {
       Promise.resolve(sb.rpc("daily_completion_stats")).catch(() => ({})),
       Promise.resolve(sb.rpc("feature_stats")).catch(() => ({})),
       Promise.resolve(sb.rpc("nudge_stats")).catch(() => ({})),
-    ]).then((r) => { _qaNudge = (r[3] && r[3].data) || null; return r; });
+      Promise.resolve(sb.rpc("starter_stats")).catch(() => ({})),
+    ]).then((r) => { _qaNudge = (r[3] && r[3].data) || null; _qaStarter = (r[4] && r[4].data) || null; return r; });
     if (error) throw error;
     renderQaStats(data || {}, (comp && comp.data) || null, (feat && feat.data) || null);
   } catch (err) {
@@ -2453,6 +2490,17 @@ const _NUDGE_LABEL = { control: "No message (control)", whatsapp: "💬 A friend
   expert: "🧠 The biggest expert you know (Thu–Sun wins)", stuck: "🆘 Who'd have cracked it? (losses)",
   gems: "Round 1: 💎 10 gems per friend", challenge: "Round 1: ⚔️ Challenge a friend",
   streak: "Round 1: 🛡️ Save a broken streak", pokedex: "Round 1: 🎲 Gems for a random Pokémon" };
+let _qaStarter = null;
+// New players since the easy first board launched, by which board they began on.
+function _qaStarterHtml(rows) {
+  if (!rows || !rows.length) return "";
+  return `
+    <div class="qa-stats-sec">🌱 New players: test board first</div>
+    <table class="qa-stats-tbl"><thead><tr><th>Started on</th><th>Players</th><th>Won it</th><th>Finished a daily</th><th>Came back another day</th></tr></thead>
+      <tbody>${rows.map((r) => `<tr><td>${r.easy ? "🌱 The test board" : "A daily puzzle"}</td><td>${r.players}</td>
+        <td>${_pct(r.won, r.players)}%</td><td>${_pct(r.daily, r.players)}%</td><td><strong>${_pct(r.back, r.players)}%</strong></td></tr>`).join("")}</tbody></table>
+    <div class="qa-stats-note">Only players whose first ever game was after it launched. Before it, about 13% came back another day. Wait for 50+ players in each row.</div>`;
+}
 function _qaNudgeHtml(rows) {
   if (!rows) return "";
   const body = rows.length ? rows.slice().sort((a, b) => (b.shared / (b.seen || 1)) - (a.shared / (a.seen || 1))).map((r) =>
@@ -2522,7 +2570,7 @@ function renderQaStats(s, comp, feat) {
   }).join("");
 
   const poolRows = pools.map((p) => `<tr>
-      <td>${p.pool === "evil" ? "Evil Dozen" : p.pool === "gen1" ? "Gen I" : "All-gens"}</td><td>${p.users}</td>
+      <td>${p.pool === "evil" ? "Evil Dozen" : p.pool === "starter" ? "🌱 Test board" : p.pool === "gen1" ? "Gen I" : "All-gens"}</td><td>${p.users}</td>
       <td>${p.completed}</td><td>${_pct(p.wins, p.completed)}%</td>
     </tr>`).join("");
 
@@ -2537,6 +2585,7 @@ function renderQaStats(s, comp, feat) {
     ${_qaCompletionsHtml(comp)}
     ${_qaFeaturesHtml(feat)}
     ${_qaNudgeHtml(_qaNudge)}
+    ${_qaStarterHtml(_qaStarter)}
 
     <div class="qa-stats-sec">By month</div>
     <table class="qa-stats-tbl"><thead><tr>
@@ -2793,7 +2842,7 @@ function renderDaily() {
   _ensureDailyTheme();
   _renderDailyThemeBanner();
   _applySeasonalEffect();
-  const poolLabel = _isEvil() ? _evilTitle() : daily.pool === "gen1" ? "Gen I" : "All generations";
+  const poolLabel = _isStarter() ? "Test board" : _isEvil() ? _evilTitle() : daily.pool === "gen1" ? "Gen I" : "All generations";
   const diff = dailyDifficulty(daily.clues);
   // Un-hide the play elements in case a prior view hid them.
   ["#daily-statbar", "#daily-clues", "#daily-board"].forEach((sel) => {
@@ -2814,7 +2863,7 @@ function renderDaily() {
   } else {
     $("#daily-play-title").innerHTML = daily.practice
       ? `Test game <span class="daily-diff diff-example">Example</span>`
-      : `${_isEvil() ? "😈" : "Daily puzzle –"} ${poolLabel} <span class="daily-diff diff-${diff.cls}">${diff.label}</span>`;
+      : `${_isStarter() ? "🌱" : _isEvil() ? "😈" : "Daily puzzle –"} ${poolLabel} <span class="daily-diff diff-${diff.cls}">${diff.label}</span>`;
     $("#daily-play-sub").textContent = daily.practice
       ? `A quick example to learn the ropes – nothing here is saved or shared.`
       : (daily.date ? `Find all 9 blue Pokémon. 5 strikes and you're out.` : "");
@@ -3214,14 +3263,14 @@ async function dailyFinish(outcome) {
       } catch (err) { console.error(err); }
     }
     if (outcome === "win" && _isEvil() && !daily.qa) daily.evilGems = await _claimEvil(daily.attemptId);
-    if (!daily.practice && !daily.qa && !_isEvil()) _creditReferrer();
+    if (!daily.practice && !daily.qa && !_isBonus()) _creditReferrer();
   }
   _updateDailyStreak();  // bump this pool's day streak (once per date)
   _saveDailyProgress();  // remember completion on this device
   renderDaily();
   // Pop the share card (Clues-by-Sam style) for real solves – but not for the
   // tutorial, QA runs, or a read-only board preview.
-  if (!daily.practice && !daily.qa && !daily.qaView) {
+  if (!daily.practice && !daily.qa && !daily.qaView && !_isStarter()) {
     setTimeout(openDailyShareModal, 550); // let the last reveal animation land
   }
 }
@@ -3339,6 +3388,29 @@ function renderDailyResult() {
     return;
   }
 
+  // Easy first board: skip ratings and sharing, and lead straight on to a daily.
+  if (_isStarter()) {
+    const won = daily.outcome === "win", nc = (won && daily.newCatches) || [];
+    const dow = new Date().getDay(), tier = ["Evil", "Easy", "Medium", "Challenging", "Hard", "Hard", "Brutal"][dow];
+    el.innerHTML = `
+      <div class="daily-result-title">${won ? "You've got it! 9/9 🎉" : `Good try – ${daily.bluesFound}/9 found`}</div>
+      <div class="daily-result-line">✗ ${daily.mistakes} strikes · 💡 ${daily.hintsUsed} hints · ⏱ ${time}</div>
+      ${nc.length ? `<div class="daily-streak">📕 You caught ${nc.length} Pokémon for your Pokédex!</div>` : ""}
+      <p class="starter-next">${won ? "That was the test board – now you're ready for the daily puzzle!" : "That's what the test board is for! Have a look at what each clue meant below, then take on the daily puzzle."}
+        There are two new ones every day. They start easy on Mondays and get harder through the week, so today's are <strong>${tier}</strong>.</p>
+      ${_weekLadderHtml()}
+      <div class="daily-result-btns">
+        <button class="btn btn-primary" id="starter-gen1">Play today's Gen I puzzle</button>
+        <button class="btn btn-primary" id="starter-mixed">Play today's All-gens puzzle</button>
+        <button class="btn btn-ghost" id="starter-home">Home</button>
+      </div>
+      ${answersHtml}`;
+    $("#starter-gen1").addEventListener("click", () => startDaily("gen1"));
+    $("#starter-mixed").addEventListener("click", () => startDaily("mixed"));
+    $("#starter-home").addEventListener("click", () => { clearDailyUrl(); showScreen("landing"); });
+    return;
+  }
+
   const ratings = [
     ["way_too_easy", "Way too easy"],
     ["slightly_easy", "Slightly easy"],
@@ -3415,7 +3487,7 @@ function _themeBannerHtml(t) {
 }
 // Fetch this board's theme once per (date, pool); re-render when it arrives.
 function _ensureDailyTheme() {
-  if (daily.practice || _isEvil() || !daily.date || daily.date === "practice" || !daily.pool) {
+  if (daily.practice || _isBonus() || !daily.date || daily.date === "practice" || !daily.pool) {
     daily.theme = null; daily._themeKey = null; return;
   }
   const key = `${daily.date}:${daily.pool}`;
@@ -4406,7 +4478,7 @@ function closeDailyShareModal() {
 // (e.g. offline) are swallowed. Server whitelists the event vocabulary.
 function logDailyEvent(event) {
   try {
-    const pool = ["gen1", "mixed", "evil"].includes(daily.pool) ? daily.pool : null;
+    const pool = ["gen1", "mixed", "evil", "starter"].includes(daily.pool) ? daily.pool : null;
     const date = (daily.date && daily.date !== "practice") ? daily.date : null;
     sb.rpc("log_daily_event", { p_event: event, p_pool: pool, p_date: date }).then(() => {}, () => {});
   } catch (_) { /* ignore */ }
