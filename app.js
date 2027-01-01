@@ -2449,8 +2449,10 @@ function _qaCompletionsHtml(c) {
 
 // Share-message test results: which result-card message gets the most shares.
 let _qaNudge = null;
-const _NUDGE_LABEL = { control: "No message (control)", gems: "💎 Earn 10 gems per friend", challenge: "⚔️ Challenge a friend",
-  streak: "🛡️ Friends' gems save streaks", pokedex: "🎲 Gems for a random Pokémon" };
+const _NUDGE_LABEL = { control: "No message (control)", whatsapp: "💬 A friend on WhatsApp", kids: "🎒 A kid you know (Mon–Wed)",
+  expert: "🧠 The biggest expert you know (Thu–Sun wins)", stuck: "🆘 Who'd have cracked it? (losses)",
+  gems: "Round 1: 💎 10 gems per friend", challenge: "Round 1: ⚔️ Challenge a friend",
+  streak: "Round 1: 🛡️ Save a broken streak", pokedex: "Round 1: 🎲 Gems for a random Pokémon" };
 function _qaNudgeHtml(rows) {
   if (!rows) return "";
   const body = rows.length ? rows.slice().sort((a, b) => (b.shared / (b.seen || 1)) - (a.shared / (a.seen || 1))).map((r) =>
@@ -2461,7 +2463,7 @@ function _qaNudgeHtml(rows) {
     <div class="qa-stats-sec">Share-message test</div>
     <table class="qa-stats-tbl"><thead><tr><th>Message on the result card</th><th>Seen</th><th>Shared</th><th>Share rate</th><th>Friends played</th></tr></thead>
       <tbody>${body}</tbody></table>
-    <div class="qa-stats-note">Each finished puzzle shows one message at random. "Seen" and "Shared" count puzzles (one per player per board). Wait for ~50+ "Seen" per message before trusting a winner.</div>`;
+    <div class="qa-stats-note">Each finished puzzle shows one message at random. "Seen" and "Shared" count puzzles (one per player per board). Round 2 started on 1 Jan 2027, after round 1 got 2 shares from 386 views; "No message" counts both rounds. Some messages only show on certain days or results, so compare them loosely, and wait for 100+ "Seen" each.</div>`;
 }
 
 // "New features" table: Pokédex, gems & friend links, saved progress.
@@ -4414,22 +4416,32 @@ function logDailyEvent(event) {
 // Each finished daily gets one of these messages at random (kept the same for
 // that puzzle on this device). We log "seen" and "share" per message so the QA
 // page can show which one gets the most shares.
+// Round 1 (Dec 2026: gems / challenge / streak / pokedex) got 2 shares from 386
+// views, so rewards and bragging don't work. Round 2 (Jan 2027) asks players to
+// picture ONE real person, and sends an invitation rather than a score.
 const SHARE_NUDGES = {
-  control:   { button: "↗ Share result", line: () => "" },
-  gems:      { button: "↗ Share result", line: () => "💎 Earn 10 gems for each friend who plays from your link today – 20 if they're new to the site!" },
-  challenge: { button: "⚔️ Challenge a friend", line: () => daily.outcome === "win"
-                 ? `Think your friends can beat ${fmtClock(dailyElapsedSecs())}? Send them today's puzzle.`
-                 : "Bet your friends can't do better? Send them today's puzzle." },
-  streak:    { button: "↗ Share result", line: () => "🛡️ Two friends playing from your link earns enough gems to save a broken streak." },
-  pokedex:   { button: "↗ Share result", line: () => "🎲 Friends who play from your link earn you gems – 75 gets you a random Pokémon for your Pokédex." },
+  control:  { button: "↗ Share result", when: () => true, line: () => "" },
+  whatsapp: { button: "💬 Send on WhatsApp", when: () => true, wa: true,
+              line: () => "💬 Is there a friend on WhatsApp who loves Pokémon? Send them today's puzzle.",
+              invite: () => "I just played this daily Pokémon puzzle and thought of you 😊 You get a few one-word clues and have to find 9 hidden Pokémon. Have a go!" },
+  kids:     { button: "🎒 Send to a young fan", when: () => _nudgeDow() >= 1 && _nudgeDow() <= 3,
+              line: () => "🎒 Is there a kid in your life who loves Pokémon? Today's puzzle is one of the easier ones of the week, so it's a good one for them to try.",
+              invite: () => "This daily Pokémon puzzle might be fun for the young Pokémon fan in your life! Mondays to Wednesdays are the easier ones, so today's a good day to try it." },
+  expert:   { button: "🧠 Test an expert", when: () => daily.outcome === "win" && (_nudgeDow() === 0 || _nudgeDow() >= 4),
+              line: () => "🧠 Who's the biggest Pokémon expert you know? Today's is one of the tougher puzzles of the week – see if they can crack it.",
+              invite: () => `You're the biggest Pokémon expert I know, so see if you can crack today's puzzle! I got it in ${fmtClock(dailyElapsedSecs())} 😏` },
+  stuck:    { button: "🆘 Ask a friend", when: () => daily.outcome !== "win",
+              line: () => "🆘 This one got away! Who do you know who'd have cracked it?",
+              invite: () => `Today's Pokémon puzzle beat me – I only found ${daily.bluesFound} of the 9. Can you do any better?` },
 };
-function _nudgeKey() { return `pc_nudge:${daily.date}:${daily.pool}`; }
+function _nudgeDow() { return new Date(`${daily.date}T00:00:00`).getDay(); } // 0 = Sunday
+function _nudgeKey() { return `pc_nudge2:${daily.date}:${daily.pool}`; }
 function _shareNudge() {
   if (_isEvil()) return { id: null, button: "↗ Share result", line: () => "" }; // not part of the test
-  const ids = Object.keys(SHARE_NUDGES);
+  const ids = Object.keys(SHARE_NUDGES).filter((k) => SHARE_NUDGES[k].when());
   let id = null;
   try { id = localStorage.getItem(_nudgeKey()); } catch (_) {}
-  if (!SHARE_NUDGES[id]) {
+  if (!ids.includes(id)) {
     id = ids[Math.floor(Math.random() * ids.length)];
     try { localStorage.setItem(_nudgeKey(), id); } catch (_) {}
   }
@@ -4454,6 +4466,13 @@ function _renderShareNudge() {
 function dailyShareText() {
   _nudgeLog("share");
   logDailyEvent("share");
+  const n = _shareNudge();
+  if (n.invite) {
+    const text = `${n.invite()}\n${_withRef(dailyUrl(daily.pool))}`;
+    if (n.wa) { window.open(`https://wa.me/?text=${encodeURIComponent(text)}`, "_blank", "noopener"); return; }
+    nativeShare({ title: "Pokémon Codenames", text });
+    return;
+  }
   nativeShare({ title: `Pokémon Codenames – ${_isEvil() ? _evilTitle() : "Daily"}`, text: _dailyShareText(true) });
 }
 
